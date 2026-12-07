@@ -1,0 +1,169 @@
+WHEAT DISEASE (hyperspectral) -- classification par gaussiennes : protocole, résultats, classes
+Rédigé le 2026-12-08. Sources : docs/state.md, output/run_wheat_classification/results.json,
+output/run_wheat_d0_converged_gamma/{log.txt,results.json}, statistiques de la section 3
+calculées à la main sur les 575 descripteurs (calcul ad hoc, pas encore de script).
+
+====================================================================================================
+1. PROTOCOLE
+====================================================================================================
+
+Données
+  Compétition Kaggle "beyond-visible-spectrum-ai-for-agriculture-2026" (ICPR 2026, tâche 1),
+  dossier data/wheat_disease/Kaggle_Prepared/train/HS (téléchargé le 2026-12-07, SHA-256 dans
+  output/download_wheat_disease.json).
+  600 patchs 32x32 uint16, 3 classes : Health / Other / Rust, 200 chacune.
+  Le dossier val/ (300 patchs) n'a pas d'étiquettes : non utilisé.
+
+Prétraitement (comme spdnet-datasets, commit 9900979)
+  - bandes : on garde les 125 premières, on retire les 8 premières et les 10 dernières -> p = 107 ;
+  - observations = pixels non identiquement nuls (médiane 1024 pixels par patch, soit tous) ;
+  - exclus : 23 patchs entièrement nuls (Health 9, Other 14) et 2 patchs avec < 2p pixels
+    valides (Other) -> 575 patchs : Health 191, Other 184, Rust 200.
+  - longueurs d'onde des bandes : inconnues (aucune métadonnée dans les .tif).
+
+Gaussienne par patch
+  P = N(mu, Sigma), mu = moyenne empirique, Sigma = covariance empirique en 1/n (ddof = 0).
+  Toutes les Sigma sont SPD (vérifié). log10 du conditionnement : médiane 7.2, max 9.1.
+  Aucune régularisation.
+
+Classifieur
+  Pour chaque classe, centre = moyenne de Fréchet de la divergence (centre en premier),
+  calculée par fisher_rao.mean.riemannian_frechet_mean (descente de gradient riemannienne,
+  gradients analytiques, Armijo 1e-4, départ = moyenne arithmétique).
+  Prédiction : argmin_k dist2(centre_k, P).
+  Divergences comparées :
+    d_0       approximation de la distance de Fisher-Rao (dist2_d0) -- ce n'est PAS d_F ;
+    delta_c   divergence triangulaire de Collas et al., Cor. 1 (dirigée, centre en premier) ;
+    delta_perp divergence triangulaire de Collas et al., Cor. 2 (dirigée, centre en premier).
+
+Découpage
+  5 folds stratifiés, graine 0 (~460 train / 115 test par fold), prédictions hors-fold sur les
+  575 patchs. Limite : aucune information de parcelle / vol, donc pas de découpage groupé ; des
+  patchs voisins peuvent être en train et en test (fuite non mesurable).
+
+Code
+  gaussian_classification/wheat_disease.py (chargement), gaussian_classification/classification.py
+  (folds, centre le plus proche, métriques, règle Gamma), scripts/run_wheat_classification.py.
+  Les runs ont tourné sur fisher-rao 3e9034a + riemannian_frechet_mean non commité (diff sauvegardé
+  dans output/<run>/fisher_rao.diff). Ce code a été commité tel quel le 2026-12-08 : fisher-rao
+  91a11ee (diff de mean.py vérifié identique pour les deux runs).
+
+====================================================================================================
+2. RÉSULTATS (observations numériques sur ce découpage uniquement)
+====================================================================================================
+
+Run 1 -- d_0, delta_c, delta_perp, centres plafonnés à 50 itérations (tol 1e-6 jamais atteinte)
+  66 min sur le portable.
+
+  méthode     accuracy (moy +- std, 5 folds)  macro F1   rappel hors-fold H / O / R
+  d_0         0.614 +- 0.047                  0.603      0.32 / 0.76 / 0.76
+  delta_c     0.633 +- 0.030                  0.615      0.30 / 0.77 / 0.83
+  delta_perp  0.621 +- 0.054                  0.617      0.37 / 0.75 / 0.75
+  (hasard : 0.33)
+
+  Matrices de confusion hors-fold (lignes = vraie classe H, O, R ; colonnes = prédite) :
+    d_0        [[61 33  97]  [29 140 15]  [48 0 152]]
+    delta_c    [[58 33 100]  [25 141 18]  [35 0 165]]
+    delta_perp [[71 29  91]  [33 137 14]  [51 0 149]]
+
+  McNemar exact apparié (575 prédictions hors-fold) :
+    d_0 vs delta_c 16/27 discordants (p = 0.13) ; d_0 vs delta_perp 14/18 (p = 0.60) ;
+    delta_c vs delta_perp 28/21 (p = 0.39).
+  -> aucune différence détectée entre les trois méthodes. Les p-values sont optimistes (patchs
+     probablement corrélés, pas de regroupement possible).
+  -> Health est la classe ratée : environ la moitié des Health sont prédits Rust, quelle que soit la
+     méthode. Rust n'est jamais prédit Other, Other rarement prédit Rust.
+
+Run 2 -- d_0 seul, centres convergés (tol 1e-2, max 500 it.) + règle de dispersion Gamma
+  INTERROMPU pendant le fold 1 : seul le fold 0 (115 patchs de test) est complet.
+  Centres du fold 0 convergés en 57 / 109 / 45 itérations (H / O / R).
+
+  fold 0                               accuracy  macro F1  rappel H / O / R
+  d_0, centres plafonnés à 50 it.      0.643     0.619     0.28 / 0.81 / 0.85
+  d_0, centres convergés               0.643     (prédictions identiques)
+  d_0 + règle Gamma                    0.522     0.497     0.18 / 0.53 / 0.85
+
+  Règle Gamma : pour chaque classe, une loi Gamma de d_0^2(centre_k, P) ajustée sur les
+  échantillons d'entraînement, puis maximum a posteriori avec les priors d'entraînement.
+  Elle perd 12 points ; cause non analysée (hypothèse : les d^2 en échantillon sont trop
+  concentrés par rapport à ceux du test).
+  Conclusion provisoire (1 fold) : la convergence des centres ne change rien à d_0 ici.
+
+====================================================================================================
+3. À QUOI RESSEMBLENT LES GAUSSIENNES DE CHAQUE CLASSE
+====================================================================================================
+Statistiques descriptives sur les 575 patchs (médianes par classe sauf mention contraire).
+
+3.1 Moyennes mu : des spectres de végétation, Health et Rust presque identiques
+
+  Moyenne des mu par classe, à quelques indices de bande (0 = première bande gardée) :
+    bande        0     10    20    30    40    50    60    70    80    90    106
+    Health     327    528   680   669   652   685  1657  2779  2950  2933  2782
+    Other      749    969  1212  1344  1404  1481  2001  2459  2548  2530  2415
+    Rust       239    441   583   529   486   501  1598  2806  2970  2950  2776
+
+  - Health et Rust : bas dans les premières bandes, saut brutal vers les bandes 55-65, plateau
+    haut ensuite. Cela ressemble au profil visible -> red edge -> proche infrarouge d'une
+    végétation verte (interprétation non vérifiée : longueurs d'onde inconnues).
+  - Other : beaucoup plus clair dans les premières bandes, plateau plus bas, saut moins marqué ;
+    spectre plus "plat" (sol, végétation sénescente ? non vérifié).
+  - Rapport mu[80] / mu[40] (contraste plateau / bandes basses) :
+      Health 5.7 (IQR 3.3-8.6), Other 1.5 (IQR 1.3-2.7), Rust 6.0 (IQR 4.9-7.6).
+    Health et Rust se recouvrent largement ; Rust est un peu plus sombre dans les bandes 20-50.
+  - Écart relatif (norme L2) entre les moyennes de classe : Health-Rust 5 %, Health-Other 27 %,
+    Other-Rust 33 %.
+  - Distance de Mahalanobis entre moyennes de classe (covariance intra-classe des mu, poolée) :
+    Health-Rust 1.5, Health-Other 2.5, Other-Rust 2.8.
+  - Niveau moyen (moyenne de mu sur les bandes) : Health 1551, Other 1708, Rust 1458 ; IQR
+    larges (~1300-2000) : la luminosité varie beaucoup d'un patch à l'autre dans chaque classe.
+
+3.2 Covariances Sigma : quasiment de rang 1, alignées sur mu
+
+  - La plus grande valeur propre porte 97 % de la trace (Health 97.1 %, Other 95.0 %,
+    Rust 97.6 %) et les 3 premières 99.7-99.9 %. Rang effectif tr^2 / tr(S^2) ~ 1.05-1.11.
+  - Le vecteur propre principal est presque colinéaire à mu : |cos| médian = 0.997 dans les
+    trois classes. Lecture : la variabilité entre pixels d'un patch est surtout un facteur
+    d'échelle (pixel ~ a * spectre, a = éclairement / ombre / orientation des feuilles) ;
+    la forme du spectre varie peu à l'intérieur d'un patch.
+  - Corrélation médiane entre bandes : Health 0.93, Other 0.96, Rust 0.91.
+  - Variance totale tr(Sigma) : Health 1.5e7, Other 6.4e6, Rust 1.7e7. Coefficient de variation
+    moyen par bande : Health 0.20, Other 0.13, Rust 0.22. Other est plus homogène à l'intérieur
+    d'un patch ; Health et Rust sont plus texturés.
+  - Conditionnement très mauvais (log10 ~ 7) : les ~100 dernières directions ont des variances
+    minuscules. Ce sont elles qui pèsent dans les termes en Sigma^{-1} des divergences.
+
+3.3 Séparation entre classes vs dispersion intra-classe
+
+  - Distance SPD affine-invariante (d_SPD) entre moyennes log-euclidiennes des covariances de
+    classe : Health-Rust 4.1, Health-Other 8.3, Other-Rust 9.5.
+    Distance d_SPD médiane d'un patch à la moyenne de sa propre classe : Health 18.6,
+    Other 20.1, Rust 18.5.
+    -> les covariances varient 2 à 4 fois plus à l'intérieur d'une classe qu'entre classes.
+  - Dans la partie moyenne : la distance de Mahalanobis de mu_i par rapport à Sigma_j, pour deux
+    patchs i, j de la même classe, est très grande (médiane 94 Health, 141 Other, 73 Rust,
+    200 paires par classe). Dans la métrique de Fisher, deux patchs de la même classe sont donc
+    déjà très loin l'un de l'autre : la partie moyenne est probablement le terme dominant de d_0
+    (hypothèse, non mesurée).
+
+3.4 Ce que ça explique (heuristique)
+  - Other se distingue par la forme de son spectre (plus plat) et par des covariances plus
+    serrées : bien reconnu (rappel ~0.76).
+  - Health et Rust ont des moyennes à 5 % l'une de l'autre et des covariances plus proches entre
+    elles (d_SPD 4.1) que la dispersion de chaque classe (~18.5) : les centres de classe sont
+    presque confondus, d'où la confusion Health -> Rust (~50 % des Health).
+  - Comme la covariance est surtout un facteur d'échelle le long de mu, une bonne partie de
+    l'information de Sigma est redondante avec mu. La différence Health / Rust, si elle existe,
+    est dans les petites directions propres ou dans de faibles écarts de forme du spectre.
+
+====================================================================================================
+4. PISTES OUVERTES
+====================================================================================================
+  - Baselines : moyenne seule (euclidienne / Mahalanobis), covariance seule (d_SPD), euclidien
+    sur (mu, vec Sigma).
+  - Normaliser l'échelle (diviser chaque pixel par sa norme, ou travailler en log) pour retirer le
+    facteur de luminosité qui domine Sigma, puis recomparer Health / Rust.
+  - Comprendre pourquoi la règle Gamma fait moins bien (comparer les d^2 en échantillon et hors
+    échantillon).
+  - Départ des centres depuis la moyenne géométrique ; finir le run 2 ou le relancer.
+  - Commiter riemannian_frechet_mean dans fisher-rao (tests) pour que les résultats reposent sur
+    un commit propre.

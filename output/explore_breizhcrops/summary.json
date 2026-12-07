@@ -1,0 +1,106 @@
+{
+  "regions": [
+    "frh01",
+    "frh02",
+    "frh03",
+    "frh04"
+  ],
+  "per_class": 300,
+  "seed": 0,
+  "commit": "23ca073ca6288051db6d2de4e3a436c588be738d",
+  "class_counts": {
+    "frh01": {
+      "barley": 13046,
+      "wheat": 30368,
+      "rapeseed": 5593,
+      "corn": 43990,
+      "sunflower": 1,
+      "orchards": 944,
+      "nuts": 10,
+      "permanent meadows": 32650,
+      "temporary meadows": 52011
+    },
+    "frh02": {
+      "barley": 10733,
+      "wheat": 15005,
+      "rapeseed": 2346,
+      "corn": 36593,
+      "sunflower": 6,
+      "orchards": 350,
+      "nuts": 18,
+      "permanent meadows": 36512,
+      "temporary meadows": 39082
+    },
+    "frh03": {
+      "barley": 7148,
+      "wheat": 27189,
+      "rapeseed": 3557,
+      "corn": 41992,
+      "sunflower": 10,
+      "orchards": 1223,
+      "nuts": 10,
+      "permanent meadows": 32534,
+      "temporary meadows": 52728
+    },
+    "frh04": {
+      "barley": 5978,
+      "wheat": 16993,
+      "rapeseed": 3236,
+      "corn": 31333,
+      "sunflower": 2,
+      "orchards": 553,
+      "nuts": 11,
+      "permanent meadows": 26117,
+      "temporary meadows": 38391
+    }
+  },
+  "length_quantiles": {
+    "frh01": {
+      "min": 50.0,
+      "q10": 50.0,
+      "median": 101.0,
+      "q90": 102.0,
+      "max": 103.0
+    },
+    "frh02": {
+      "min": 52.0,
+      "q10": 52.0,
+      "median": 102.0,
+      "q90": 102.0,
+      "max": 102.0
+    },
+    "frh03": {
+      "min": 49.0,
+      "q10": 50.0,
+      "median": 100.0,
+      "q90": 103.0,
+      "max": 103.0
+    },
+    "frh04": {
+      "min": 49.0,
+      "q10": 49.0,
+      "median": 50.0,
+      "q90": 102.0,
+      "max": 104.0
+    }
+  },
+  "distinct_dates_in_sample": {
+    "frh01": 103,
+    "frh02": 102,
+    "frh03": 103,
+    "frh04": 104
+  },
+  "fraction_qa60_flagged": 0.6727094173689996,
+  "descriptors": {
+    "n_sampled": 8468,
+    "n_not_positive_definite": 0,
+    "min_eigenvalue": 3.6192310585846095e-07,
+    "log10_condition_quantiles": {
+      "min": 4.523817133025441,
+      "q10": 5.169952557675187,
+      "median": 5.43797053411859,
+      "q90": 5.701212058096566,
+      "max": 6.159980898300452
+    }
+  }
+}

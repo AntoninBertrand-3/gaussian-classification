@@ -1,0 +1,35 @@
+{
+  "competition": "beyond-visible-spectrum-ai-for-agriculture-2026",
+  "downloaded": "2026-12-07 14:21:59",
+  "archive": "beyond-visible-spectrum-ai-for-agriculture-2026.zip",
+  "archive_bytes": 200147195,
+  "archive_sha256": "c0cf18d67f61b97885001815fe4a2d414936c4ebcf91efb00c8448d1551ca3f1",
+  "n_files": 2700,
+  "extracted_bytes": 276724514,
+  "folders": {
+    "Kaggle_Prepared/train/HS": {
+      "n_files": 600,
+      "bytes": 154486794
+    },
+    "Kaggle_Prepared/train/MS": {
+      "n_files": 600,
+      "bytes": 24826960
+    },
+    "Kaggle_Prepared/train/RGB": {
+      "n_files": 600,
+      "bytes": 5173933
+    },
+    "Kaggle_Prepared/val/HS": {
+      "n_files": 300,
+      "bytes": 77227992
+    },
+    "Kaggle_Prepared/val/MS": {
+      "n_files": 300,
+      "bytes": 12416040
+    },
+    "Kaggle_Prepared/val/RGB": {
+      "n_files": 300,
+      "bytes": 2592795
+    }
+  }
+}

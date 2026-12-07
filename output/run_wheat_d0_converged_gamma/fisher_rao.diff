@@ -1,0 +1,438 @@
+diff --git a/docs/state.md b/docs/state.md
+index cb1010d..f9dfccb 100644
+--- a/docs/state.md
++++ b/docs/state.md
+@@ -1,5 +1,28 @@
+ # Current research state
+ 
++## Riemannian Frechet means with analytic gradients: d_0, delta_c, delta_perp (2026-12-07)
++
++`fisher_rao.mean.riemannian_frechet_mean(means, covariances, kind in {'d0','c','perp'})`:
++Frechet mean argmin_P (1/2N) sum_i dist2(P, P_i), center first, by Riemannian gradient descent
++in the Fisher metric, Armijo backtracking, second-order retraction r = x + Xx/2,
++Q = I + X + (XX - xx^T)/2 at N(0, I), start = arithmetic mean, data affinely normalized first.
++Replaces finite differences (`frechet_mean`) for d_0; the BFGS `triangle_frechet_mean` is kept.
++
++- d_0 gradient (`_d0_terms`, **derived and checked**): T = E C^{-1} E / 4 + u u^T / 2 = Z Z^T - I
++  with E = C - I - u u^T/2, d_0^2/2 = sum asinh^2(sqrt(lambda(T))); dTr f(T) = Tr(K dT),
++  g_u = (K - B) u, G_C = B - R K R^T/4, B = (RK + KR^T)/4, R = C^{-1}E; Riemannian gradient at
++  the center g = -g_u, H = -sym(g_u u^T) - C G_C - G_C C. Derivation from a user note
++  (2026-12-07), rechecked by hand; tests: objective = pairwise `dist2_d0`, directional
++  derivatives vs finite differences (incl. u = 0, C = I, C = 2I), center = `frechet_mean`
++  with d_0 (n = 4, N = 12) to 1e-5 with a lower objective.
++- Triangles: Riemannian gradient g = L^T g_m, H = 2 L^T G L from `_triangle_terms`; centers
++  match `triangle_frechet_mean` to 1e-6 (n = 4).
++- Limit: the Armijo test on objective values cannot resolve gradient norms below
++  ~sqrt(eps * F) (~1e-8 for F = O(1)); smaller tol ends with a line-search failure.
++- Cost at p = 107, N = 160 (synthetic, numerical observation): one d_0 objective+gradient pass
++  ~2.4 s, triangles ~0.7 s.
++- Tests: 88 pass. Not committed yet.
++
+ ## Moderate parent-gap MDM control (2026-10-19)
+ 
+ **Numerical observation.** After the extreme-parent stress test exposed Fisher
+diff --git a/fisher_rao/mean.py b/fisher_rao/mean.py
+index 06f2115..7df14f4 100644
+--- a/fisher_rao/mean.py
++++ b/fisher_rao/mean.py
+@@ -1,6 +1,8 @@
++import time
+ from typing import Callable
+ 
+ import numpy as np
++from scipy.linalg import solve_triangular
+ from scipy.optimize import minimize
+ 
+ from fisher_rao.mvn import exp_map_mvn, fisher_norm2, log_map_mvn
+@@ -450,3 +452,261 @@ def triangle_frechet_mean(
+                        messages=[str(r.message) for r in results])
+     covariance = iA @ Sigma @ iA.T
+     return center_mean + iA @ m, 0.5 * (covariance + covariance.T), diagnostics
++
++
++def _relative(m: np.ndarray, L: np.ndarray, means: np.ndarray,
++              covariances: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
++    """
++    Expresses MVNs relative to a center N(m, L L^T), which becomes N(0, I).
++
++    u_i = L^{-1} (mu_i - m) and C_i = L^{-1} Sigma_i L^{-T}, by triangular solves on all
++    covariances at once.
++
++    Parameters
++    ----------
++    m : ndarray
++        Center mean of shape (n_features,).
++    L : ndarray
++        Lower Cholesky factor of the center covariance, of shape (n_features, n_features).
++    means : ndarray
++        Means of shape (N, n_features).
++    covariances : ndarray
++        Covariances of shape (N, n_features, n_features).
++
++    Returns
++    -------
++    u : ndarray
++        Relative means of shape (N, n_features).
++    C : ndarray
++        Symmetric relative covariances of shape (N, n_features, n_features).
++    """
++    N, n = means.shape
++    u = solve_triangular(L, (means - m).T, lower=True).T
++    # Stack the matrices side by side, (n, N n), so that one solve applies L^{-1} to all of them.
++    Y = solve_triangular(L, covariances.transpose(1, 0, 2).reshape(n, N * n), lower=True)
++    Y = Y.reshape(n, N, n).transpose(1, 2, 0)                       # Y_i = (L^{-1} Sigma_i)^T
++    C = solve_triangular(L, Y.transpose(1, 0, 2).reshape(n, N * n), lower=True)
++    C = C.reshape(n, N, n).transpose(1, 0, 2)                       # C_i = L^{-1} Sigma_i L^{-T}
++    return u, 0.5 * (C + C.transpose(0, 2, 1))
++
++
++def _d0_terms(u: np.ndarray, C: np.ndarray) -> tuple[float, np.ndarray, np.ndarray]:
++    """
++    Objective (1/2N) sum_i d_0^2(P, P_i) of a d_0 Frechet mean and its Riemannian gradient
++    with respect to the center P, the center being N(0, I) after normalization (_relative).
++
++    With D = I + u u^T / 2, E = C - D, R = C^{-1} E and T = E R / 4 + u u^T / 2 = Z Z^T - I
++    (Z of fisher_rao.distance.dist2_d0, T symmetric PSD), d_0^2 / 2 = sum_j asinh^2(sqrt(lambda_j(T))).
++    With f(s) = asinh^2(sqrt(s)), K = f'(T) (f'(0) = 1) and B = (R K + K R^T) / 4, the
++    Euclidean gradients in (u, C) are g_u = (K - B) u and G_C = B - R K R^T / 4. A center
++    variation (x, X) at N(0, I) moves (u, C) by (-x - X u / 2, -(X C + C X) / 2), so the
++    Riemannian gradient (Fisher metric x^T y + Tr(X Y) / 2 at N(0, I)) is
++    g = -g_u, H = -sym(g_u u^T) - C G_C - G_C C, averaged over i.
++
++    Parameters
++    ----------
++    u : ndarray
++        Relative means of shape (N, n_features).
++    C : ndarray
++        SPD relative covariances of shape (N, n_features, n_features).
++
++    Returns
++    -------
++    float
++        Objective (1/2N) sum_i d_0^2.
++    ndarray
++        Riemannian gradient g in the mean, of shape (n_features,).
++    ndarray
++        Symmetric Riemannian gradient H in the covariance, of shape (n_features, n_features).
++    """
++    n = u.shape[1]
++    uu = u[:, :, None] * u[:, None, :]
++    E = C - np.eye(n) - 0.5 * uu
++    R = np.linalg.solve(C, E)
++    T = 0.25 * E @ R + 0.5 * uu
++    lam, U = np.linalg.eigh(0.5 * (T + T.transpose(0, 2, 1)))
++    lam = np.maximum(lam, 0.0)          # T is PSD: only rounding errors are clipped
++    s = np.sqrt(lam)
++    a = np.arcsinh(s)
++    # f'(s) = asinh(sqrt(s)) / (sqrt(s) sqrt(1 + s)) = 1 - 2 s / 3 + O(s^2).
++    w = 1.0 - 2.0 * lam / 3.0
++    np.divide(a, s * np.sqrt(1.0 + lam), out=w, where=lam > 1e-8)
++    K = (U * w[:, None, :]) @ U.transpose(0, 2, 1)
++    RT = R.transpose(0, 2, 1)
++    B = 0.25 * (R @ K + K @ RT)
++    g_u = np.einsum('nij,nj->ni', K - B, u)
++    G_C = B - 0.25 * R @ K @ RT
++    sym_gu = 0.5 * (g_u[:, :, None] * u[:, None, :] + u[:, :, None] * g_u[:, None, :])
++    H = -(sym_gu + C @ G_C + G_C @ C).mean(axis=0)
++    return float(np.sum(a**2, axis=1).mean()), -g_u.mean(axis=0), 0.5 * (H + H.T)
++
++
++def _center_terms(kind: str, m: np.ndarray, Sigma: np.ndarray, data: dict
++                  ) -> tuple[float, np.ndarray, np.ndarray, np.ndarray]:
++    """
++    Objective (1/2N) sum_i dist2(P, P_i) of a Frechet mean and its Riemannian gradient at the
++    center P = N(m, Sigma), in the coordinates where P is N(0, I).
++
++    A variation (x, X) of N(0, I) is the variation (L x, L X L^T) of P, Sigma = L L^T.
++    For the triangle divergences, the Euclidean gradient (g_m, G) of _triangle_terms gives
++    g = L^T g_m and H = 2 L^T G L.
++
++    Parameters
++    ----------
++    kind : {'d0', 'c', 'perp'}
++        d_0 (fisher_rao.distance.dist2_d0), delta_c or delta_perp (center first).
++    m : ndarray
++        Center mean of shape (n_features,).
++    Sigma : ndarray
++        SPD center covariance of shape (n_features, n_features).
++    data : dict
++        means (N, n_features) and covariances (N, n_features, n_features); for the triangles
++        also whiteners and logdets, see _triangle_terms.
++
++    Returns
++    -------
++    float
++        Objective value.
++    ndarray
++        Riemannian gradient g in the mean, of shape (n_features,).
++    ndarray
++        Riemannian gradient H in the covariance, of shape (n_features, n_features).
++    ndarray
++        Lower Cholesky factor L of Sigma.
++
++    Raises
++    ------
++    ValueError
++        If kind is unknown.
++    """
++    L = np.linalg.cholesky(Sigma)
++    if kind == 'd0':
++        value, g, H = _d0_terms(*_relative(m, L, data['means'], data['covariances']))
++        return value, g, H, L
++    if kind in ('c', 'perp'):
++        value, g_m, G = _triangle_terms(m, Sigma, data['means'], data['whiteners'], data['logdets'], kind)
++        return value, L.T @ g_m, 2 * L.T @ G @ L, L
++    raise ValueError(f"kind must be 'd0', 'c' or 'perp', got {kind!r}")
++
++
++def riemannian_frechet_mean(
++    means: np.ndarray,
++    covariances: np.ndarray,
++    kind: str,
++    max_iter: int = 50,
++    tol: float = 1e-6,
++    armijo: float = 1e-4,
++    max_backtracks: int = 30,
++    callback: Callable[[int, float, float, float], None] | None = None,
++) -> tuple[np.ndarray, np.ndarray, dict]:
++    """
++    Computes a Frechet mean argmin_P (1/2N) sum_i dist2(P, P_i) of MVNs, center first, by
++    Riemannian gradient descent in the Fisher metric, with analytic gradients.
++
++    The data are first normalized by the affine map of their arithmetic mean (all three
++    divergences are affine-invariant) and the center is mapped back. Start: arithmetic
++    mean. At the current center P = N(m, L L^T), the Riemannian gradient (g, H) is computed
++    in the coordinates where P is N(0, I) (_center_terms); the step (x, X) = -alpha (g, H)
++    goes through the second-order retraction of the Fisher geodesic at N(0, I),
++    r = x + X x / 2, Q = I + X + (X X - x x^T) / 2, m <- m + L r, Sigma <- L Q L^T.
++    Armijo backtracking (alpha halved) from min(1, 2 alpha_previous); a step is rejected if
++    Q is not SPD. Stops when the Fisher norm sqrt(|g|^2 + |H|_F^2 / 2) < tol or after
++    max_iter iterations. Because the Armijo test compares objective values, gradient norms
++    below about sqrt(machine epsilon * objective) cannot be resolved: a smaller tol ends
++    with a line-search failure. The result is a stationary point at best, not a certified global
++    minimum; with a small max_iter it may not be stationary: read diagnostics['converged'].
++
++    Parameters
++    ----------
++    means : ndarray
++        Means of shape (N, n_features).
++    covariances : ndarray
++        SPD covariances of shape (N, n_features, n_features).
++    kind : {'d0', 'c', 'perp'}
++        d_0 (fisher_rao.distance.dist2_d0), delta_c (dist2_delta_c) or delta_perp
++        (dist2_delta_perp).
++    max_iter : int, optional
++        Maximum number of iterations (default 50).
++    tol : float, optional
++        Tolerance on the Fisher norm of the Riemannian gradient (default 1e-6).
++    armijo : float, optional
++        Sufficient-decrease constant of the Armijo condition (default 1e-4).
++    max_backtracks : int, optional
++        Maximum number of step halvings per iteration (default 30).
++    callback : callable, optional
++        Called as callback(iteration, objective, grad_norm, step) after every iteration
++        (iteration 0 is the start, with step 0), e.g. to log progress.
++
++    Returns
++    -------
++    mean : ndarray
++        Center mean of shape (n_features,).
++    covariance : ndarray
++        SPD center covariance of shape (n_features, n_features).
++    diagnostics : dict
++        objective and grad_norm at the returned center, converged, n_iter, n_evals, message,
++        runtime (s), and the histories objectives, grad_norms, steps.
++
++    Raises
++    ------
++    ValueError
++        If kind is unknown or a covariance is not SPD.
++    """
++    start_time = time.perf_counter()
++    n = means.shape[1]
++    center_mean, center_cov = arithmetic_mean(means, covariances)
++    A = np.linalg.cholesky(center_cov)
++    norm_means, norm_covs = _relative(center_mean, A, means, covariances)
++    lam, U = np.linalg.eigh(norm_covs)
++    if not (lam > 0).all():
++        raise ValueError('every covariance must be SPD')
++    data = dict(means=norm_means, covariances=norm_covs,
++                whiteners=(U * lam[:, None, :]**-0.5) @ U.transpose(0, 2, 1),
++                logdets=np.sum(np.log(lam), axis=1))
++
++    m, Sigma = np.zeros(n), np.eye(n)
++    value, g, H, L = _center_terms(kind, m, Sigma, data)
++    grad_norm = float(np.sqrt(g @ g + 0.5 * np.sum(H**2)))
++    objectives, grad_norms, steps = [value], [grad_norm], []
++    if callback is not None:
++        callback(0, value, grad_norm, 0.0)
++    n_evals, alpha, converged, message = 1, 0.5, grad_norm < tol, 'tolerance reached'
++
++    for iteration in range(1, max_iter + 1):
++        if converged:
++            break
++        alpha = min(1.0, 2 * alpha)
++        for _ in range(max_backtracks):
++            x, X = -alpha * g, -alpha * H
++            Q = np.eye(n) + X + 0.5 * (X @ X - np.outer(x, x))
++            if np.linalg.eigvalsh(Q)[0] > 0:
++                m_new = m + L @ (x + 0.5 * X @ x)
++                Sigma_new = L @ Q @ L.T
++                Sigma_new = 0.5 * (Sigma_new + Sigma_new.T)
++                trial = _center_terms(kind, m_new, Sigma_new, data)
++                n_evals += 1
++                if trial[0] <= value - armijo * alpha * grad_norm**2:
++                    break
++            alpha /= 2
++        else:
++            message = f'line search failed after {max_backtracks} halvings'
++            break
++        m, Sigma = m_new, Sigma_new
++        value, g, H, L = trial
++        grad_norm = float(np.sqrt(g @ g + 0.5 * np.sum(H**2)))
++        objectives.append(value)
++        grad_norms.append(grad_norm)
++        steps.append(alpha)
++        if callback is not None:
++            callback(iteration, value, grad_norm, alpha)
++        converged = grad_norm < tol
++    else:
++        if not converged:
++            message = f'max_iter = {max_iter} reached'
++
++    covariance = A @ Sigma @ A.T
++    diagnostics = dict(objective=float(value), grad_norm=grad_norm, converged=bool(converged),
++                       n_iter=len(steps), n_evals=n_evals, message=message,
++                       runtime=time.perf_counter() - start_time,
++                       objectives=[float(v) for v in objectives], grad_norms=grad_norms, steps=steps)
++    return center_mean + A @ m, 0.5 * (covariance + covariance.T), diagnostics
+diff --git a/test/test_mean.py b/test/test_mean.py
+index 06ca678..726b19e 100644
+--- a/test/test_mean.py
++++ b/test/test_mean.py
+@@ -3,7 +3,8 @@ import numpy as np
+ from scipy.linalg import sqrtm
+ from fisher_rao.distance import dist2_L2, dist2_d0, dist2_dF, dist2_delta_c, dist2_delta_perp
+ from fisher_rao.mean import (arithmetic_mean, geometric_mean, geometric_mean_mvn, frechet_mean,
+-                      triangle_frechet_mean, _triangle_objective, _pack, _unpack)
++                      triangle_frechet_mean, riemannian_frechet_mean, _triangle_objective, _pack,
++                      _unpack, _center_terms, _relative, _d0_terms)
+ from fisher_rao.mvn import fisher_norm2, log_map_mvn
+ from fisher_rao.simulated_data import random_SPD, random_MVNs
+ 
+@@ -217,5 +218,115 @@ class TestTriangleFrechetMean(unittest.TestCase):
+             self.assertTrue((np.linalg.eigvalsh(S) > 0).all())
+ 
+ 
++class TestRiemannianFrechetMean(unittest.TestCase):
++    DIVERGENCES = {'d0': dist2_d0, 'c': dist2_delta_c, 'perp': dist2_delta_perp}
++
++    def setUp(self):
++        rng = np.random.default_rng(5)
++        n, N = 4, 12
++        self.means = rng.normal(size=(N, n))
++        X = rng.normal(size=(N, n, n))
++        self.covs = X @ X.transpose(0, 2, 1) / n + 0.3 * np.eye(n)
++        # Edge cases: an observation equal to the center (u = 0, C = I) and one with u = 0 and
++        # C = 2 I (multiple spectrum), the center being N(m, S) below.
++        G = rng.normal(size=(n, n))
++        self.m, self.S = rng.normal(size=n), G @ G.T / n + np.eye(n)
++        self.means[0], self.covs[0] = self.m, self.S
++        self.means[1], self.covs[1] = self.m, 2 * self.S
++        lam, U = np.linalg.eigh(self.covs)
++        self.data = dict(means=self.means, covariances=self.covs,
++                         whiteners=(U * lam[:, None, :]**-0.5) @ U.transpose(0, 2, 1),
++                         logdets=np.sum(np.log(lam), axis=1))
++
++    def objective(self, kind, m, S):
++        return np.mean([self.DIVERGENCES[kind](m, S, mu, C) for mu, C in zip(self.means, self.covs)]) / 2
++
++    def test_objective_matches_pairwise_divergences(self):
++        for kind in self.DIVERGENCES:
++            value = _center_terms(kind, self.m, self.S, self.data)[0]
++            self.assertAlmostEqual(value / self.objective(kind, self.m, self.S), 1.0, places=11)
++
++    def test_relative_coordinates(self):
++        L = np.linalg.cholesky(self.S)
++        u, C = _relative(self.m, L, self.means, self.covs)
++        iL = np.linalg.inv(L)
++        np.testing.assert_allclose(u, (self.means - self.m) @ iL.T, atol=1e-12)
++        np.testing.assert_allclose(C, iL @ self.covs @ iL.T, atol=1e-12)
++
++    def test_riemannian_gradient_matches_directional_derivatives(self):
++        # dF along the center variation (L x, L X L^T) equals g^T x + Tr(H X) / 2.
++        rng = np.random.default_rng(6)
++        eps = 1e-5
++        for kind in self.DIVERGENCES:
++            _, g, H, L = _center_terms(kind, self.m, self.S, self.data)
++            for _ in range(5):
++                x, Y = rng.normal(size=4), rng.normal(size=(4, 4))
++                X = Y + Y.T
++                plus = self.objective(kind, self.m + eps * L @ x, L @ (np.eye(4) + eps * X) @ L.T)
++                minus = self.objective(kind, self.m - eps * L @ x, L @ (np.eye(4) - eps * X) @ L.T)
++                self.assertAlmostEqual((plus - minus) / (2 * eps), g @ x + 0.5 * np.sum(H * X), places=6)
++
++    def test_d0_gradient_vanishes_at_identical_data(self):
++        # All observations equal to the center: u = 0, C = I, T = 0 (fully multiple spectrum).
++        u, C = np.zeros((3, 4)), np.repeat(np.eye(4)[None], 3, axis=0)
++        value, g, H = _d0_terms(u, C)
++        self.assertEqual(value, 0.0)
++        np.testing.assert_allclose(g, 0, atol=1e-15)
++        np.testing.assert_allclose(H, 0, atol=1e-15)
++
++    def test_single_observation_is_its_own_center(self):
++        for kind in self.DIVERGENCES:
++            m, S, info = riemannian_frechet_mean(self.means[2:3], self.covs[2:3], kind)
++            self.assertTrue(info['converged'])
++            np.testing.assert_allclose(m, self.means[2], atol=1e-10)
++            np.testing.assert_allclose(S, self.covs[2], atol=1e-10)
++
++    def test_triangle_centers_match_bfgs(self):
++        for kind in ('c', 'perp'):
++            m, S, info = riemannian_frechet_mean(self.means, self.covs, kind, max_iter=2000, tol=1e-9)
++            m_ref, S_ref, _ = triangle_frechet_mean(self.means, self.covs, kind, tol=1e-10)
++            self.assertTrue(info['converged'])
++            np.testing.assert_allclose(m, m_ref, atol=1e-6)
++            np.testing.assert_allclose(S, S_ref, atol=1e-6)
++
++    def test_d0_center_matches_finite_difference_frechet_mean(self):
++        # tol = 1e-8: the Armijo test on F = O(1) cannot resolve gradient norms below ~sqrt(eps).
++        m, S, info = riemannian_frechet_mean(self.means, self.covs, 'd0', max_iter=2000, tol=1e-8)
++        m_ref, S_ref = frechet_mean(self.means, self.covs, dist2_d0, init=(m, S))
++        self.assertTrue(info['converged'])
++        self.assertLessEqual(info['objective'], self.objective('d0', m_ref, S_ref) + 1e-12)
++        np.testing.assert_allclose(m, m_ref, atol=1e-5)
++        np.testing.assert_allclose(S, S_ref, atol=1e-5)
++
++    def test_equal_means_give_spd_geometric_mean(self):
++        # d_0 = d_F = d_SPD / sqrt(2) when the means are equal (all three divergences).
++        same = np.repeat(self.means[2:3], len(self.covs), axis=0)
++        G = geometric_mean(self.covs, max_iter=500, tol=1e-13)
++        for kind in self.DIVERGENCES:
++            m, S, _ = riemannian_frechet_mean(same, self.covs, kind, max_iter=2000, tol=1e-10)
++            np.testing.assert_allclose(m, self.means[2], atol=1e-8)
++            np.testing.assert_allclose(S, G, atol=1e-7)
++
++    def test_affine_equivariance(self):
++        A = np.array([[1.2, .3, 0., .1], [-.2, .8, .5, 0.], [.1, 0., 1.5, -.3], [0., .4, 0., .9]])
++        b = np.array([1., -2., .5, 3.])
++        for kind in self.DIVERGENCES:
++            m, S, _ = riemannian_frechet_mean(self.means, self.covs, kind, max_iter=10)
++            m_t, S_t, _ = riemannian_frechet_mean(self.means @ A.T + b, A @ self.covs @ A.T, kind, max_iter=10)
++            np.testing.assert_allclose(m_t, A @ m + b, atol=1e-8)
++            np.testing.assert_allclose(S_t, A @ S @ A.T, atol=1e-8)
++
++    def test_max_iter_and_monotone_objective(self):
++        log = []
++        for kind in self.DIVERGENCES:
++            _, S, info = riemannian_frechet_mean(self.means, self.covs, kind, max_iter=3,
++                                                 tol=1e-14, callback=lambda *a: log.append(a))
++            self.assertFalse(info['converged'])
++            self.assertEqual(info['n_iter'], 3)
++            self.assertTrue(np.all(np.diff(info['objectives']) < 0))
++            self.assertTrue((np.linalg.eigvalsh(S) > 0).all())
++        self.assertEqual(len(log), 3 * 4)
++
++
+ if __name__ == "__main__":
+     unittest.main()
