@@ -141,9 +141,10 @@ Statistiques descriptives sur les 575 patchs (médianes par classe sauf mention 
     -> les covariances varient 2 à 4 fois plus à l'intérieur d'une classe qu'entre classes.
   - Dans la partie moyenne : la distance de Mahalanobis de mu_i par rapport à Sigma_j, pour deux
     patchs i, j de la même classe, est très grande (médiane 94 Health, 141 Other, 73 Rust,
-    200 paires par classe). Dans la métrique de Fisher, deux patchs de la même classe sont donc
-    déjà très loin l'un de l'autre : la partie moyenne est probablement le terme dominant de d_0
-    (hypothèse, non mesurée).
+    200 paires par classe). Mais d_0 compresse ces écarts (croissance logarithmique) : sur 40
+    paires de patchs tirées au hasard, d_0^2 en annulant les moyennes vaut en médiane 76 % de
+    d_0^2 complet (médianes 390 vs 520). La partie covariance pèse donc plus que la partie
+    moyenne (mesuré 2026-12-08 ; d_0^2 n'est pas additif, ce rapport est indicatif).
 
 3.4 Ce que ça explique (heuristique)
   - Other se distingue par la forme de son spectre (plus plat) et par des covariances plus

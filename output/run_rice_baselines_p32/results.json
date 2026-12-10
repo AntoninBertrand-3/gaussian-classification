@@ -1,0 +1,1296 @@
+{
+ "experiment": "rice seeds HSI, mean-only and covariance-only baselines, split grouped by bundle",
+ "data": {
+  "source": "data\\rice_seeds",
+  "species": [
+   "BC15",
+   "CT286",
+   "CH12",
+   "NepCoTien",
+   "NepThomBacHai",
+   "AH1000",
+   "HaPhat28",
+   "KhangDan18",
+   "LocTroi183",
+   "LTH35"
+  ],
+  "n_kernels": 960,
+  "class_counts": [
+   96,
+   96,
+   96,
+   96,
+   96,
+   96,
+   96,
+   96,
+   96,
+   96
+  ],
+  "excluded_short": [],
+  "reference_run": "output\\run_rice_p32"
+ },
+ "preprocessing": "as scripts.run_rice_classification --bin-width 8: raw counts, all 256 bands averaged in groups of 8 (p = 32), 1/n covariances, kernels with < 2p pixels excluded; descriptors identical to the reference (stems checked)",
+ "split": {
+  "kind": "grouped by bundle: fold b tests on bundle b + 1, trains on the other bundle",
+  "caveat": "species and acquisition batch are partly confounded (batch 20170203 holds only KhangDan18-01 and NepThomBacHai-02)"
+ },
+ "methods": {
+  "mean_euclid": "center = arithmetic mean of mu_i, squared Euclidean distance",
+  "mean_mahal": "center = arithmetic mean of mu_i, Mahalanobis with pooled within-class covariance of mu_i (training fold, denominator N - K), no regularization",
+  "cov_only": "d_0 with means set to 0: center = riemannian_frechet_mean(0, Sigma_i, 'd0', max_iter=300, tol=1e-06), start arithmetic mean; prediction d_SPD^2 = dist2_Fisher = 2 d_0^2 at equal means",
+  "d0": "reference run, d_0^2",
+  "c": "reference run, delta_c^2",
+  "perp": "reference run, delta_perp^2"
+ },
+ "prediction": "argmin_k dist2(center_k, P)",
+ "uncertainty": "paired per-cube accuracy differences, percentile bootstrap over the 20 cubes, 10000 resamples, seed 0",
+ "fisher_rao": {
+  "commit": "91a11ee3e935704d5c386f13428381fee57583f5",
+  "clean": false,
+  "diff_file": "output\\run_rice_baselines_p32\\fisher_rao.diff",
+  "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "untracked": [
+   "fisher_rao.egg-info/PKG-INFO",
+   "fisher_rao.egg-info/SOURCES.txt",
+   "fisher_rao.egg-info/dependency_links.txt",
+   "fisher_rao.egg-info/requires.txt",
+   "fisher_rao.egg-info/top_level.txt"
+  ]
+ },
+ "environment": {
+  "python": "3.11.4",
+  "numpy": "2.3.1"
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "test_bundle": 1,
+   "n_train": 480,
+   "n_test": 480,
+   "log10_cond_W": 7.402068117081156,
+   "cov_only_centers": [
+    {
+     "objective": 3.128185413363127,
+     "grad_norm": 6.231846462814662e-07,
+     "converged": true,
+     "n_iter": 9,
+     "message": "tolerance reached",
+     "runtime": 0.11477150000064285,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.070280062475529,
+     "grad_norm": 3.6922649709657926e-07,
+     "converged": true,
+     "n_iter": 9,
+     "message": "tolerance reached",
+     "runtime": 0.10667079999984708,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.093444582868018,
+     "grad_norm": 6.108129355056748e-07,
+     "converged": true,
+     "n_iter": 9,
+     "message": "tolerance reached",
+     "runtime": 0.1100760999997874,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.059723503455038,
+     "grad_norm": 2.6879068273657736e-07,
+     "converged": true,
+     "n_iter": 9,
+     "message": "tolerance reached",
+     "runtime": 0.10774380000111705,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 2.6668921170770292,
+     "grad_norm": 4.834746995351959e-07,
+     "converged": true,
+     "n_iter": 8,
+     "message": "tolerance reached",
+     "runtime": 0.09869679999974323,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.8506190701426655,
+     "grad_norm": 4.035849956384269e-07,
+     "converged": true,
+     "n_iter": 11,
+     "message": "tolerance reached",
+     "runtime": 0.13804370000070776,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.1968089398716106,
+     "grad_norm": 5.078967687054733e-07,
+     "converged": true,
+     "n_iter": 9,
+     "message": "tolerance reached",
+     "runtime": 0.11225060000106168,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.4243822542729485,
+     "grad_norm": 4.89255699298321e-07,
+     "converged": true,
+     "n_iter": 10,
+     "message": "tolerance reached",
+     "runtime": 0.12646199999835517,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.3114162260444195,
+     "grad_norm": 6.932788726914721e-07,
+     "converged": true,
+     "n_iter": 9,
+     "message": "tolerance reached",
+     "runtime": 0.11259659999996074,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.3055205354578887,
+     "grad_norm": 3.839693002156386e-07,
+     "converged": true,
+     "n_iter": 10,
+     "message": "tolerance reached",
+     "runtime": 0.12627969999994093,
+     "center_mean_norm": 0.0
+    }
+   ],
+   "cov_only_time": 1.580981700000848,
+   "accuracy": {
+    "mean_euclid": 0.22291666666666668,
+    "mean_mahal": 0.6604166666666667,
+    "cov_only": 0.4791666666666667
+   }
+  },
+  {
+   "fold": 1,
+   "test_bundle": 2,
+   "n_train": 480,
+   "n_test": 480,
+   "log10_cond_W": 7.401228976533708,
+   "cov_only_centers": [
+    {
+     "objective": 3.1501206759398266,
+     "grad_norm": 9.425804209145574e-07,
+     "converged": true,
+     "n_iter": 9,
+     "message": "tolerance reached",
+     "runtime": 0.11344989999997779,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.2109150913285838,
+     "grad_norm": 8.032239781370922e-07,
+     "converged": true,
+     "n_iter": 9,
+     "message": "tolerance reached",
+     "runtime": 0.11473910000131582,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.110357551108342,
+     "grad_norm": 5.276835258868673e-07,
+     "converged": true,
+     "n_iter": 9,
+     "message": "tolerance reached",
+     "runtime": 0.11495740000100341,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.023029935907369,
+     "grad_norm": 5.494131852308991e-07,
+     "converged": true,
+     "n_iter": 9,
+     "message": "tolerance reached",
+     "runtime": 0.11151590000008582,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.3650027652385144,
+     "grad_norm": 5.301255594189368e-07,
+     "converged": true,
+     "n_iter": 10,
+     "message": "tolerance reached",
+     "runtime": 0.1230187000001024,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.8978665576167675,
+     "grad_norm": 4.824899263771661e-07,
+     "converged": true,
+     "n_iter": 11,
+     "message": "tolerance reached",
+     "runtime": 0.13690150000002177,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.468417380480853,
+     "grad_norm": 5.370580207522133e-07,
+     "converged": true,
+     "n_iter": 10,
+     "message": "tolerance reached",
+     "runtime": 0.12465739999970538,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 2.579594430574428,
+     "grad_norm": 4.4677465756128975e-07,
+     "converged": true,
+     "n_iter": 7,
+     "message": "tolerance reached",
+     "runtime": 0.09520530000008876,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.335365286341755,
+     "grad_norm": 5.464574594707365e-07,
+     "converged": true,
+     "n_iter": 9,
+     "message": "tolerance reached",
+     "runtime": 0.114704100000381,
+     "center_mean_norm": 0.0
+    },
+    {
+     "objective": 3.2070090500532147,
+     "grad_norm": 5.965225562649287e-07,
+     "converged": true,
+     "n_iter": 10,
+     "message": "tolerance reached",
+     "runtime": 0.11991680000028282,
+     "center_mean_norm": 0.0
+    }
+   ],
+   "cov_only_time": 1.5897306999995635,
+   "accuracy": {
+    "mean_euclid": 0.19375,
+    "mean_mahal": 0.6729166666666667,
+    "cov_only": 0.5104166666666666
+   }
+  }
+ ],
+ "summary": {
+  "mean_euclid": {
+   "accuracy_per_fold": [
+    0.22291666666666668,
+    0.19375
+   ],
+   "pooled": {
+    "accuracy": 0.20833333333333334,
+    "recall": [
+     0.07291666666666667,
+     0.3333333333333333,
+     0.13541666666666666,
+     0.5416666666666666,
+     0.0,
+     0.34375,
+     0.08333333333333333,
+     0.0625,
+     0.4375,
+     0.07291666666666667
+    ],
+    "macro_f1": 0.18917565548017154,
+    "confusion": [
+     [
+      7,
+      4,
+      2,
+      12,
+      14,
+      23,
+      1,
+      10,
+      17,
+      6
+     ],
+     [
+      0,
+      32,
+      17,
+      4,
+      1,
+      1,
+      6,
+      13,
+      22,
+      0
+     ],
+     [
+      2,
+      14,
+      13,
+      22,
+      11,
+      11,
+      4,
+      4,
+      12,
+      3
+     ],
+     [
+      0,
+      7,
+      11,
+      52,
+      12,
+      4,
+      6,
+      1,
+      2,
+      1
+     ],
+     [
+      4,
+      9,
+      4,
+      28,
+      0,
+      9,
+      6,
+      17,
+      12,
+      7
+     ],
+     [
+      8,
+      2,
+      4,
+      15,
+      17,
+      33,
+      2,
+      3,
+      9,
+      3
+     ],
+     [
+      1,
+      4,
+      6,
+      12,
+      12,
+      16,
+      8,
+      10,
+      17,
+      10
+     ],
+     [
+      5,
+      1,
+      1,
+      0,
+      21,
+      10,
+      0,
+      6,
+      46,
+      6
+     ],
+     [
+      0,
+      7,
+      4,
+      0,
+      4,
+      2,
+      5,
+      20,
+      42,
+      12
+     ],
+     [
+      3,
+      3,
+      7,
+      4,
+      12,
+      24,
+      4,
+      7,
+      25,
+      7
+     ]
+    ]
+   }
+  },
+  "mean_mahal": {
+   "accuracy_per_fold": [
+    0.6604166666666667,
+    0.6729166666666667
+   ],
+   "pooled": {
+    "accuracy": 0.6666666666666666,
+    "recall": [
+     0.8541666666666666,
+     0.8541666666666666,
+     0.8125,
+     0.90625,
+     0.0,
+     0.6979166666666666,
+     0.75,
+     0.0,
+     0.9583333333333334,
+     0.8333333333333334
+    ],
+    "macro_f1": 0.634477863210347,
+    "confusion": [
+     [
+      82,
+      1,
+      0,
+      0,
+      1,
+      1,
+      4,
+      2,
+      0,
+      5
+     ],
+     [
+      0,
+      82,
+      5,
+      0,
+      0,
+      0,
+      7,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      6,
+      78,
+      0,
+      0,
+      1,
+      9,
+      0,
+      0,
+      2
+     ],
+     [
+      0,
+      0,
+      0,
+      87,
+      7,
+      0,
+      0,
+      1,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      1,
+      44,
+      0,
+      1,
+      0,
+      48,
+      0,
+      2
+     ],
+     [
+      1,
+      1,
+      0,
+      2,
+      0,
+      67,
+      7,
+      0,
+      0,
+      18
+     ],
+     [
+      1,
+      3,
+      8,
+      0,
+      0,
+      2,
+      72,
+      0,
+      2,
+      8
+     ],
+     [
+      29,
+      0,
+      6,
+      0,
+      48,
+      0,
+      6,
+      0,
+      0,
+      7
+     ],
+     [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      92,
+      2
+     ],
+     [
+      1,
+      0,
+      0,
+      0,
+      0,
+      7,
+      6,
+      1,
+      1,
+      80
+     ]
+    ]
+   }
+  },
+  "cov_only": {
+   "accuracy_per_fold": [
+    0.4791666666666667,
+    0.5104166666666666
+   ],
+   "pooled": {
+    "accuracy": 0.4947916666666667,
+    "recall": [
+     0.3645833333333333,
+     0.6979166666666666,
+     0.6458333333333334,
+     0.84375,
+     0.19791666666666666,
+     0.40625,
+     0.34375,
+     0.3541666666666667,
+     0.75,
+     0.34375
+    ],
+    "macro_f1": 0.48695225125611163,
+    "confusion": [
+     [
+      35,
+      1,
+      7,
+      4,
+      8,
+      15,
+      7,
+      9,
+      2,
+      8
+     ],
+     [
+      0,
+      67,
+      1,
+      9,
+      0,
+      0,
+      4,
+      1,
+      10,
+      4
+     ],
+     [
+      0,
+      8,
+      62,
+      7,
+      0,
+      1,
+      6,
+      4,
+      1,
+      7
+     ],
+     [
+      1,
+      6,
+      1,
+      81,
+      5,
+      2,
+      0,
+      0,
+      0,
+      0
+     ],
+     [
+      13,
+      1,
+      2,
+      29,
+      19,
+      5,
+      1,
+      23,
+      0,
+      3
+     ],
+     [
+      13,
+      3,
+      2,
+      6,
+      7,
+      39,
+      1,
+      22,
+      0,
+      3
+     ],
+     [
+      3,
+      6,
+      10,
+      8,
+      1,
+      2,
+      33,
+      16,
+      3,
+      14
+     ],
+     [
+      8,
+      2,
+      0,
+      0,
+      12,
+      8,
+      2,
+      34,
+      2,
+      28
+     ],
+     [
+      0,
+      5,
+      4,
+      1,
+      0,
+      1,
+      3,
+      5,
+      72,
+      5
+     ],
+     [
+      0,
+      4,
+      11,
+      3,
+      7,
+      4,
+      4,
+      24,
+      6,
+      33
+     ]
+    ]
+   }
+  },
+  "d0": {
+   "accuracy_per_fold": [
+    0.42291666666666666,
+    0.45416666666666666
+   ],
+   "pooled": {
+    "accuracy": 0.43854166666666666,
+    "recall": [
+     0.5729166666666666,
+     0.7604166666666666,
+     0.40625,
+     0.7083333333333334,
+     0.020833333333333332,
+     0.5416666666666666,
+     0.3541666666666667,
+     0.0,
+     0.6979166666666666,
+     0.3229166666666667
+    ],
+    "macro_f1": 0.42860754361323317,
+    "confusion": [
+     [
+      55,
+      2,
+      5,
+      9,
+      2,
+      6,
+      0,
+      11,
+      1,
+      5
+     ],
+     [
+      0,
+      73,
+      3,
+      2,
+      0,
+      0,
+      4,
+      1,
+      10,
+      3
+     ],
+     [
+      2,
+      18,
+      39,
+      9,
+      0,
+      3,
+      12,
+      4,
+      3,
+      6
+     ],
+     [
+      3,
+      2,
+      9,
+      68,
+      11,
+      2,
+      0,
+      0,
+      0,
+      1
+     ],
+     [
+      8,
+      1,
+      0,
+      22,
+      2,
+      13,
+      1,
+      45,
+      0,
+      4
+     ],
+     [
+      4,
+      1,
+      5,
+      5,
+      4,
+      52,
+      6,
+      11,
+      0,
+      8
+     ],
+     [
+      4,
+      11,
+      12,
+      7,
+      2,
+      5,
+      34,
+      10,
+      1,
+      10
+     ],
+     [
+      17,
+      0,
+      2,
+      0,
+      49,
+      14,
+      1,
+      0,
+      0,
+      13
+     ],
+     [
+      3,
+      9,
+      8,
+      0,
+      0,
+      0,
+      0,
+      0,
+      67,
+      9
+     ],
+     [
+      3,
+      5,
+      12,
+      7,
+      1,
+      14,
+      4,
+      17,
+      2,
+      31
+     ]
+    ]
+   }
+  },
+  "c": {
+   "accuracy_per_fold": [
+    0.45208333333333334,
+    0.53125
+   ],
+   "pooled": {
+    "accuracy": 0.49166666666666664,
+    "recall": [
+     0.6979166666666666,
+     0.78125,
+     0.3854166666666667,
+     0.75,
+     0.052083333333333336,
+     0.6145833333333334,
+     0.4479166666666667,
+     0.0,
+     0.7291666666666666,
+     0.4583333333333333
+    ],
+    "macro_f1": 0.48390427131088404,
+    "confusion": [
+     [
+      67,
+      0,
+      2,
+      6,
+      2,
+      5,
+      1,
+      10,
+      0,
+      3
+     ],
+     [
+      0,
+      75,
+      1,
+      0,
+      0,
+      0,
+      6,
+      1,
+      11,
+      2
+     ],
+     [
+      2,
+      13,
+      37,
+      7,
+      0,
+      2,
+      17,
+      6,
+      3,
+      9
+     ],
+     [
+      6,
+      0,
+      6,
+      72,
+      8,
+      1,
+      1,
+      0,
+      0,
+      2
+     ],
+     [
+      7,
+      1,
+      0,
+      20,
+      5,
+      11,
+      4,
+      42,
+      0,
+      6
+     ],
+     [
+      1,
+      0,
+      3,
+      5,
+      4,
+      59,
+      2,
+      14,
+      1,
+      7
+     ],
+     [
+      4,
+      7,
+      6,
+      6,
+      2,
+      5,
+      43,
+      11,
+      2,
+      10
+     ],
+     [
+      17,
+      0,
+      1,
+      0,
+      48,
+      14,
+      0,
+      0,
+      0,
+      16
+     ],
+     [
+      3,
+      5,
+      7,
+      0,
+      0,
+      0,
+      0,
+      0,
+      70,
+      11
+     ],
+     [
+      5,
+      1,
+      6,
+      6,
+      1,
+      4,
+      3,
+      21,
+      5,
+      44
+     ]
+    ]
+   }
+  },
+  "perp": {
+   "accuracy_per_fold": [
+    0.41458333333333336,
+    0.4708333333333333
+   ],
+   "pooled": {
+    "accuracy": 0.4427083333333333,
+    "recall": [
+     0.5729166666666666,
+     0.75,
+     0.4375,
+     0.75,
+     0.052083333333333336,
+     0.4375,
+     0.3854166666666667,
+     0.0,
+     0.6875,
+     0.3541666666666667
+    ],
+    "macro_f1": 0.4372055125322068,
+    "confusion": [
+     [
+      55,
+      2,
+      5,
+      10,
+      0,
+      5,
+      0,
+      10,
+      1,
+      8
+     ],
+     [
+      0,
+      72,
+      2,
+      3,
+      0,
+      0,
+      4,
+      1,
+      11,
+      3
+     ],
+     [
+      1,
+      17,
+      42,
+      10,
+      0,
+      1,
+      11,
+      4,
+      2,
+      8
+     ],
+     [
+      1,
+      1,
+      7,
+      72,
+      12,
+      1,
+      0,
+      0,
+      0,
+      2
+     ],
+     [
+      6,
+      2,
+      1,
+      23,
+      5,
+      11,
+      0,
+      42,
+      0,
+      6
+     ],
+     [
+      3,
+      0,
+      7,
+      6,
+      7,
+      42,
+      5,
+      17,
+      1,
+      8
+     ],
+     [
+      4,
+      10,
+      11,
+      8,
+      1,
+      4,
+      37,
+      11,
+      0,
+      10
+     ],
+     [
+      17,
+      0,
+      2,
+      0,
+      49,
+      14,
+      1,
+      0,
+      0,
+      13
+     ],
+     [
+      2,
+      11,
+      6,
+      1,
+      0,
+      0,
+      0,
+      0,
+      66,
+      10
+     ],
+     [
+      3,
+      6,
+      11,
+      7,
+      2,
+      6,
+      5,
+      20,
+      2,
+      34
+     ]
+    ]
+   }
+  }
+ },
+ "paired_cube_bootstrap": {
+  "mean_euclid - mean_mahal": {
+   "mean": -0.45833333333333337,
+   "ci95": [
+    -0.5843749999999999,
+    -0.3260416666666667
+   ],
+   "cubes_better": 1,
+   "cubes_worse": 16,
+   "cubes_equal": 3
+  },
+  "mean_euclid - cov_only": {
+   "mean": -0.28645833333333337,
+   "ci95": [
+    -0.375,
+    -0.19791666666666666
+   ],
+   "cubes_better": 1,
+   "cubes_worse": 18,
+   "cubes_equal": 1
+  },
+  "mean_euclid - d0": {
+   "mean": -0.23020833333333335,
+   "ci95": [
+    -0.3083333333333333,
+    -0.15208333333333332
+   ],
+   "cubes_better": 1,
+   "cubes_worse": 17,
+   "cubes_equal": 2
+  },
+  "mean_euclid - c": {
+   "mean": -0.2833333333333333,
+   "ci95": [
+    -0.3760416666666667,
+    -0.18958333333333335
+   ],
+   "cubes_better": 1,
+   "cubes_worse": 17,
+   "cubes_equal": 2
+  },
+  "mean_euclid - perp": {
+   "mean": -0.23437499999999994,
+   "ci95": [
+    -0.31250000000000006,
+    -0.153125
+   ],
+   "cubes_better": 2,
+   "cubes_worse": 17,
+   "cubes_equal": 1
+  },
+  "mean_mahal - cov_only": {
+   "mean": 0.17187500000000003,
+   "ci95": [
+    0.031250000000000014,
+    0.30104166666666665
+   ],
+   "cubes_better": 16,
+   "cubes_worse": 2,
+   "cubes_equal": 2
+  },
+  "mean_mahal - d0": {
+   "mean": 0.228125,
+   "ci95": [
+    0.14895833333333336,
+    0.3083333333333333
+   ],
+   "cubes_better": 16,
+   "cubes_worse": 1,
+   "cubes_equal": 3
+  },
+  "mean_mahal - c": {
+   "mean": 0.17500000000000002,
+   "ci95": [
+    0.10208333333333335,
+    0.2479166666666667
+   ],
+   "cubes_better": 15,
+   "cubes_worse": 1,
+   "cubes_equal": 4
+  },
+  "mean_mahal - perp": {
+   "mean": 0.2239583333333334,
+   "ci95": [
+    0.1447916666666667,
+    0.30208333333333337
+   ],
+   "cubes_better": 16,
+   "cubes_worse": 2,
+   "cubes_equal": 2
+  },
+  "cov_only - d0": {
+   "mean": 0.05625,
+   "ci95": [
+    -0.031250000000000014,
+    0.15520833333333334
+   ],
+   "cubes_better": 8,
+   "cubes_worse": 8,
+   "cubes_equal": 4
+  },
+  "cov_only - c": {
+   "mean": 0.003125,
+   "ci95": [
+    -0.09583333333333333,
+    0.11356770833333298
+   ],
+   "cubes_better": 8,
+   "cubes_worse": 10,
+   "cubes_equal": 2
+  },
+  "cov_only - perp": {
+   "mean": 0.05208333333333333,
+   "ci95": [
+    -0.028125000000000018,
+    0.14687499999999998
+   ],
+   "cubes_better": 9,
+   "cubes_worse": 9,
+   "cubes_equal": 2
+  },
+  "d0 - c": {
+   "mean": -0.05312499999999999,
+   "ci95": [
+    -0.08124999999999998,
+    -0.02708333333333333
+   ],
+   "cubes_better": 3,
+   "cubes_worse": 13,
+   "cubes_equal": 4
+  },
+  "d0 - perp": {
+   "mean": -0.004166666666666668,
+   "ci95": [
+    -0.024999999999999998,
+    0.017708333333333326
+   ],
+   "cubes_better": 6,
+   "cubes_worse": 7,
+   "cubes_equal": 7
+  },
+  "c - perp": {
+   "mean": 0.04895833333333332,
+   "ci95": [
+    0.017708333333333336,
+    0.08124999999999998
+   ],
+   "cubes_better": 11,
+   "cubes_worse": 4,
+   "cubes_equal": 5
+  }
+ },
+ "runtime": 11.777081599999292
+}

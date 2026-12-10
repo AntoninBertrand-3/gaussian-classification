@@ -1,0 +1,268 @@
+{
+  "record": "https://zenodo.org/records/3241923",
+  "doi": "10.5281/zenodo.3241923",
+  "license": "CC-BY-4.0",
+  "downloaded": "2026-12-09 11:06:19",
+  "n_species": 10,
+  "species": [
+    "BC15",
+    "CT286",
+    "CH12",
+    "NepCoTien",
+    "NepThomBacHai",
+    "AH1000",
+    "HaPhat28",
+    "KhangDan18",
+    "LocTroi183",
+    "LTH35"
+  ],
+  "folders": [
+    "Data-VIS-20170111-1-room-light-off",
+    "Data-VIS-20170111-2-room-light-off",
+    "Data-VIS-20170203-1-room-light-off"
+  ],
+  "n_files": 48,
+  "bytes": 3328911162,
+  "files": {
+    "index.csv": {
+      "bytes": 10554,
+      "zip_crc32": "db989ed9",
+      "sha256": "b2db0e148a383cc70540ef15ed6b57a9a3ebc30c9a944dd72199c9f566eeee4a"
+    },
+    "wavelengths.csv": {
+      "bytes": 3645,
+      "zip_crc32": "fd0da5ec",
+      "sha256": "cd2d50483d5e79780a8adf2a473251340773e136c1f6d4a07a7e6d654db0a45b"
+    },
+    "Data-VIS-20170111-1-room-light-off/BC15-01.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170111-1-room-light-off/BC15-01.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "fbb9ced1",
+      "sha256": "3c52d9c31293b7e7a7c5f5c66536f70f117bdf8b371b342a468d8b826edc7261"
+    },
+    "Data-VIS-20170111-1-room-light-off/BC15-02.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "4c47d2df",
+      "sha256": "f6f65dbb882f1c94730589ceb3ced54ce4503051c306ac244eb79a1a3f007b7b"
+    },
+    "Data-VIS-20170111-1-room-light-off/BC15-02.raw": {
+      "bytes": 159989760,
+      "zip_crc32": "bc3ea204",
+      "sha256": "ed09456fc3bb66dea8b687ea800ad873019a5863d0cece0dd12350fda4e23a74"
+    },
+    "Data-VIS-20170111-1-room-light-off/CT286-01.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170111-1-room-light-off/CT286-01.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "e53e7345",
+      "sha256": "f9b1e305f59827cd3effce3caf924ab772b9161691de463c1a83ab3c30458178"
+    },
+    "Data-VIS-20170111-1-room-light-off/CT286-02.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170111-1-room-light-off/CT286-02.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "b263687a",
+      "sha256": "6767dd1437ebff2e93816bcb71367064c1092917f20c2c31282263be2ef83d50"
+    },
+    "Data-VIS-20170111-1-room-light-off/CH12-01.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "5b0aeb46",
+      "sha256": "76afe00ce646d08383e6ab670a8206d5a70fe67822defedbd79e51266247cf29"
+    },
+    "Data-VIS-20170111-1-room-light-off/CH12-01.raw": {
+      "bytes": 160333824,
+      "zip_crc32": "13a955a0",
+      "sha256": "72263a7a0ac36d3d4839e676fe3a84cda57f83c2e1ad4ca019af815730d675fe"
+    },
+    "Data-VIS-20170111-1-room-light-off/CH12-02.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170111-1-room-light-off/CH12-02.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "7a94ca99",
+      "sha256": "8226ee3796251317afe75a23fec69140b9b9f8728180abda86e5d64fc72191ef"
+    },
+    "Data-VIS-20170111-1-room-light-off/NepCoTien-01.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170111-1-room-light-off/NepCoTien-01.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "0172ddb7",
+      "sha256": "9d77dc2a1aca6130e74cc72eda002d7e07ba47fde2edd8034f73084e46a6fbae"
+    },
+    "Data-VIS-20170111-1-room-light-off/NepCoTien-02.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "03037d7f",
+      "sha256": "4ad9721708e83c26db1868c6b01df5ab6376759fc371ef1104c7595f06ec229b"
+    },
+    "Data-VIS-20170111-1-room-light-off/NepCoTien-02.raw": {
+      "bytes": 158441472,
+      "zip_crc32": "f571b49e",
+      "sha256": "cea4df51ea88546c5fcf8c9c488f9b1879374ae5e6c07fedbc7e2685cbdd687d"
+    },
+    "Data-VIS-20170111-1-room-light-off/NepThomBacHai-01.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170111-1-room-light-off/NepThomBacHai-01.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "be88ff5d",
+      "sha256": "a03a031ac8c1a52b8d61f04ac9499aedaba5e4d1d345efff4e9e210d1f1226b5"
+    },
+    "Data-VIS-20170203-1-room-light-off/NepThomBacHai-02.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170203-1-room-light-off/NepThomBacHai-02.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "55f8b39a",
+      "sha256": "648bda3fd57b2192fec174a11e8d001c8e0fa9ed1379cd334974dc7390114b9e"
+    },
+    "Data-VIS-20170111-2-room-light-off/AH1000-01.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170111-2-room-light-off/AH1000-01.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "c2383c31",
+      "sha256": "e350064cf4c4af839d75ba1cf5d43e569c594d4587cf7dcfeab68d19ca9a9f04"
+    },
+    "Data-VIS-20170111-2-room-light-off/AH1000-02.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "5b0aeb46",
+      "sha256": "76afe00ce646d08383e6ab670a8206d5a70fe67822defedbd79e51266247cf29"
+    },
+    "Data-VIS-20170111-2-room-light-off/AH1000-02.raw": {
+      "bytes": 160333824,
+      "zip_crc32": "092551ea",
+      "sha256": "c1092fb6690cd0e37fb56ee625a05a832d2d81d2339deb591fb788b65a8ee65a"
+    },
+    "Data-VIS-20170111-2-room-light-off/HaPhat28-01.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170111-2-room-light-off/HaPhat28-01.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "aa9b0a18",
+      "sha256": "666d39b84781eee4bce8e55c58566b4d72e1a44f1381b18911ddf9c5ee44184d"
+    },
+    "Data-VIS-20170111-2-room-light-off/HaPhat28-02.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170111-2-room-light-off/HaPhat28-02.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "bdc04505",
+      "sha256": "59a920807ed812f74c16c277ead304aa77215163812b03f6732cc5c40b40a55e"
+    },
+    "Data-VIS-20170203-1-room-light-off/KhangDan18-01.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "5b0aeb46",
+      "sha256": "76afe00ce646d08383e6ab670a8206d5a70fe67822defedbd79e51266247cf29"
+    },
+    "Data-VIS-20170203-1-room-light-off/KhangDan18-01.raw": {
+      "bytes": 160333824,
+      "zip_crc32": "51b2ed86",
+      "sha256": "cd6f76055fd9af534a7846a105ca9e56f2f8b464d7da27ae2711b7249eb4484e"
+    },
+    "Data-VIS-20170111-2-room-light-off/KhangDan18-02.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "5e379b1b",
+      "sha256": "c251e98b077fe9c732103d34c4a2680e96f26ed12cd43a69895a55c79d282650"
+    },
+    "Data-VIS-20170111-2-room-light-off/KhangDan18-02.raw": {
+      "bytes": 159817728,
+      "zip_crc32": "d19e4084",
+      "sha256": "d06088cd4e9128074bae93ce3f8d67c0787c457a35b8895cbec0338c6c0d2c3e"
+    },
+    "Data-VIS-20170111-2-room-light-off/LocTroi183-01.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "5b0aeb46",
+      "sha256": "76afe00ce646d08383e6ab670a8206d5a70fe67822defedbd79e51266247cf29"
+    },
+    "Data-VIS-20170111-2-room-light-off/LocTroi183-01.raw": {
+      "bytes": 160333824,
+      "zip_crc32": "0a1fd41d",
+      "sha256": "4cb6e44ba3fb69df65e36fed71e45b3b563352ffa42c4f6c82fd8543a96cf2cc"
+    },
+    "Data-VIS-20170111-2-room-light-off/LocTroi183-02.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "5b0aeb46",
+      "sha256": "76afe00ce646d08383e6ab670a8206d5a70fe67822defedbd79e51266247cf29"
+    },
+    "Data-VIS-20170111-2-room-light-off/LocTroi183-02.raw": {
+      "bytes": 160333824,
+      "zip_crc32": "2977e438",
+      "sha256": "ef5a454baa9b8a9772425fad056178e8cb3a6333cac653dca56d32c373ae3edb"
+    },
+    "Data-VIS-20170111-2-room-light-off/LTH35-01.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170111-2-room-light-off/LTH35-01.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "882ecef5",
+      "sha256": "ec9e74320bb1e8ec72f7cc743f0115aea1f443eab9c20df8598306aa2747d34e"
+    },
+    "Data-VIS-20170111-2-room-light-off/LTH35-02.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "aa59cd33",
+      "sha256": "636410d49898ad2adc3b61e66ad0235d38fc86254349fa3dfda7567949c52250"
+    },
+    "Data-VIS-20170111-2-room-light-off/LTH35-02.raw": {
+      "bytes": 160161792,
+      "zip_crc32": "94cd4f8b",
+      "sha256": "f14142a24daa771e83f3c480d3eb064895a752ea89df68e9cd5fc6ba04e88472"
+    },
+    "Data-VIS-20170111-1-room-light-off/black.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "554ac8d5",
+      "sha256": "557485eae090de90eceeceee65ba6c71680109e47e5d0601517816cb60e01373"
+    },
+    "Data-VIS-20170111-1-room-light-off/black.raw": {
+      "bytes": 42319872,
+      "zip_crc32": "f6eba8f0",
+      "sha256": "6c47b42ec4684b7cda671b6434941156f9120ef494c4de44798275b6d7f335c7"
+    },
+    "Data-VIS-20170111-2-room-light-off/black.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "554ac8d5",
+      "sha256": "557485eae090de90eceeceee65ba6c71680109e47e5d0601517816cb60e01373"
+    },
+    "Data-VIS-20170111-2-room-light-off/black.raw": {
+      "bytes": 42319872,
+      "zip_crc32": "f6eba8f0",
+      "sha256": "6c47b42ec4684b7cda671b6434941156f9120ef494c4de44798275b6d7f335c7"
+    },
+    "Data-VIS-20170203-1-room-light-off/black.hdr": {
+      "bytes": 3381,
+      "zip_crc32": "554ac8d5",
+      "sha256": "557485eae090de90eceeceee65ba6c71680109e47e5d0601517816cb60e01373"
+    },
+    "Data-VIS-20170203-1-room-light-off/black.raw": {
+      "bytes": 42319872,
+      "zip_crc32": "f628b88c",
+      "sha256": "4763cb18cd1bc65f299c79bb671002fc24b85084d7b25d51c5817ee6435fe794"
+    }
+  }
+}

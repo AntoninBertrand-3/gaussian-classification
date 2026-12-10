@@ -1,0 +1,716 @@
+{
+ "experiment": "rice seeds HSI, nearest Frechet center, split grouped by bundle",
+ "data": {
+  "source": "data\\rice_seeds",
+  "record": "https://zenodo.org/records/3241923",
+  "download_record": "output\\download_rice_seeds.json",
+  "species": [
+   "BC15",
+   "CT286",
+   "CH12",
+   "NepCoTien",
+   "NepThomBacHai",
+   "AH1000",
+   "HaPhat28",
+   "KhangDan18",
+   "LocTroi183",
+   "LTH35"
+  ],
+  "n_kernels": 960,
+  "class_counts": [
+   96,
+   96,
+   96,
+   96,
+   96,
+   96,
+   96,
+   96,
+   96,
+   96
+  ],
+  "excluded_short": [],
+  "n_pixels": {
+   "min": 164,
+   "median": 411.0,
+   "max": 644
+  },
+  "log10_condition": {
+   "min": 5.117770084771314,
+   "median": 6.094844989467838,
+   "max": 6.556366054215661
+  }
+ },
+ "preprocessing": {
+  "bands": "256 bands (383-1006 nm), band range None (half-open, 0-based) removed, 256 kept, averaged in consecutive groups of 4: p = 64",
+  "radiometry": "raw 12-bit counts, no dark/white calibration",
+  "segmentation": "mean-over-bands image, kernel area above tile start - 20 rows (tile start: row mean > 3.0 x image median), 8 border columns removed, Otsu threshold, 4-connected components >= 100 px with bounding box <= 80 px in both directions, exactly 48 per cube required",
+  "pixels": "all pixels of the kernel component; kernels with < 2p pixels excluded",
+  "estimator": "sample mean and covariance, denominator n (ddof = 0)"
+ },
+ "split": {
+  "kind": "grouped by bundle: fold b tests on bundle b + 1, trains on the other bundle",
+  "caveat": "bundles of a species are mostly imaged in the same batch (folder); species and acquisition batch are partly confounded"
+ },
+ "optimizer": {
+  "function": "fisher_rao.mean.riemannian_frechet_mean",
+  "start": "arithmetic mean",
+  "max_iter": 300,
+  "tol": 1e-06
+ },
+ "methods": {
+  "d0": "d_0^2 (fisher_rao.distance.dist2_d0), approximation of the Fisher-Rao distance"
+ },
+ "decision": "argmin_k dist2(center_k, P), center first",
+ "fisher_rao": {
+  "commit": "91a11ee3e935704d5c386f13428381fee57583f5",
+  "clean": false,
+  "diff_file": "output\\run_rice_p64_d0_300\\fisher_rao.diff",
+  "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "untracked": [
+   "fisher_rao.egg-info/PKG-INFO",
+   "fisher_rao.egg-info/SOURCES.txt",
+   "fisher_rao.egg-info/dependency_links.txt",
+   "fisher_rao.egg-info/requires.txt",
+   "fisher_rao.egg-info/top_level.txt"
+  ]
+ },
+ "environment": {
+  "python": "3.11.4",
+  "numpy": "2.3.1"
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "test_bundle": 1,
+   "n_train": 480,
+   "n_test": 480,
+   "methods": {
+    "d0": {
+     "metrics": {
+      "accuracy": 0.45416666666666666,
+      "recall": [
+       0.6041666666666666,
+       0.7291666666666666,
+       0.4583333333333333,
+       0.8333333333333334,
+       0.0,
+       0.5416666666666666,
+       0.3541666666666667,
+       0.0,
+       0.6666666666666666,
+       0.3541666666666667
+      ],
+      "macro_f1": 0.4518287388520796,
+      "confusion": [
+       [
+        29,
+        2,
+        2,
+        5,
+        0,
+        0,
+        0,
+        9,
+        1,
+        0
+       ],
+       [
+        0,
+        35,
+        2,
+        0,
+        0,
+        0,
+        4,
+        1,
+        5,
+        1
+       ],
+       [
+        1,
+        6,
+        22,
+        3,
+        0,
+        2,
+        5,
+        4,
+        1,
+        4
+       ],
+       [
+        1,
+        1,
+        4,
+        40,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+       ],
+       [
+        8,
+        0,
+        1,
+        17,
+        0,
+        9,
+        0,
+        6,
+        0,
+        7
+       ],
+       [
+        1,
+        1,
+        1,
+        2,
+        0,
+        26,
+        3,
+        10,
+        1,
+        3
+       ],
+       [
+        3,
+        3,
+        5,
+        5,
+        0,
+        1,
+        17,
+        9,
+        0,
+        5
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        7,
+        0,
+        0,
+        0,
+        1,
+        0,
+        32,
+        7
+       ],
+       [
+        3,
+        3,
+        5,
+        1,
+        0,
+        4,
+        1,
+        13,
+        1,
+        17
+       ]
+      ]
+     },
+     "centers": [
+      {
+       "objective": 12.831336268470276,
+       "grad_norm": 1.4805405501720713e-07,
+       "converged": true,
+       "n_iter": 33,
+       "n_evals": 39,
+       "message": "tolerance reached",
+       "runtime": 2.4427949999990233
+      },
+      {
+       "objective": 12.642358617907616,
+       "grad_norm": 2.421536515927783e-07,
+       "converged": true,
+       "n_iter": 32,
+       "n_evals": 37,
+       "message": "tolerance reached",
+       "runtime": 1.9989695000003849
+      },
+      {
+       "objective": 12.295143928173871,
+       "grad_norm": 9.389690544982112e-07,
+       "converged": true,
+       "n_iter": 108,
+       "n_evals": 109,
+       "message": "tolerance reached",
+       "runtime": 5.948555599999963
+      },
+      {
+       "objective": 12.650687769742836,
+       "grad_norm": 0.035761656440288905,
+       "converged": false,
+       "n_iter": 300,
+       "n_evals": 301,
+       "message": "max_iter = 300 reached",
+       "runtime": 16.77028539999992
+      },
+      {
+       "objective": 9.86136434860231,
+       "grad_norm": 7.58618668285019e-07,
+       "converged": true,
+       "n_iter": 42,
+       "n_evals": 43,
+       "message": "tolerance reached",
+       "runtime": 2.7337822999998025
+      },
+      {
+       "objective": 14.759789468979386,
+       "grad_norm": 9.770899449911608e-07,
+       "converged": true,
+       "n_iter": 83,
+       "n_evals": 84,
+       "message": "tolerance reached",
+       "runtime": 5.178118799998629
+      },
+      {
+       "objective": 13.42010095618913,
+       "grad_norm": 9.58971629328803e-07,
+       "converged": true,
+       "n_iter": 197,
+       "n_evals": 198,
+       "message": "tolerance reached",
+       "runtime": 12.2318540999986
+      },
+      {
+       "objective": 12.940509608788759,
+       "grad_norm": 9.835446744728954e-07,
+       "converged": true,
+       "n_iter": 149,
+       "n_evals": 150,
+       "message": "tolerance reached",
+       "runtime": 9.260048000000097
+      },
+      {
+       "objective": 13.199441012068581,
+       "grad_norm": 0.017089420656402923,
+       "converged": false,
+       "n_iter": 300,
+       "n_evals": 301,
+       "message": "max_iter = 300 reached",
+       "runtime": 18.725348799998756
+      },
+      {
+       "objective": 13.103896188519494,
+       "grad_norm": 0.0003619851562356629,
+       "converged": false,
+       "n_iter": 300,
+       "n_evals": 301,
+       "message": "max_iter = 300 reached",
+       "runtime": 18.70940200000041
+      }
+     ],
+     "fit_time": 94.01058569999987,
+     "predict_time": 2.5958754000002955
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "test_bundle": 2,
+   "n_train": 480,
+   "n_test": 480,
+   "methods": {
+    "d0": {
+     "metrics": {
+      "accuracy": 0.47708333333333336,
+      "recall": [
+       0.625,
+       0.8333333333333334,
+       0.4375,
+       0.6041666666666666,
+       0.0625,
+       0.6041666666666666,
+       0.4375,
+       0.0,
+       0.7291666666666666,
+       0.4375
+      ],
+      "macro_f1": 0.457799238780384,
+      "confusion": [
+       [
+        30,
+        0,
+        1,
+        4,
+        2,
+        6,
+        0,
+        0,
+        0,
+        5
+       ],
+       [
+        0,
+        40,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        6,
+        1
+       ],
+       [
+        1,
+        11,
+        21,
+        6,
+        0,
+        0,
+        6,
+        0,
+        1,
+        2
+       ],
+       [
+        2,
+        0,
+        6,
+        29,
+        10,
+        0,
+        1,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        2,
+        0,
+        5,
+        3,
+        0,
+        0,
+        38,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        3,
+        2,
+        5,
+        29,
+        2,
+        0,
+        0,
+        6
+       ],
+       [
+        1,
+        6,
+        5,
+        3,
+        2,
+        4,
+        21,
+        0,
+        0,
+        6
+       ],
+       [
+        18,
+        0,
+        1,
+        0,
+        1,
+        16,
+        1,
+        0,
+        0,
+        11
+       ],
+       [
+        3,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        35,
+        1
+       ],
+       [
+        0,
+        2,
+        6,
+        5,
+        1,
+        9,
+        3,
+        0,
+        1,
+        21
+       ]
+      ]
+     },
+     "centers": [
+      {
+       "objective": 13.195268631133795,
+       "grad_norm": 9.97655944882468e-07,
+       "converged": true,
+       "n_iter": 32,
+       "n_evals": 38,
+       "message": "tolerance reached",
+       "runtime": 2.4253050000006624
+      },
+      {
+       "objective": 12.441820559799288,
+       "grad_norm": 2.0746414939035775e-05,
+       "converged": false,
+       "n_iter": 300,
+       "n_evals": 301,
+       "message": "max_iter = 300 reached",
+       "runtime": 18.612984000001234
+      },
+      {
+       "objective": 12.577030033570745,
+       "grad_norm": 9.710516742543944e-07,
+       "converged": true,
+       "n_iter": 270,
+       "n_evals": 271,
+       "message": "tolerance reached",
+       "runtime": 17.192467299999407
+      },
+      {
+       "objective": 12.65718079311459,
+       "grad_norm": 1.8862143514319094e-07,
+       "converged": true,
+       "n_iter": 33,
+       "n_evals": 38,
+       "message": "tolerance reached",
+       "runtime": 2.7300527000006696
+      },
+      {
+       "objective": 12.540155709284548,
+       "grad_norm": 3.3729318597711856e-07,
+       "converged": true,
+       "n_iter": 46,
+       "n_evals": 50,
+       "message": "tolerance reached",
+       "runtime": 2.9388311999991856
+      },
+      {
+       "objective": 15.626044810550804,
+       "grad_norm": 9.685362342327298e-07,
+       "converged": true,
+       "n_iter": 100,
+       "n_evals": 101,
+       "message": "tolerance reached",
+       "runtime": 5.679303199998685
+      },
+      {
+       "objective": 13.684302796267255,
+       "grad_norm": 9.934495352052385e-07,
+       "converged": true,
+       "n_iter": 174,
+       "n_evals": 176,
+       "message": "tolerance reached",
+       "runtime": 10.016986200000247
+      },
+      {
+       "objective": 10.201249195467039,
+       "grad_norm": 9.310825186323282e-07,
+       "converged": true,
+       "n_iter": 26,
+       "n_evals": 27,
+       "message": "tolerance reached",
+       "runtime": 1.4967832999991515
+      },
+      {
+       "objective": 12.51543203696293,
+       "grad_norm": 9.288295793595434e-07,
+       "converged": true,
+       "n_iter": 77,
+       "n_evals": 78,
+       "message": "tolerance reached",
+       "runtime": 4.291852199999994
+      },
+      {
+       "objective": 12.68150908119,
+       "grad_norm": 0.0004482312830224738,
+       "converged": false,
+       "n_iter": 300,
+       "n_evals": 301,
+       "message": "max_iter = 300 reached",
+       "runtime": 16.771848800000953
+      }
+     ],
+     "fit_time": 82.1664395000007,
+     "predict_time": 2.5743106999998417
+    }
+   }
+  }
+ ],
+ "summary": {
+  "d0": {
+   "accuracy_per_fold": [
+    0.45416666666666666,
+    0.47708333333333336
+   ],
+   "accuracy_mean": 0.465625,
+   "pooled": {
+    "accuracy": 0.465625,
+    "recall": [
+     0.6145833333333334,
+     0.78125,
+     0.4479166666666667,
+     0.71875,
+     0.03125,
+     0.5729166666666666,
+     0.3958333333333333,
+     0.0,
+     0.6979166666666666,
+     0.3958333333333333
+    ],
+    "macro_f1": 0.45433841456386526,
+    "confusion": [
+     [
+      59,
+      2,
+      3,
+      9,
+      2,
+      6,
+      0,
+      9,
+      1,
+      5
+     ],
+     [
+      0,
+      75,
+      2,
+      1,
+      0,
+      0,
+      4,
+      1,
+      11,
+      2
+     ],
+     [
+      2,
+      17,
+      43,
+      9,
+      0,
+      2,
+      11,
+      4,
+      2,
+      6
+     ],
+     [
+      3,
+      1,
+      10,
+      69,
+      10,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     [
+      8,
+      2,
+      1,
+      22,
+      3,
+      9,
+      0,
+      44,
+      0,
+      7
+     ],
+     [
+      2,
+      1,
+      4,
+      4,
+      5,
+      55,
+      5,
+      10,
+      1,
+      9
+     ],
+     [
+      4,
+      9,
+      10,
+      8,
+      2,
+      5,
+      38,
+      9,
+      0,
+      11
+     ],
+     [
+      18,
+      0,
+      1,
+      0,
+      49,
+      16,
+      1,
+      0,
+      0,
+      11
+     ],
+     [
+      3,
+      10,
+      7,
+      0,
+      0,
+      0,
+      1,
+      0,
+      67,
+      8
+     ],
+     [
+      3,
+      5,
+      11,
+      6,
+      1,
+      13,
+      4,
+      13,
+      2,
+      38
+     ]
+    ]
+   }
+  }
+ },
+ "runtime": 191.09688970000025
+}

@@ -1,0 +1,4 @@
+[eps 0.001 Health] max_iter = 50 reached, 50 it, grad norm 0.000803, 80 s
+[eps 0.001 Other] max_iter = 50 reached, 50 it, grad norm 0.0177, 99 s
+[eps 0.001 Rust] max_iter = 50 reached, 50 it, grad norm 1.36e-05, 74 s
+[eps 0.001] fold 0 accuracy 0.470, recall [0.26, 0.67, 0.5], confusion [[10, 10, 19], [5, 24, 7], [16, 4, 20]]

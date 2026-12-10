@@ -1,0 +1,71 @@
+loaded 929 kernels in 12 s; {'n_kernels': 929, 'class_counts': [96, 96, 96, 96, 96, 67, 96, 96, 94, 96], 'excluded_short': ['AH1000-01-k01', 'AH1000-01-k04', 'AH1000-01-k06', 'AH1000-01-k07', 'AH1000-01-k08', 'AH1000-01-k16', 'AH1000-01-k19', 'AH1000-01-k20', 'AH1000-01-k22', 'AH1000-01-k25', 'AH1000-01-k27', 'AH1000-01-k29', 'AH1000-01-k31', 'AH1000-01-k32', 'AH1000-01-k39', 'AH1000-01-k43', 'AH1000-01-k45', 'AH1000-01-k46', 'AH1000-01-k47', 'AH1000-02-k07', 'AH1000-02-k13', 'AH1000-02-k24', 'AH1000-02-k25', 'AH1000-02-k26', 'AH1000-02-k31', 'AH1000-02-k35', 'AH1000-02-k36', 'AH1000-02-k37', 'AH1000-02-k43', 'LocTroi183-01-k18', 'LocTroi183-02-k40'], 'n_pixels': {'min': 256, 'median': 416.0, 'max': 644}, 'log10_condition': {'min': 5.364753759155775, 'median': 6.265071038611034, 'max': 6.734705127373328}}
+[fold 0 d0 BC15 N=48] tolerance reached, 35 it, |grad| 5.00e-07, 25.2 s, t=38s
+[fold 0 d0 CT286 N=48] tolerance reached, 34 it, |grad| 7.06e-07, 20.2 s, t=58s
+[fold 0 d0 CH12 N=48] max_iter = 50 reached, 50 it, |grad| 9.56e-02, 25.2 s, t=83s
+[fold 0 d0 NepCoTien N=48] tolerance reached, 33 it, |grad| 8.26e-07, 17.9 s, t=101s
+[fold 0 d0 NepThomBacHai N=48] max_iter = 50 reached, 50 it, |grad| 7.84e-05, 27.6 s, t=129s
+[fold 0 d0 AH1000 N=38] max_iter = 50 reached, 50 it, |grad| 1.13e-03, 22.8 s, t=151s
+[fold 0 d0 HaPhat28 N=48] tolerance reached, 33 it, |grad| 7.63e-07, 21.7 s, t=173s
+[fold 0 d0 KhangDan18 N=48] tolerance reached, 30 it, |grad| 6.25e-07, 19.6 s, t=193s
+[fold 0 d0 LocTroi183 N=47] tolerance reached, 35 it, |grad| 3.01e-07, 22.3 s, t=215s
+[fold 0 d0 LTH35 N=48] tolerance reached, 35 it, |grad| 1.70e-07, 22.4 s, t=237s
+[fold 0 d0] accuracy 0.448  macro F1 0.442  fit 225 s
+[fold 0 c BC15 N=48] tolerance reached, 34 it, |grad| 9.77e-07, 13.8 s, t=365s
+[fold 0 c CT286 N=48] tolerance reached, 39 it, |grad| 7.36e-07, 19.0 s, t=384s
+[fold 0 c CH12 N=48] tolerance reached, 32 it, |grad| 9.62e-07, 17.8 s, t=401s
+[fold 0 c NepCoTien N=48] tolerance reached, 40 it, |grad| 7.54e-07, 22.0 s, t=423s
+[fold 0 c NepThomBacHai N=48] tolerance reached, 29 it, |grad| 6.07e-07, 13.8 s, t=437s
+[fold 0 c AH1000 N=38] tolerance reached, 35 it, |grad| 6.06e-07, 13.1 s, t=450s
+[fold 0 c HaPhat28 N=48] tolerance reached, 37 it, |grad| 5.51e-07, 15.6 s, t=466s
+[fold 0 c KhangDan18 N=48] tolerance reached, 35 it, |grad| 9.17e-07, 14.2 s, t=480s
+[fold 0 c LocTroi183 N=47] tolerance reached, 36 it, |grad| 8.91e-07, 15.5 s, t=496s
+[fold 0 c LTH35 N=48] tolerance reached, 35 it, |grad| 9.86e-07, 14.2 s, t=510s
+[fold 0 c] accuracy 0.454  macro F1 0.464  fit 159 s
+[fold 0 perp BC15 N=48] max_iter = 50 reached, 50 it, |grad| 1.82e-04, 13.4 s, t=563s
+[fold 0 perp CT286 N=48] max_iter = 50 reached, 50 it, |grad| 8.07e-06, 12.7 s, t=576s
+[fold 0 perp CH12 N=48] tolerance reached, 41 it, |grad| 7.81e-07, 10.5 s, t=586s
+[fold 0 perp NepCoTien N=48] max_iter = 50 reached, 50 it, |grad| 5.74e-06, 12.7 s, t=599s
+[fold 0 perp NepThomBacHai N=48] tolerance reached, 29 it, |grad| 9.56e-07, 7.6 s, t=607s
+[fold 0 perp AH1000 N=38] tolerance reached, 35 it, |grad| 8.35e-07, 7.3 s, t=614s
+[fold 0 perp HaPhat28 N=48] tolerance reached, 46 it, |grad| 9.14e-07, 11.7 s, t=626s
+[fold 0 perp KhangDan18 N=48] max_iter = 50 reached, 50 it, |grad| 3.76e-06, 12.5 s, t=638s
+[fold 0 perp LocTroi183 N=47] max_iter = 50 reached, 50 it, |grad| 1.55e-05, 12.4 s, t=651s
+[fold 0 perp LTH35 N=48] tolerance reached, 44 it, |grad| 9.64e-07, 11.2 s, t=662s
+[fold 0 perp] accuracy 0.450  macro F1 0.443  fit 112 s
+[fold 1 d0 BC15 N=48] tolerance reached, 36 it, |grad| 5.34e-07, 23.7 s, t=722s
+[fold 1 d0 CT286 N=48] tolerance reached, 33 it, |grad| 2.28e-07, 20.9 s, t=743s
+[fold 1 d0 CH12 N=48] tolerance reached, 32 it, |grad| 7.55e-07, 20.2 s, t=763s
+[fold 1 d0 NepCoTien N=48] tolerance reached, 35 it, |grad| 5.50e-07, 22.4 s, t=786s
+[fold 1 d0 NepThomBacHai N=48] tolerance reached, 35 it, |grad| 1.94e-07, 22.7 s, t=809s
+[fold 1 d0 AH1000 N=29] tolerance reached, 31 it, |grad| 7.00e-07, 11.7 s, t=820s
+[fold 1 d0 HaPhat28 N=48] tolerance reached, 36 it, |grad| 1.57e-07, 21.8 s, t=842s
+[fold 1 d0 KhangDan18 N=48] tolerance reached, 48 it, |grad| 8.05e-07, 26.0 s, t=868s
+[fold 1 d0 LocTroi183 N=47] max_iter = 50 reached, 50 it, |grad| 2.50e-02, 26.5 s, t=895s
+[fold 1 d0 LTH35 N=48] tolerance reached, 32 it, |grad| 5.25e-07, 20.7 s, t=915s
+[fold 1 d0] accuracy 0.469  macro F1 0.451  fit 217 s
+[fold 1 c BC15 N=48] tolerance reached, 42 it, |grad| 8.47e-07, 16.4 s, t=1034s
+[fold 1 c CT286 N=48] tolerance reached, 38 it, |grad| 7.52e-07, 13.6 s, t=1048s
+[fold 1 c CH12 N=48] tolerance reached, 38 it, |grad| 9.11e-07, 13.7 s, t=1061s
+[fold 1 c NepCoTien N=48] tolerance reached, 40 it, |grad| 7.47e-07, 15.3 s, t=1077s
+[fold 1 c NepThomBacHai N=48] tolerance reached, 37 it, |grad| 7.05e-07, 13.8 s, t=1090s
+[fold 1 c AH1000 N=29] tolerance reached, 40 it, |grad| 8.18e-07, 9.3 s, t=1100s
+[fold 1 c HaPhat28 N=48] tolerance reached, 37 it, |grad| 6.02e-07, 13.3 s, t=1113s
+[fold 1 c KhangDan18 N=48] tolerance reached, 27 it, |grad| 3.70e-07, 8.6 s, t=1122s
+[fold 1 c LocTroi183 N=47] tolerance reached, 30 it, |grad| 8.09e-07, 11.0 s, t=1133s
+[fold 1 c LTH35 N=48] tolerance reached, 38 it, |grad| 7.14e-07, 14.0 s, t=1147s
+[fold 1 c] accuracy 0.510  macro F1 0.485  fit 129 s
+[fold 1 perp BC15 N=48] max_iter = 50 reached, 50 it, |grad| 1.27e-03, 11.0 s, t=1189s
+[fold 1 perp CT286 N=48] max_iter = 50 reached, 50 it, |grad| 3.85e-06, 11.2 s, t=1201s
+[fold 1 perp CH12 N=48] tolerance reached, 46 it, |grad| 8.44e-07, 10.2 s, t=1211s
+[fold 1 perp NepCoTien N=48] max_iter = 50 reached, 50 it, |grad| 1.86e-05, 11.5 s, t=1222s
+[fold 1 perp NepThomBacHai N=48] max_iter = 50 reached, 50 it, |grad| 1.17e-05, 11.5 s, t=1234s
+[fold 1 perp AH1000 N=29] tolerance reached, 46 it, |grad| 9.74e-07, 6.5 s, t=1240s
+[fold 1 perp HaPhat28 N=48] tolerance reached, 47 it, |grad| 8.40e-07, 10.9 s, t=1251s
+[fold 1 perp KhangDan18 N=48] tolerance reached, 27 it, |grad| 6.55e-07, 6.4 s, t=1258s
+[fold 1 perp LocTroi183 N=47] tolerance reached, 38 it, |grad| 7.98e-07, 8.7 s, t=1266s
+[fold 1 perp LTH35 N=48] max_iter = 50 reached, 50 it, |grad| 3.15e-06, 11.4 s, t=1278s
+[fold 1 perp] accuracy 0.480  macro F1 0.464  fit 99 s
+d0: accuracy per fold [0.44782608695652176, 0.4690831556503198], pooled 0.459
+c: accuracy per fold [0.4543478260869565, 0.509594882729211], pooled 0.482
+perp: accuracy per fold [0.45, 0.47974413646055436], pooled 0.465
+finished in 1305 s

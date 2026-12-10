@@ -147,3 +147,166 @@ Cause not analysed (hypothesis: in-sample d^2 too concentrated). Rule kept in
 
 Summary in French (protocol, results, description of the class Gaussians): `docs/wheat_disease_summary.txt`
 (2026-12-08; its section 3 statistics were computed ad hoc, no script yet).
+
+Mean-only / covariance-only baselines (2026-12-08), `python -m scripts.run_wheat_baselines`,
+outputs in `output/run_wheat_baselines/`; same descriptors and folds as run 1 (checked), fisher-rao
+91a11ee (only untracked egg-info, empty diff). 33 min. Numerical observation, 575 patches:
+
+| method | acc. mean +- std (5 folds) | macro F1 | out-of-fold recall H/O/R |
+|---|---|---|---|
+| mean only, Euclidean | 0.527 +- 0.035 | 0.519 | 0.21 / 0.76 / 0.61 |
+| mean only, Mahalanobis (pooled within-class cov. of mu) | 0.586 +- 0.060 | 0.589 | 0.48 / 0.66 / 0.61 |
+| covariance only (d_0 with alpha = 0, i.e. d_SPD) | 0.586 +- 0.027 | 0.576 | 0.29 / 0.74 / 0.72 |
+| d_0 (run 1) | 0.614 +- 0.047 | 0.603 | 0.32 / 0.76 / 0.76 |
+
+McNemar (optimistic): cov_only vs d_0 31/47 (p = 0.09), mean_mahal vs d_0 82/98 (p = 0.26),
+cov_only vs delta_c 28/55 (p = 0.004), mean_mahal vs cov_only 101/101: mean-only Mahalanobis and
+covariance-only are right on largely different patches (both 236, at least one 438, d_0 353).
+cov_only centers: riemannian_frechet_mean on N(0, Sigma_i), 50 iterations max, final Fisher grad
+norm <= 4e-4 (3 of 15 flagged converged, 1 line-search failure at 2e-6), center means exactly 0.
+`fisher_rao.mean.geometric_mean` (fixed point, unit step) does NOT converge on these classes
+(grad norm 5.6 -> 6.2 over 30 iterations) and reports nothing: check HAR's cov_only result.
+
+Ridge test, d_0 only, fold 0 only (2026-12-08, exploratory, no selection), `python -m
+scripts.run_wheat_ridge --eps E --fold 0`, outputs `output/run_wheat_ridge/`. Every covariance
+(train and test) -> Sigma + eps tr(Sigma)/p I, centers recomputed as run 1 (50 it). 115 test patches:
+
+| eps | log10 cond median | accuracy | recall H/O/R | changed / gained / lost vs eps = 0 |
+|---|---|---|---|---|
+| 0 (run 1) | 7.2 | 0.643 | 0.28 / 0.81 / 0.85 | - |
+| 1e-5 | 6.8 | 0.643 | 0.28 / 0.78 / 0.88 | 4 / 2 / 2 |
+| 1e-4 | 6.0 | 0.600 | 0.33 / 0.78 / 0.70 | 19 / 7 / 12 |
+| 1e-3 | 5.0 | 0.470 | 0.26 / 0.67 / 0.50 | 46 / 11 / 31 |
+| 1e-2 | 4.0 | 0.461 | 0.28 / 0.64 / 0.48 | 48 / 11 / 32 |
+
+Numerical observation: ridge never helps d_0 here and hurts as soon as it reaches the small
+eigenvalues (Rust recall first); the low-variance directions seem informative, not noise
+(heuristic). Ridge track dropped for now.
+
+Second split seed (2026-12-08): run 1 repeated with `--seed 1` (one process per method, outputs in
+`output/run_wheat_classification_seed1/{d0,c,perp}/`, fisher-rao 91a11ee), 18 min. Numerical
+observation, 575 patches, 5 folds:
+
+| method | acc. seed 0 | acc. seed 1 (mean +- std) | recall H/O/R seed 1 | Gamma rule seed 1 | same prediction in both seeds |
+|---|---|---|---|---|---|
+| d_0 | 0.614 | 0.633 +- 0.030 | 0.34 / 0.77 / 0.79 | 0.523 | 93.9 % |
+| delta_c | 0.633 | 0.633 +- 0.034 | 0.32 / 0.77 / 0.80 | 0.536 | 94.4 % |
+| delta_perp | 0.621 | 0.617 +- 0.025 | 0.35 / 0.76 / 0.74 | 0.518 | 93.4 % |
+
+McNemar seed 1: d_0 vs delta_c 24/24 (p = 1), d_0 vs delta_perp 22/13 (p = 0.18), delta_c vs
+delta_perp 28/19 (p = 0.24). The d_0 - delta_c gap of seed 0 (-1.9 points) vanishes with seed 1:
+the split alone moves d_0 by 1.9 points (353 -> 364 correct). No ranking between the three.
+Gamma rule below nearest center on all 15 folds of seed 1 (-4 to -17 points).
+
+## Rice seeds HSI (Zenodo 3241923, Fabiyi et al., IEEE Access 2020) -- 2026-12-09
+
+Data: first 10 species of `index.csv` (BC15, CT286, CH12, NepCoTien, NepThomBacHai, AH1000,
+HaPhat28, KhangDan18, LocTroi183, LTH35), 2 bundles x 48 kernels each = 20 ENVI cubes
+(256 bands, 383-1006 nm, 12-bit counts) + the 3 batch dark cubes. Downloaded by
+`python -m scripts.download_rice_seeds` (HTTP range reads of the 17.3 GB zip, CRC-32 checked;
+manifest with SHA-256 in `output/download_rice_seeds.json`, 48 files, 3.33 GB). Two earlier
+attempts stopped (Zenodo IncompleteRead before retries were added; then the process was killed by
+Claude Code for low system memory); logs `output/download_rice_seeds_attempt{1,2}.log`.
+
+Loader `gaussian_classification/rice_seeds.py`. Segmentation fix (2026-12-09): 9 of the 20 cubes
+contain non-kernel objects (paper label against the right border, thin bright vertical lines near
+the left border). Components whose bounding box exceeds MAX_EXTENT = 80 px are now discarded;
+kernel boxes are <= 55 x 30, rejected objects >= 87 rows high; all 20 cubes give exactly 48
+kernels (checked on these 10 species only). Kernels have 164-644 pixels (median 411).
+
+Protocol (`python -m scripts.run_rice_classification`): one N(mu, Sigma) per kernel (1/n
+covariance, bands averaged in groups of --bin-width), kernels with < 2p pixels excluded; split
+grouped by bundle (fold b tests on bundle b + 1, trains on the other: train and test never share
+an image); centers = Frechet means of the method, center first (riemannian_frechet_mean, start
+arithmetic mean, tol 1e-6); decision argmin_k dist2(center_k, P). Uncertainty: bootstrap over the
+20 cubes of the per-cube accuracy (paired between methods), 10 000 resamples, seed 0 (ad hoc
+computation, not in a script yet). fisher-rao 91a11ee for every run (only untracked egg-info,
+empty diff).
+
+**Batch confound (main caveat).** Species and acquisition batch are partly confounded: the only two
+cubes of batch `20170203` are KhangDan18-01 and NepThomBacHai-02 (other bundles in `20170111`).
+Their spectralon tile is ~20 % darker (764 vs ~940 counts at band 30) and, unlike the 18 others,
+not saturated. On raw counts every method predicts each of these species as the other (delta_c,
+p = 128: KhangDan18-01 48/48 -> NepThomBacHai; NepThomBacHai-02 34/48 -> KhangDan18); recall
+KhangDan18 0.00, NepThomBacHai 0.02-0.08 in every raw run. All raw-count numbers below include this.
+
+Raw counts, all bands (numerical observation, this split only):
+
+| p (bin width) | kernels | max_iter | d_0 | delta_c | delta_perp | runtime | output |
+|---|---|---|---|---|---|---|---|
+| 128 (2) | 929 (31 < 2p) | 50 | 0.459 | 0.482 | 0.465 | 22 min | `output/run_rice_classification/` |
+| 64 (4) | 960 | 50 (d_0 also 300) | 0.466 | 0.478 | 0.459 | 2.5 + 3 min | `output/run_rice_p64/`, `output/run_rice_p64_d0_300/` |
+| 32 (8) | 960 | 300 | 0.439 | 0.492 | 0.443 | 41 s | `output/run_rice_p32/` |
+
+Pooled accuracy over the two folds (~460-480 test kernels per fold). Per fold: p = 128 d_0
+.448/.469, c .454/.510, perp .450/.480; p = 64 d_0 .454/.477, c .438/.519, perp .433/.485;
+p = 32 d_0 .423/.454, c .452/.531, perp .415/.471. On the 929 kernels common to the three runs:
+p = 128 .459/.482/.465, p = 64 .463/.475/.459, p = 32 .436/.487/.442 (d_0/c/perp).
+
+Paired per-cube differences (bootstrap 95 % CI over 20 cubes):
+- p = 128: c - d_0 +2.5 [-0.5, +5.5]; c - perp +2.1 [-1.8, +6.4]; perp - d_0 +0.3 [-1.7, +2.3].
+- p = 64 (d_0 with 300 it): c - d_0 +1.3 [-1.2, +3.9]; perp - d_0 -0.6 [-3.0, +1.5]; c - perp +1.9 [-0.9, +4.8].
+- p = 32: c - d_0 +5.3 [+2.7, +8.1]; c - perp +4.9 [+1.8, +8.0]; perp - d_0 +0.4 [-1.8, +2.5].
+
+Reading: delta_c is stable across p (0.475-0.492), d_0 and delta_perp drop 2-3 points at p = 32.
+The p = 32 intervals excluding 0 are 2 of 9 comparisons, with a crude 20-cube bootstrap (2 cubes per
+species) and under the batch confound: a signal to check, not an established superiority.
+
+Center convergence: p = 128, 50 it: d_0 CH12 (fold 0, |grad| 9.6e-2) and LocTroi183 (fold 1,
+2.5e-2) far from stationary, several delta_perp centers stopped at 3e-6 to 1.3e-3, delta_c all but
+one converged. p = 64, 50 it: 13/20 d_0 centers not converged (|grad| up to 0.11); with 300 it 15/20
+converge (26-270 it; NepCoTien fold 0 still 3.6e-2, LocTroi183 1.7e-2) and NO prediction changes
+(0/960). p = 32, 300 it: d_0 19/20 (worst 1.1e-3), delta_c and delta_perp 20/20.
+
+Radiometric calibration (code done, run incomplete). `load_descriptors(calibrate=True,
+drop_bands=...)`: reflectance (x - dark) / (white - dark) per band and sample, dark = mean over
+lines of the batch `black.raw` (~210 counts, stable), white = mean of the tile rows (TILE_EDGE = 8
+rows cut at each end). The tile saturates (4095) in bands 89-133 of 18/20 cubes: those bands must
+be dropped (SATURATED_BANDS = (88, 134), checked: the loader refuses a saturated kept band). Run
+`--calibrate --drop-bands 88 134` (p = 105, 955 kernels, log10 cond 4.6-5.5) stopped by the user
+during fold 1: fold 0 d_0 .553, delta_c .577, delta_perp .562; fold 1 d_0 .542
+(`output/run_rice_calibrated/`, partial results.json, no predictions.npz). Not comparable yet:
+kernel set and bands differ from the raw runs; the raw control `--drop-bands 88 134` never ran.
+
+d_F on this data: not feasible as is. `dist2_dF` at p = 128 (BFGS over 8128 skew parameters, tol
+1e-10) did not finish one center-to-kernel distance in > 10 min (stopped), so prediction alone
+would take > 66 days; `fisher_rao.mean.geometric_mean_mvn` (Karcher mean for d_F, Riemannian
+gradient descent with warm-started log_map_mvn) needs 48 such logs per class and iteration.
+Cost at p = 32 (496 skew parameters) not measured yet.
+
+p = 256 (no binning) not run: only 106/960 kernels have >= 2p = 512 pixels (8 species with none);
+>= 257 (bare SPD) keeps 925 but with n barely above p.
+
+Mean-only / covariance-only baselines (2026-12-09), `python -m scripts.run_rice_baselines
+--bin-width B --reference <run>`, outputs `output/run_rice_baselines_p{32,64,128}/`; same
+descriptors (stems checked) and bundle split as the reference runs above (p = 32: run_rice_p32,
+p = 64: run_rice_p64, p = 128: run_rice_classification), raw counts. Definitions as the wheat
+baselines: mean_euclid, mean_mahal (pooled within-class covariance W of the kernel means, training
+bundle, N - K, no regularization; log10 cond W 7.4 / 8.1 / 8.3 at p = 32 / 64 / 128), cov_only
+(SPD Karcher mean = d_0 center of N(0, Sigma_i), 300 it max, 20/20 converged at every p, center
+means exactly 0; prediction d_SPD). CI = per-cube paired bootstrap now computed in the script.
+12 s / 29 s / 191 s. Numerical observation, this split only, pooled accuracy:
+
+| p | mean_euclid | mean_mahal | cov_only | d_0 | delta_c | delta_perp |
+|---|---|---|---|---|---|---|
+| 32 | 0.208 | 0.667 | 0.495 | 0.439 | 0.492 | 0.443 |
+| 64 | 0.208 | 0.686 | 0.503 | 0.466 | 0.478 | 0.459 |
+| 128 | 0.210 | 0.663 | 0.493 | 0.459 | 0.482 | 0.465 |
+
+mean_mahal - d_0: +22.8 [+14.9, +30.8] (p = 32), +22.1 [+14.8, +29.3] (64), +20.2 [+13.1, +27.2]
+(128) points, better on 16/20 cubes, worse on 1. mean_mahal - delta_c: +17.5 / +20.8 / +17.7, all CI
+above +10. cov_only vs d_0 / delta_c / delta_perp: +0.2 to +5.6 points, every CI contains 0.
+Recall mean_mahal: 0.60-0.96 on the 8 unconfounded species, 0.00 on KhangDan18 and NepThomBacHai
+at every p. cov_only is the only method recognizing them in part (KhangDan18 0.35-0.40,
+NepThomBacHai 0.10-0.20) but is weaker elsewhere.
+
+Reading (heuristic, unverified): the full-Gaussian divergences weigh mean differences by each
+kernel's pixel covariance Sigma_i (within-kernel spread), mean_mahal by the between-kernel
+within-class spread of the means W, which is the variability that matters for classifying kernels;
+on this data the second is far better. Mean-only Euclidean is near chance-level x2 (illumination
+scale dominates raw counts). On wheat the same baselines gave mean_mahal 0.586 vs d_0 0.614, so the
+reversal is data-dependent.
+
+Open: calibrated comparison at p = 32/64/128 with the matching raw control (all six methods);
+d_F cost at p = 32.
+

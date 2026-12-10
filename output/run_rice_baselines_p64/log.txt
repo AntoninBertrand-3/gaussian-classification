@@ -1,0 +1,48 @@
+loaded 960 kernels, p = 64, in 9 s
+[fold 0 cov_only BC15 N=48] tolerance reached, 10 it, |grad| 8.61e-07, 0.7 s
+[fold 0 cov_only CT286 N=48] tolerance reached, 11 it, |grad| 3.72e-07, 0.8 s
+[fold 0 cov_only CH12 N=48] tolerance reached, 11 it, |grad| 3.44e-07, 0.8 s
+[fold 0 cov_only NepCoTien N=48] tolerance reached, 10 it, |grad| 6.89e-07, 0.7 s
+[fold 0 cov_only NepThomBacHai N=48] tolerance reached, 9 it, |grad| 2.80e-07, 0.7 s
+[fold 0 cov_only AH1000 N=48] tolerance reached, 11 it, |grad| 4.14e-07, 0.8 s
+[fold 0 cov_only HaPhat28 N=48] tolerance reached, 10 it, |grad| 7.78e-07, 0.7 s
+[fold 0 cov_only KhangDan18 N=48] tolerance reached, 12 it, |grad| 5.52e-07, 0.8 s
+[fold 0 cov_only LocTroi183 N=48] tolerance reached, 11 it, |grad| 4.14e-07, 0.8 s
+[fold 0 cov_only LTH35 N=48] tolerance reached, 11 it, |grad| 7.76e-07, 0.7 s
+fold 0: mean_euclid 0.225, mean_mahal 0.700, cov_only 0.498
+[fold 1 cov_only BC15 N=48] tolerance reached, 11 it, |grad| 5.20e-07, 0.7 s
+[fold 1 cov_only CT286 N=48] tolerance reached, 11 it, |grad| 4.94e-07, 0.7 s
+[fold 1 cov_only CH12 N=48] tolerance reached, 11 it, |grad| 3.06e-07, 0.8 s
+[fold 1 cov_only NepCoTien N=48] tolerance reached, 11 it, |grad| 4.08e-07, 0.7 s
+[fold 1 cov_only NepThomBacHai N=48] tolerance reached, 10 it, |grad| 8.77e-07, 0.7 s
+[fold 1 cov_only AH1000 N=48] tolerance reached, 15 it, |grad| 4.65e-07, 1.0 s
+[fold 1 cov_only HaPhat28 N=48] tolerance reached, 10 it, |grad| 6.04e-07, 0.7 s
+[fold 1 cov_only KhangDan18 N=48] tolerance reached, 8 it, |grad| 3.50e-07, 0.6 s
+[fold 1 cov_only LocTroi183 N=48] tolerance reached, 11 it, |grad| 5.20e-07, 0.8 s
+[fold 1 cov_only LTH35 N=48] tolerance reached, 12 it, |grad| 7.34e-07, 0.8 s
+fold 1: mean_euclid 0.192, mean_mahal 0.673, cov_only 0.508
+
+p = 64
+method       fold 0  fold 1  pooled  macro F1
+mean_euclid  0.225   0.192   0.208   0.188
+mean_mahal   0.700   0.673   0.686   0.652
+cov_only     0.498   0.508   0.503   0.494
+d0           0.454   0.477   0.466   0.454
+c            0.438   0.519   0.478   0.472
+perp         0.433   0.485   0.459   0.454
+mean_euclid - mean_mahal: -0.478 [-0.606, -0.342] cubes +1/-16/=3
+mean_euclid - cov_only: -0.295 [-0.380, -0.209] cubes +1/-18/=1
+mean_euclid - d0: -0.257 [-0.339, -0.173] cubes +1/-17/=2
+mean_euclid - c: -0.270 [-0.364, -0.176] cubes +1/-16/=3
+mean_euclid - perp: -0.251 [-0.334, -0.167] cubes +2/-16/=2
+mean_mahal - cov_only: +0.183 [+0.041, +0.314] cubes +16/-3/=1
+mean_mahal - d0: +0.221 [+0.148, +0.293] cubes +16/-1/=3
+mean_mahal - c: +0.208 [+0.130, +0.288] cubes +16/-1/=3
+mean_mahal - perp: +0.227 [+0.150, +0.303] cubes +16/-1/=3
+cov_only - d0: +0.038 [-0.052, +0.139] cubes +11/-7/=2
+cov_only - c: +0.025 [-0.070, +0.128] cubes +10/-8/=2
+cov_only - perp: +0.044 [-0.040, +0.138] cubes +12/-6/=2
+d0 - c: -0.013 [-0.039, +0.012] cubes +6/-9/=5
+d0 - perp: +0.006 [-0.015, +0.030] cubes +6/-8/=6
+c - perp: +0.019 [-0.008, +0.048] cubes +11/-4/=5
+finished in 29 s

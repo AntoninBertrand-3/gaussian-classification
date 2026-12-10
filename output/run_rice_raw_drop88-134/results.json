@@ -1,0 +1,1045 @@
+{
+ "experiment": "rice seeds HSI, nearest Frechet center, split grouped by bundle",
+ "data": {
+  "source": "data\\rice_seeds",
+  "record": "https://zenodo.org/records/3241923",
+  "download_record": "output\\download_rice_seeds.json",
+  "species": [
+   "BC15",
+   "CT286",
+   "CH12",
+   "NepCoTien",
+   "NepThomBacHai",
+   "AH1000",
+   "HaPhat28",
+   "KhangDan18",
+   "LocTroi183",
+   "LTH35"
+  ],
+  "n_kernels": 955,
+  "class_counts": [
+   96,
+   96,
+   96,
+   96,
+   96,
+   91,
+   96,
+   96,
+   96,
+   96
+  ],
+  "excluded_short": [
+   "AH1000-01-k04",
+   "AH1000-01-k07",
+   "AH1000-01-k32",
+   "AH1000-02-k13",
+   "AH1000-02-k43"
+  ],
+  "n_pixels": {
+   "min": 210,
+   "median": 412.0,
+   "max": 644
+  },
+  "log10_condition": {
+   "min": 5.128542702298625,
+   "median": 5.989145273552396,
+   "max": 6.501329996150514
+  }
+ },
+ "preprocessing": {
+  "bands": "256 bands (383-1006 nm), band range (88, 134) (half-open, 0-based) removed, 210 kept, averaged in consecutive groups of 2: p = 105",
+  "radiometry": "raw 12-bit counts, no dark/white calibration",
+  "segmentation": "mean-over-bands image, kernel area above tile start - 20 rows (tile start: row mean > 3.0 x image median), 8 border columns removed, Otsu threshold, 4-connected components >= 100 px with bounding box <= 80 px in both directions, exactly 48 per cube required",
+  "pixels": "all pixels of the kernel component; kernels with < 2p pixels excluded",
+  "estimator": "sample mean and covariance, denominator n (ddof = 0)"
+ },
+ "split": {
+  "kind": "grouped by bundle: fold b tests on bundle b + 1, trains on the other bundle",
+  "caveat": "bundles of a species are mostly imaged in the same batch (folder); species and acquisition batch are partly confounded"
+ },
+ "optimizer": {
+  "function": "fisher_rao.mean.riemannian_frechet_mean",
+  "start": "arithmetic mean",
+  "max_iter": 50,
+  "tol": 1e-06
+ },
+ "methods": {
+  "d0": "d_0^2 (fisher_rao.distance.dist2_d0), approximation of the Fisher-Rao distance",
+  "c": "delta_c^2 (dist2_delta_c), directed triangle divergence, Collas et al. Cor. 1, center first",
+  "perp": "delta_perp^2 (dist2_delta_perp), directed triangle divergence, Collas et al. Cor. 2, center first"
+ },
+ "decision": "argmin_k dist2(center_k, P), center first",
+ "fisher_rao": {
+  "commit": "91a11ee3e935704d5c386f13428381fee57583f5",
+  "clean": false,
+  "diff_file": "output\\run_rice_raw_drop88-134\\fisher_rao.diff",
+  "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "untracked": [
+   "fisher_rao.egg-info/PKG-INFO",
+   "fisher_rao.egg-info/SOURCES.txt",
+   "fisher_rao.egg-info/dependency_links.txt",
+   "fisher_rao.egg-info/requires.txt",
+   "fisher_rao.egg-info/top_level.txt"
+  ]
+ },
+ "environment": {
+  "python": "3.11.4",
+  "numpy": "2.3.1"
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "test_bundle": 1,
+   "n_train": 478,
+   "n_test": 477,
+   "methods": {
+    "d0": {
+     "metrics": {
+      "accuracy": 0.5324947589098532,
+      "recall": [
+       0.5625,
+       0.6875,
+       0.5625,
+       0.8125,
+       0.020833333333333332,
+       0.7333333333333333,
+       0.5625,
+       0.0,
+       0.75,
+       0.6458333333333334
+      ],
+      "macro_f1": 0.525873284803321,
+      "confusion": [
+       [
+        27,
+        2,
+        0,
+        4,
+        0,
+        0,
+        0,
+        15,
+        0,
+        0
+       ],
+       [
+        0,
+        33,
+        6,
+        0,
+        0,
+        0,
+        6,
+        0,
+        2,
+        1
+       ],
+       [
+        0,
+        5,
+        27,
+        2,
+        1,
+        1,
+        7,
+        0,
+        0,
+        5
+       ],
+       [
+        2,
+        0,
+        3,
+        39,
+        1,
+        1,
+        0,
+        0,
+        0,
+        2
+       ],
+       [
+        3,
+        0,
+        1,
+        22,
+        1,
+        6,
+        0,
+        6,
+        0,
+        9
+       ],
+       [
+        1,
+        0,
+        0,
+        1,
+        0,
+        33,
+        3,
+        2,
+        1,
+        4
+       ],
+       [
+        0,
+        1,
+        7,
+        2,
+        1,
+        1,
+        27,
+        1,
+        0,
+        8
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        1,
+        0,
+        36,
+        7
+       ],
+       [
+        1,
+        2,
+        1,
+        0,
+        0,
+        5,
+        4,
+        3,
+        1,
+        31
+       ]
+      ]
+     },
+     "centers": [
+      {
+       "objective": 16.76843648464904,
+       "grad_norm": 9.968812483310398e-07,
+       "converged": true,
+       "n_iter": 35,
+       "n_evals": 39,
+       "message": "tolerance reached",
+       "runtime": 15.201100899999801
+      },
+      {
+       "objective": 15.836693394629803,
+       "grad_norm": 0.013231663500823311,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 20.53021129999979
+      },
+      {
+       "objective": 15.084425562214335,
+       "grad_norm": 8.691447354537754e-05,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 20.480102100000295
+      },
+      {
+       "objective": 15.1752069371201,
+       "grad_norm": 0.04466802971812782,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 20.406213399999615
+      },
+      {
+       "objective": 12.377022898079318,
+       "grad_norm": 8.06521713614727e-07,
+       "converged": true,
+       "n_iter": 34,
+       "n_evals": 35,
+       "message": "tolerance reached",
+       "runtime": 14.051475300000675
+      },
+      {
+       "objective": 21.902186574681508,
+       "grad_norm": 0.00010409501563263494,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 19.797579800000676
+      },
+      {
+       "objective": 17.092567751400733,
+       "grad_norm": 0.008656312406231515,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 20.3371285000012
+      },
+      {
+       "objective": 18.604981492353662,
+       "grad_norm": 0.001963906983938579,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 20.471201700000165
+      },
+      {
+       "objective": 18.40552348405399,
+       "grad_norm": 0.03854933108332398,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 20.488654700000552
+      },
+      {
+       "objective": 16.285968078963226,
+       "grad_norm": 0.0005637759247378552,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 21.035509999999704
+      }
+     ],
+     "fit_time": 192.8269249999994,
+     "predict_time": 72.69234940000024
+    },
+    "c": {
+     "metrics": {
+      "accuracy": 0.5639412997903563,
+      "recall": [
+       0.75,
+       0.6666666666666666,
+       0.5833333333333334,
+       0.8541666666666666,
+       0.0,
+       0.8222222222222222,
+       0.625,
+       0.0,
+       0.6666666666666666,
+       0.6875
+      ],
+      "macro_f1": 0.5488555808286399,
+      "confusion": [
+       [
+        36,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        8,
+        1,
+        0
+       ],
+       [
+        0,
+        32,
+        5,
+        0,
+        0,
+        0,
+        6,
+        0,
+        3,
+        2
+       ],
+       [
+        1,
+        2,
+        28,
+        1,
+        0,
+        1,
+        12,
+        1,
+        0,
+        2
+       ],
+       [
+        2,
+        0,
+        1,
+        41,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2
+       ],
+       [
+        3,
+        0,
+        1,
+        23,
+        0,
+        6,
+        2,
+        4,
+        0,
+        9
+       ],
+       [
+        1,
+        0,
+        0,
+        1,
+        0,
+        37,
+        1,
+        2,
+        1,
+        2
+       ],
+       [
+        1,
+        0,
+        8,
+        1,
+        0,
+        2,
+        30,
+        0,
+        1,
+        5
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        0,
+        32,
+        11
+       ],
+       [
+        2,
+        0,
+        0,
+        0,
+        0,
+        4,
+        5,
+        3,
+        1,
+        33
+       ]
+      ]
+     },
+     "centers": [
+      {
+       "objective": 15.544235749070578,
+       "grad_norm": 7.702054728914914e-07,
+       "converged": true,
+       "n_iter": 34,
+       "n_evals": 55,
+       "message": "tolerance reached",
+       "runtime": 9.988670900000216
+      },
+      {
+       "objective": 14.61279129337359,
+       "grad_norm": 9.176121863067744e-07,
+       "converged": true,
+       "n_iter": 34,
+       "n_evals": 53,
+       "message": "tolerance reached",
+       "runtime": 9.870198399999936
+      },
+      {
+       "objective": 14.230614782366871,
+       "grad_norm": 5.347209202859955e-07,
+       "converged": true,
+       "n_iter": 29,
+       "n_evals": 45,
+       "message": "tolerance reached",
+       "runtime": 8.365424300000086
+      },
+      {
+       "objective": 14.092624303006167,
+       "grad_norm": 8.704711009373724e-07,
+       "converged": true,
+       "n_iter": 34,
+       "n_evals": 54,
+       "message": "tolerance reached",
+       "runtime": 10.03447640000013
+      },
+      {
+       "objective": 11.843384168330806,
+       "grad_norm": 4.126132012017965e-07,
+       "converged": true,
+       "n_iter": 22,
+       "n_evals": 32,
+       "message": "tolerance reached",
+       "runtime": 6.057752000000619
+      },
+      {
+       "objective": 20.953885774226034,
+       "grad_norm": 6.354336171045121e-07,
+       "converged": true,
+       "n_iter": 31,
+       "n_evals": 48,
+       "message": "tolerance reached",
+       "runtime": 10.295396899999105
+      },
+      {
+       "objective": 15.870473968043754,
+       "grad_norm": 9.866347253847781e-07,
+       "converged": true,
+       "n_iter": 31,
+       "n_evals": 49,
+       "message": "tolerance reached",
+       "runtime": 10.422252799999114
+      },
+      {
+       "objective": 17.747057707226986,
+       "grad_norm": 6.945065343573119e-07,
+       "converged": true,
+       "n_iter": 30,
+       "n_evals": 47,
+       "message": "tolerance reached",
+       "runtime": 10.436599399999977
+      },
+      {
+       "objective": 17.326513343570177,
+       "grad_norm": 9.143989813948296e-07,
+       "converged": true,
+       "n_iter": 30,
+       "n_evals": 46,
+       "message": "tolerance reached",
+       "runtime": 12.235151500000939
+      },
+      {
+       "objective": 15.310546095563161,
+       "grad_norm": 8.179472379651779e-07,
+       "converged": true,
+       "n_iter": 29,
+       "n_evals": 46,
+       "message": "tolerance reached",
+       "runtime": 10.57229449999977
+      }
+     ],
+     "fit_time": 98.32669220000025,
+     "predict_time": 32.531993800001146
+    },
+    "perp": {
+     "metrics": {
+      "accuracy": 0.5639412997903563,
+      "recall": [
+       0.5625,
+       0.7083333333333334,
+       0.625,
+       0.8541666666666666,
+       0.0,
+       0.7777777777777778,
+       0.6041666666666666,
+       0.0,
+       0.8541666666666666,
+       0.6666666666666666
+      ],
+      "macro_f1": 0.5542138273000005,
+      "confusion": [
+       [
+        27,
+        0,
+        0,
+        5,
+        2,
+        0,
+        0,
+        13,
+        1,
+        0
+       ],
+       [
+        0,
+        34,
+        4,
+        0,
+        0,
+        0,
+        6,
+        0,
+        3,
+        1
+       ],
+       [
+        1,
+        4,
+        30,
+        1,
+        0,
+        1,
+        6,
+        1,
+        0,
+        4
+       ],
+       [
+        2,
+        0,
+        2,
+        41,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+       ],
+       [
+        3,
+        0,
+        1,
+        24,
+        0,
+        3,
+        0,
+        4,
+        0,
+        13
+       ],
+       [
+        0,
+        0,
+        0,
+        1,
+        0,
+        35,
+        3,
+        3,
+        1,
+        2
+       ],
+       [
+        0,
+        1,
+        5,
+        2,
+        1,
+        1,
+        29,
+        1,
+        1,
+        7
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        48,
+        0,
+        0,
+        0,
+        0,
+        0
+       ],
+       [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        41,
+        6
+       ],
+       [
+        1,
+        2,
+        1,
+        0,
+        0,
+        4,
+        4,
+        3,
+        1,
+        32
+       ]
+      ]
+     },
+     "centers": [
+      {
+       "objective": 15.371875878098137,
+       "grad_norm": 9.854013896747947e-07,
+       "converged": true,
+       "n_iter": 49,
+       "n_evals": 50,
+       "message": "tolerance reached",
+       "runtime": 8.876229600000443
+      },
+      {
+       "objective": 14.53454981933232,
+       "grad_norm": 7.532236716006647e-07,
+       "converged": true,
+       "n_iter": 38,
+       "n_evals": 39,
+       "message": "tolerance reached",
+       "runtime": 6.968125899998995
+      },
+      {
+       "objective": 13.868214386410008,
+       "grad_norm": 9.147852254107107e-07,
+       "converged": true,
+       "n_iter": 31,
+       "n_evals": 32,
+       "message": "tolerance reached",
+       "runtime": 5.675991300000533
+      },
+      {
+       "objective": 13.733234063623541,
+       "grad_norm": 8.416160394504759e-07,
+       "converged": true,
+       "n_iter": 40,
+       "n_evals": 41,
+       "message": "tolerance reached",
+       "runtime": 7.238408699999127
+      },
+      {
+       "objective": 11.580707058879215,
+       "grad_norm": 9.695815176310177e-07,
+       "converged": true,
+       "n_iter": 21,
+       "n_evals": 22,
+       "message": "tolerance reached",
+       "runtime": 3.9582346999995934
+      },
+      {
+       "objective": 20.43807023246161,
+       "grad_norm": 8.010773521023144e-07,
+       "converged": true,
+       "n_iter": 31,
+       "n_evals": 32,
+       "message": "tolerance reached",
+       "runtime": 5.427337600000101
+      },
+      {
+       "objective": 15.64929640421709,
+       "grad_norm": 7.941609764344448e-07,
+       "converged": true,
+       "n_iter": 37,
+       "n_evals": 38,
+       "message": "tolerance reached",
+       "runtime": 6.765209099999993
+      },
+      {
+       "objective": 17.309935948625206,
+       "grad_norm": 7.392861638139563e-07,
+       "converged": true,
+       "n_iter": 37,
+       "n_evals": 38,
+       "message": "tolerance reached",
+       "runtime": 6.677508899998429
+      },
+      {
+       "objective": 17.086770480752772,
+       "grad_norm": 8.061376116312559e-07,
+       "converged": true,
+       "n_iter": 41,
+       "n_evals": 42,
+       "message": "tolerance reached",
+       "runtime": 7.429521199999726
+      },
+      {
+       "objective": 15.06571512317226,
+       "grad_norm": 8.653359137128037e-07,
+       "converged": true,
+       "n_iter": 35,
+       "n_evals": 36,
+       "message": "tolerance reached",
+       "runtime": 6.392901600000187
+      }
+     ],
+     "fit_time": 65.43426579999868,
+     "predict_time": 27.801618399998915
+    }
+   }
+  },
+  {
+   "fold": 1,
+   "test_bundle": 2,
+   "n_train": 477,
+   "n_test": 478,
+   "methods": {
+    "d0": {
+     "metrics": {
+      "accuracy": 0.5146443514644351,
+      "recall": [
+       0.6041666666666666,
+       0.8333333333333334,
+       0.4583333333333333,
+       0.6041666666666666,
+       0.0,
+       0.6521739130434783,
+       0.6041666666666666,
+       0.0,
+       0.7916666666666666,
+       0.6041666666666666
+      ],
+      "macro_f1": 0.5016140200230412,
+      "confusion": [
+       [
+        29,
+        0,
+        2,
+        2,
+        4,
+        4,
+        3,
+        1,
+        0,
+        3
+       ],
+       [
+        0,
+        40,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        5,
+        0
+       ],
+       [
+        0,
+        7,
+        22,
+        4,
+        2,
+        1,
+        7,
+        0,
+        1,
+        4
+       ],
+       [
+        3,
+        1,
+        3,
+        29,
+        9,
+        0,
+        0,
+        0,
+        0,
+        3
+       ],
+       [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        48,
+        0,
+        0
+       ],
+       [
+        2,
+        0,
+        1,
+        1,
+        4,
+        30,
+        2,
+        0,
+        0,
+        6
+       ],
+       [
+        0,
+        7,
+        4,
+        2,
+        2,
+        1,
+        29,
+        0,
+        1,
+        2
+       ],
+       [
+        21,
+        1,
+        0,
+        0,
+        3,
+        13,
+        1,
+        0,
+        1,
+        8
+       ],
+       [
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        38,
+        0
+       ],
+       [
+        0,
+        1,
+        3,
+        3,
+        4,
+        5,
+        3,
+        0,
+        0,
+        29
+       ]
+      ]
+     },
+     "centers": [
+      {
+       "objective": 17.256960157418842,
+       "grad_norm": 2.062070030514071e-07,
+       "converged": true,
+       "n_iter": 29,
+       "n_evals": 35,
+       "message": "tolerance reached",
+       "runtime": 13.998621500000809
+      },
+      {
+       "objective": 15.676046952208237,
+       "grad_norm": 0.004890441808322926,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 20.407140200000867
+      },
+      {
+       "objective": 15.701991439446985,
+       "grad_norm": 0.000938636438273688,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 20.16838149999967
+      },
+      {
+       "objective": 15.64996505966422,
+       "grad_norm": 4.511275201104194e-07,
+       "converged": true,
+       "n_iter": 38,
+       "n_evals": 42,
+       "message": "tolerance reached",
+       "runtime": 16.503420400000323
+      },
+      {
+       "objective": 14.775468550872406,
+       "grad_norm": 0.08696024105444009,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 20.769414100001086
+      },
+      {
+       "objective": 23.059669039857166,
+       "grad_norm": 0.007146934685176144,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 20.956844700000147
+      },
+      {
+       "objective": 16.998618565999518,
+       "grad_norm": 8.652655491249094e-05,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 22.027219699999478
+      },
+      {
+       "objective": 16.143957354735935,
+       "grad_norm": 8.686479517235664e-07,
+       "converged": true,
+       "n_iter": 26,
+       "n_evals": 27,
+       "message": "tolerance reached",
+       "runtime": 12.436864000001151
+      },
+      {
+       "objective": 17.416418089957997,
+       "grad_norm": 0.00010986773795841228,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 20.55289679999987
+      },
+      {
+       "objective": 15.554561843426194,
+       "grad_norm": 0.0011082800492619388,
+       "converged": false,
+       "n_iter": 50,
+       "n_evals": 51,
+       "message": "max_iter = 50 reached",
+       "runtime": 19.914815699999963
+      }
+     ],
+     "fit_time": 187.76327370000035,
+     "predict_time": 71.04296980000072
+    }
+   }
+  }
+ ],
+ "summary": {}
+}
