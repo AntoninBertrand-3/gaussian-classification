@@ -1,0 +1,3277 @@
+{
+ "source": "gs://cross-frequency_dataset/Spectrograms/11_class_activity_data/77GHz/",
+ "page": "https://github.com/ci4r/CI4R-Activity-Recognition-datasets",
+ "licence": "none stated",
+ "date": "2026-12-10",
+ "sensor": "77GHz",
+ "n_files": 653,
+ "total_bytes": 149586969,
+ "md5_checked_against": "bucket listing",
+ "files": {
+  "11_class_activity_data/77GHz/Away/04060010_1573837114_Raw_0.png": {
+   "size": 211080,
+   "md5": "3a4d1e4203df8e3d2c4207ef121d8f56",
+   "sha256": "47a49415e8a276659f16610b8d959776f610a16aec9c8dd932aace81e2aecfb0"
+  },
+  "11_class_activity_data/77GHz/Away/04060010_1573837135_Raw_0.png": {
+   "size": 200865,
+   "md5": "750074d173a5dcbb97eb06ac23dfd419",
+   "sha256": "ce80bb9fa43cab02dca8345cb54e387540618fdf49638b02a154e1f4c9f19f9a"
+  },
+  "11_class_activity_data/77GHz/Away/04060010_1573837157_Raw_0.png": {
+   "size": 201147,
+   "md5": "ef067e82ade9df0832e36b1c1c8c8584",
+   "sha256": "852f3b44fb155bb4a288b18a7e410e2d016dc19d0815aa8a6498a8cfa62e08d9"
+  },
+  "11_class_activity_data/77GHz/Away/04060010_1573837181_Raw_0.png": {
+   "size": 190073,
+   "md5": "8c3528016d0f83686982d8a639f8ca48",
+   "sha256": "c0179598f0eaa765a8846e17b97ee97697ab894147c45e5c53195632346282da"
+  },
+  "11_class_activity_data/77GHz/Away/04060010_1573837204_Raw_0.png": {
+   "size": 176779,
+   "md5": "a05348e926147ba11df073a947862564",
+   "sha256": "1e8c0d804fe87e64ef9f95b4954ac8eebd56777e3711960937967552a71c8948"
+  },
+  "11_class_activity_data/77GHz/Away/04060010_1573837254_Raw_0.png": {
+   "size": 206947,
+   "md5": "2a8546c5b02ee6b809c13e42d74a4317",
+   "sha256": "60c08d549f5101dbb5bb24a4bf288ee7d701a85fbede7290c49575f3212e823a"
+  },
+  "11_class_activity_data/77GHz/Away/04060010_1573837276_Raw_0 (copy).png": {
+   "size": 176166,
+   "md5": "fda9b264611fc7bbbe558cddbc7ff1aa",
+   "sha256": "8a08d3bcd60cead29714e664d8ad932e164e1847b6e81d2622466ffdb5cee5e4"
+  },
+  "11_class_activity_data/77GHz/Away/04060010_1573837276_Raw_0.png": {
+   "size": 176166,
+   "md5": "fda9b264611fc7bbbe558cddbc7ff1aa",
+   "sha256": "8a08d3bcd60cead29714e664d8ad932e164e1847b6e81d2622466ffdb5cee5e4"
+  },
+  "11_class_activity_data/77GHz/Away/04060010_1573837305_Raw_0.png": {
+   "size": 195558,
+   "md5": "b47f4d42d6b60ae44fc90fd23be326b8",
+   "sha256": "f5359d2f2d7d5a1a6e60580718a7fae2081f8793732205a5e74c50eb2e293afc"
+  },
+  "11_class_activity_data/77GHz/Away/04060010_1573837370_Raw_0.png": {
+   "size": 230522,
+   "md5": "af619a6bef515b76da781b05c5237f57",
+   "sha256": "6675034927db98d193a8c4a7bbcc69413d070905238cd9c20466ace579738113"
+  },
+  "11_class_activity_data/77GHz/Away/04060010_1573837392_Raw_0.png": {
+   "size": 217819,
+   "md5": "7b54e2a0eb71ed7b526978960ba92395",
+   "sha256": "1e08a3daeb733f93603d30d07c6ee3ab78673a0fab3b7eca2fe09a363ea243c9"
+  },
+  "11_class_activity_data/77GHz/Away/04060014_1574696344_Raw_0.png": {
+   "size": 219853,
+   "md5": "2a97dc784e39e0727b4d85e923e8e1a4",
+   "sha256": "acb6f7a99de3512baaa38afc6f195853c11fe5f83ee4bf31ced5d284a2d32fc9"
+  },
+  "11_class_activity_data/77GHz/Away/04060014_1574696370_Raw_0.png": {
+   "size": 250866,
+   "md5": "cc8a48265445bc3192ed078d58b6662a",
+   "sha256": "614e32322a7462d635cf61e8ca2fad6d78e402266390ba0fc147bee9ca6554ba"
+  },
+  "11_class_activity_data/77GHz/Away/04060014_1574696394_Raw_0.png": {
+   "size": 206458,
+   "md5": "aef32f811ef338b38b4658ed22a46b04",
+   "sha256": "52a5715249df609f97687fb60f6a6ebdcf357bdd3d31ffe01217fc89f6e28d97"
+  },
+  "11_class_activity_data/77GHz/Away/04060014_1574696413_Raw_0.png": {
+   "size": 234763,
+   "md5": "7e1400f83fe2226938e6fe68c0425829",
+   "sha256": "2bfa29d638be40a17407aee62603cf81daceb32a7d16d3db4f36d64e58307301"
+  },
+  "11_class_activity_data/77GHz/Away/04060014_1574696433_Raw_0.png": {
+   "size": 223465,
+   "md5": "d8b1a54342dc90bc48a76d7c73b7b59f",
+   "sha256": "a585ab4869641a3357232acb9067c5cb4c509244f174d0abe725d99dc35d3433"
+  },
+  "11_class_activity_data/77GHz/Away/04060014_1574696452_Raw_0.png": {
+   "size": 243389,
+   "md5": "8cd16e3748e23916f33277502acd120c",
+   "sha256": "6f11efc140ede7ca75c81dd397c4c03ee1bcf888300034ec921a1aa74d90e02b"
+  },
+  "11_class_activity_data/77GHz/Away/04060014_1574696470_Raw_0.png": {
+   "size": 266662,
+   "md5": "a1e8b3708a0289a572941cf4a3ce9ce2",
+   "sha256": "0d6510e3aad9144a3fe74d2e307efc68becbdc67bd7f378b95b745f6462966f6"
+  },
+  "11_class_activity_data/77GHz/Away/04060014_1574696490_Raw_0.png": {
+   "size": 247489,
+   "md5": "747650e4ac4e280ba2049074c6630fcc",
+   "sha256": "7070b203ce303e3d9acbe5522fb7cf7b7cedaea8c9328e3a544035425d71b3af"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574114705_Raw_0.png": {
+   "size": 222941,
+   "md5": "be9df056393f5f063eada961670c7f0d",
+   "sha256": "a450b8831191c10eb4753d9c310c4ada0184aaf89984846d5b97f3427d313452"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574114725_Raw_0.png": {
+   "size": 242744,
+   "md5": "6c9b5bddb574e561f383fbbecc26e805",
+   "sha256": "833d5434dfa0ebb43dc8fd25b57b99c57558ea320c5db3a966fe14a744ec2e54"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574114751_Raw_0.png": {
+   "size": 228740,
+   "md5": "a26a043c6607c5d64530969ebdefc7de",
+   "sha256": "920f550d07bbf8f32285bba1c1880f97e9d5ddadd1ad1cc697ebb828e1e8586d"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574114770_Raw_0 (copy).png": {
+   "size": 177581,
+   "md5": "1c907c877f4e86b7feb7926b95bff5cd",
+   "sha256": "059e70dc18d5b2922f709c5a5e5808b931faafbd2a03ab957b69a65dcff152e1"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574114770_Raw_0.png": {
+   "size": 177581,
+   "md5": "1c907c877f4e86b7feb7926b95bff5cd",
+   "sha256": "059e70dc18d5b2922f709c5a5e5808b931faafbd2a03ab957b69a65dcff152e1"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574114789_Raw_0.png": {
+   "size": 207683,
+   "md5": "8857356ebe5ebb98efef17c3a8662fe0",
+   "sha256": "532dd4b506b794a912f0e9d700fc3c5984655dd446ee7226755ad785c6dcefff"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574114809_Raw_0.png": {
+   "size": 273959,
+   "md5": "927bd37c54374b565f831e8bbedeef3c",
+   "sha256": "782cac3017befb95f759e7a7e82d5cf50ff70fc99f57c6090dfd388a3b376130"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574114829_Raw_0.png": {
+   "size": 222814,
+   "md5": "56642e1cf79c3f2db3f3be41547b25b4",
+   "sha256": "5793f2edaa6f2b36196e28e38c259df495d3828a04e921d1b4cc6ff72bb02ad8"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574114849_Raw_0.png": {
+   "size": 227128,
+   "md5": "2c6cda9c9e2fca56e443f2ae3c6eee03",
+   "sha256": "86aa3ea5b68a780ecc8d53f70d1922f6e7cc945b8f89011054ecba225f931db1"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574114867_Raw_0.png": {
+   "size": 222726,
+   "md5": "ada52defa2c513a2156351ef8a0a4e61",
+   "sha256": "ab9f551f3c3a14d6e669612afafe9a600f734342ed8d4c805ba0d49dda3a0e38"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574115098_Raw_0.png": {
+   "size": 211629,
+   "md5": "fc81ef78788bbe3e8518e6c9a56f3e21",
+   "sha256": "2ae945b3f0abf2fc8bba1a0cccc719e9cff5fd00c8121a813b447b8763335775"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574626448_Raw_0.png": {
+   "size": 206888,
+   "md5": "d61f089b2265ba3182d9dc2f2d5a4289",
+   "sha256": "cf268ca45ace73deaf20d7f5625f8d85d0508421f3782a0beeaa5e0139569bb5"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574626614_Raw_0.png": {
+   "size": 213981,
+   "md5": "f76a4ee7502ef12450c3334c9b43bccc",
+   "sha256": "0a74a396975ff5aec7e4f6cde0926b1e98d7b8b829bdc2b4c93be56a63bb8840"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574626687_Raw_0.png": {
+   "size": 203145,
+   "md5": "df73ee5212b4e7eb1397c862dae181fb",
+   "sha256": "ffa12ea089b935ce30c79be2eaecc4601ef8e7a0e43a182f29daae0ab91cf72f"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574626995_Raw_0.png": {
+   "size": 256929,
+   "md5": "38f75f33408729a2ecdda0c487a065c8",
+   "sha256": "b650093e08e56e9fe7ce940055ee19d5de185e609d9f55ae771cb8226bfefa13"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574627039_Raw_0.png": {
+   "size": 226901,
+   "md5": "f421c100f0ff4a79be8f7369adfe0a97",
+   "sha256": "6766658efe4f4b45e1603095cc9dd93d39b8577c6e35abd4ca4ce43633565807"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574627068_Raw_0.png": {
+   "size": 209463,
+   "md5": "5adb27fd6121dcab43351bab391a426b",
+   "sha256": "d4b3810075591e85f6a5d1a2c11b2a2841aed881f978dce04cc1e2b2d114479c"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574627087_Raw_0.png": {
+   "size": 179605,
+   "md5": "cd53339dcb7af30aa1a42b7510f24d9a",
+   "sha256": "3c165cc354763608f671ae4a19ee6c6d18ab3d05b230c0b806438db88ef5c84f"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574627128_Raw_0.png": {
+   "size": 258328,
+   "md5": "e1d5341fa8a110a24071e4e297407791",
+   "sha256": "b8bb918a506efb677c47e0b4cf6796d0e1a5aef1a982b953520e88406b045cf9"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574627154_Raw_0.png": {
+   "size": 193306,
+   "md5": "07b710978b6fdf5deb7041b974f4fa24",
+   "sha256": "10f19cba5eaff22a1a9090d99736ff8c9b5cb149aa7371857fcd9f82cb05193b"
+  },
+  "11_class_activity_data/77GHz/Away/04060029_1574627273_Raw_0.png": {
+   "size": 184070,
+   "md5": "df6dd378ef2a8e524ff390a664c99111",
+   "sha256": "318a78b861699f831d3ec48edf590e4cd4572e9007e27a88b5f25c98e08b7d34"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574194179_Raw_0.png": {
+   "size": 198363,
+   "md5": "54e95530f9bfee09742723d9bb527607",
+   "sha256": "98b436b3115ff7584443c14147e455aef53c5e4c097acc1c5b11f7851a27369f"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574194202_Raw_0.png": {
+   "size": 210401,
+   "md5": "744c1ad269cd3bd3ee3c1b064e65cfcc",
+   "sha256": "30e4bd92404806834d83c4b3c30a2cf86b4badf5df2a7d87e094863905d8ada7"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574194225_Raw_0.png": {
+   "size": 221747,
+   "md5": "9b3823e04ca664a29cee37c04d39c726",
+   "sha256": "98c14884c95ada22b410ea9a6e58370ff9f643dac3e3544333578d9e21246c83"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574194249_Raw_0.png": {
+   "size": 195757,
+   "md5": "d03a5e0f39f5570323a336e01c079a0c",
+   "sha256": "6244f7538b37afd4a104e865b74c46280bb7be541dd1746c98efc7e8ce904aaf"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574194275_Raw_0.png": {
+   "size": 207518,
+   "md5": "2508d0312af639f6b3cfe8dfafd9076a",
+   "sha256": "c34ed9c1d4aa45b534fa5d5fddc91f7e7a8ae1ea59655c67136a2f23ced19c76"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574194298_Raw_0.png": {
+   "size": 220022,
+   "md5": "a5fed0c9474ecaf997eb8e079c2bc961",
+   "sha256": "0add2655d64b437b8bea2724c08141c14c5bc51f0195a5acd35fc077b7c49b69"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574194323_Raw_0.png": {
+   "size": 212793,
+   "md5": "4ea62a2a8cdc6425c9ad381b37f57d0b",
+   "sha256": "bf6dce88ec61e8c445e42a02c840dbc628d98a8dd8e680957c946214f74c6265"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574194345_Raw_0.png": {
+   "size": 215120,
+   "md5": "ccb6cb2c5b633ad762396247c6ac7e12",
+   "sha256": "24b2d9e38407462b026c682b8bc547a915ba3d0e1d3d60d58fab679397dc26a2"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574194369_Raw_0.png": {
+   "size": 253330,
+   "md5": "8fab69ce889e7e5c7dcf51c580272727",
+   "sha256": "a81b2cf7907c31af2e504f58cfe6b5af8c6ae970b65a950d64eac7daaad1c709"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574194391_Raw_0.png": {
+   "size": 216373,
+   "md5": "d6959471b2d444fd43917c2e6ea1d168",
+   "sha256": "cb37661270f19e83563a02f7f78e9dce67dbe47a7222286168ba04d732e243cb"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574456948_Raw_0.png": {
+   "size": 234329,
+   "md5": "2f79e6b39c9328d84b82e1ead2300ee1",
+   "sha256": "5ab031dc3147597a57c9c59c68fc66ba2c695042f3f79b11a67417f5b494a5ac"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574456969_Raw_0.png": {
+   "size": 199892,
+   "md5": "b2a35b86c20bac68c03721e9de2d83ea",
+   "sha256": "087844c498ca579d655fe6bfe2fd7b0aea7efa51ba3fd462adc631e00cd5e69c"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574456989_Raw_0.png": {
+   "size": 186304,
+   "md5": "69dda6299fb637b84717dbc44040de41",
+   "sha256": "2c769236f070e526dcd1f91a6f2d0483f2df2998b771ae3860816caf4a849932"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574457011_Raw_0.png": {
+   "size": 228948,
+   "md5": "1077d3fb3a5096d7228648d35e78efc0",
+   "sha256": "9e0c1021dc2cfc0fe4c689faf5cd51d8dd0a24dc483cf708d0f771a0ee35ca08"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574457032_Raw_0.png": {
+   "size": 210746,
+   "md5": "69d9f753bfc0f182f217ec042369d548",
+   "sha256": "eba24d0952f67c383e6f1600197ac281763390c02a16c866bc5c4aacd31ca103"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574457052_Raw_0.png": {
+   "size": 221291,
+   "md5": "1252f29fb596c12e673013f000a61662",
+   "sha256": "da9b0a2f5db3e65742ea840b82c2bcb488abe57d4eee94604c7f0229711d687d"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574457074_Raw_0.png": {
+   "size": 246084,
+   "md5": "b1f519ace8aeb84ac3eb6d644d8f9da0",
+   "sha256": "d8cdc86b645ea7be1a1786ad0c30164e3fb41e76d10a311c8df4143321399e41"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574457095_Raw_0.png": {
+   "size": 205883,
+   "md5": "c108c95b55763fb833a7a86eb9004969",
+   "sha256": "eb7cbe8ee95be57e32598ba29eb681499df5f2cf23e4bbc6f3313deff41cef4f"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574457116_Raw_0.png": {
+   "size": 226900,
+   "md5": "125e8a1cce346e16f5e6059cf2ab6bc6",
+   "sha256": "929d4018a4eee591bb5c8b6c83bf777c2b4009cc0a94b37fe2467f6538c4224a"
+  },
+  "11_class_activity_data/77GHz/Away/04060030_1574457136_Raw_0.png": {
+   "size": 243543,
+   "md5": "0ca4e54a51419530655466f57387fc1b",
+   "sha256": "fe1878791034337ea683a6628705cb43778251ec0e57f55dee3520b61ee68966"
+  },
+  "11_class_activity_data/77GHz/Bend/04080010_1573837689_Raw_0.png": {
+   "size": 253753,
+   "md5": "468985baa2c990b29d01c87789fd9c58",
+   "sha256": "c1894a269c33b5577f3b1fc9527490dd05c9d74b1d22ee22191f51495eda1d69"
+  },
+  "11_class_activity_data/77GHz/Bend/04080010_1573837709_Raw_0.png": {
+   "size": 245375,
+   "md5": "373d04d960e384c4a7f520303ae49d99",
+   "sha256": "d26518957e6b3fa0ef1f4f57827c14899526e198e476f95c149d9394f87db2d9"
+  },
+  "11_class_activity_data/77GHz/Bend/04080010_1573837729_Raw_0.png": {
+   "size": 229271,
+   "md5": "f2eb9d24d3c61ca5a952bef0d3406bc6",
+   "sha256": "b699c617b26e3268520959bff3f9d2d6cee396d4374d54b29704e77b5f400f9a"
+  },
+  "11_class_activity_data/77GHz/Bend/04080010_1573837748_Raw_0.png": {
+   "size": 212689,
+   "md5": "2dc90b4ccd1ba3332213b36584b15651",
+   "sha256": "144975462a045a280425dc3031b80d398ad4ef80872864f42a9752dfe945cac1"
+  },
+  "11_class_activity_data/77GHz/Bend/04080010_1573837767_Raw_0.png": {
+   "size": 239716,
+   "md5": "8d8817c4bbef28b3befa6ab79417f6fd",
+   "sha256": "0636dc34b0d1ff8149bf6312e265154c5742e06f7c808eae91f3a69c114ffb22"
+  },
+  "11_class_activity_data/77GHz/Bend/04080010_1573837785_Raw_0.png": {
+   "size": 252137,
+   "md5": "9507313c641b52d27f464681673d5838",
+   "sha256": "cf53afc5b25be14de7b562ce8e203a5b9e2a59ae022a056de8d17b5e41635484"
+  },
+  "11_class_activity_data/77GHz/Bend/04080010_1573837803_Raw_0.png": {
+   "size": 216931,
+   "md5": "b7cbdb843fb84e4dd442f8908ac44ac2",
+   "sha256": "8a3ec48fc8a6e8521c16c13d6a0ffec60044c837fe00e672fc9bff19f5de65f2"
+  },
+  "11_class_activity_data/77GHz/Bend/04080010_1573837822_Raw_0.png": {
+   "size": 230720,
+   "md5": "415c09b45cbe5c4de3674021f1fe0bf0",
+   "sha256": "f4cf10ebd6b0c781eecc7b384cfaa19bd89dcc76552ba2114680810452362c8d"
+  },
+  "11_class_activity_data/77GHz/Bend/04080010_1573837916_Raw_0.png": {
+   "size": 240584,
+   "md5": "cfe5cb4af74d839a4be06b7e47744ef4",
+   "sha256": "6a91b60fa9788ea5cf3c898b0c16b4a25051ee5dd89d76166d4586b8d2919829"
+  },
+  "11_class_activity_data/77GHz/Bend/04080010_1573837944_Raw_0.png": {
+   "size": 255888,
+   "md5": "c0c28f5a849723efe8308763cfaa0b22",
+   "sha256": "c91384dcd95ec8c4f425da1f6174e294fe983080d09d11b2b28f657153006118"
+  },
+  "11_class_activity_data/77GHz/Bend/04080014_1574696766_Raw_0.png": {
+   "size": 218249,
+   "md5": "de4a0b91fc3c62ea952b8f50a36246e5",
+   "sha256": "1d3a82d551d669f72bd9f5be5cea205ae9215b5d557bc822bb4f081488e9107b"
+  },
+  "11_class_activity_data/77GHz/Bend/04080014_1574696801_Raw_0.png": {
+   "size": 190750,
+   "md5": "546e2ef07b59c8c188a4387c102addbe",
+   "sha256": "0860245f0def67cc30dd7e0640ae1bf26ff420bad45238ef3f6557c33af2019e"
+  },
+  "11_class_activity_data/77GHz/Bend/04080014_1574696820_Raw_0.png": {
+   "size": 191683,
+   "md5": "204deea3c31ac322f991a03837d048c9",
+   "sha256": "ff16abd02450dccd63029b4d6bb5e728c6dce921d2846cfca684187845aa0a42"
+  },
+  "11_class_activity_data/77GHz/Bend/04080014_1574696838_Raw_0.png": {
+   "size": 226809,
+   "md5": "63a340a7e67ff870613baa04199046d1",
+   "sha256": "c83f8bf333b7e8a37575a4e9ea66d76fd7b029e2b2ee82ba8cc8fb170ee7855b"
+  },
+  "11_class_activity_data/77GHz/Bend/04080014_1574696856_Raw_0.png": {
+   "size": 198710,
+   "md5": "ccc881a5d218981e3b369a89d4719857",
+   "sha256": "5d886d50147fc79eda996016a5d85ee41cf1ac613e2c1257f704d3974a2bb64a"
+  },
+  "11_class_activity_data/77GHz/Bend/04080014_1574696876_Raw_0.png": {
+   "size": 198046,
+   "md5": "1b8e0429cdce32042adcf2d8662d79e2",
+   "sha256": "a088a6096729f511e267cc80e5150e0c210cd722254f81a4800f6d063bae322e"
+  },
+  "11_class_activity_data/77GHz/Bend/04080014_1574696894_Raw_0.png": {
+   "size": 226624,
+   "md5": "196ee0d5b806739fbbd96979269cf1d1",
+   "sha256": "6819c15d62db68eb25d13d683529ed36fce2504a283580c969d35f1753cfb6fc"
+  },
+  "11_class_activity_data/77GHz/Bend/04080014_1574696914_Raw_0.png": {
+   "size": 195062,
+   "md5": "65e0f208f90d1bbe862d3c1eb1f4ff1c",
+   "sha256": "c93c4bed35e735f664f80406a1a0d57a6cc9778aab55a2af6aa182acbc681280"
+  },
+  "11_class_activity_data/77GHz/Bend/04080014_1574696941_Raw_0.png": {
+   "size": 210592,
+   "md5": "0438296643539c2c4d53b371bcc83e9f",
+   "sha256": "d41d915aa3c1a08677707f43f56472b18b836752543bab24f23f90236c9efd32"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574115435_Raw_0.png": {
+   "size": 258119,
+   "md5": "38e8f287fc1e5b6235bf7c69a2bd06ea",
+   "sha256": "2a6ec95693dc46b7a0c05afc3606bab6e634daf6c76c2eccf6c6583597d695c6"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574115463_Raw_0.png": {
+   "size": 253216,
+   "md5": "b9fe68ee064d1c48b413d4332ca38638",
+   "sha256": "e1f0f2829f8052b19041f7aa5860312b922d34df085a18dd8817f56d24812bd6"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574115481_Raw_0.png": {
+   "size": 262108,
+   "md5": "dfa36403e4639bf049d87573f0ba65c5",
+   "sha256": "32b15f6ab444aed6386a728e78b4b0604deecbba53215e894a34c0a7b5a379c2"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574115504_Raw_0.png": {
+   "size": 216900,
+   "md5": "6512be8526b09096a80437eea3c0c449",
+   "sha256": "9dfb3b970908812495e3717195cf804c3a896179ccee315876c5693d3a073dd3"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574115523_Raw_0.png": {
+   "size": 232238,
+   "md5": "eacff1eb0058e97caaa2e5ab612b0e43",
+   "sha256": "be48a6649825b01ad96208f2e0991a8eed0c6b00c422e8875f192cb5fc968ba6"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574115541_Raw_0.png": {
+   "size": 226152,
+   "md5": "8836d6840de113614cee2afaa8893cfb",
+   "sha256": "4ffb7b9ecad022228f4474673c7c018d0aa521fa5295a09c432b9b324146d613"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574115561_Raw_0.png": {
+   "size": 211531,
+   "md5": "f967aeef8e8660bf0ad978b83a759bf4",
+   "sha256": "c722d5692bcfb15aee6e334af327a3b358d7ee00058189bc1aab9548b731cfe3"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574115580_Raw_0.png": {
+   "size": 240858,
+   "md5": "7631c75a4de5ad29747ee0e265f8714c",
+   "sha256": "cbe28a63bc1951225fcff54b6ec57dc740fd961cdbdbba7e0b19f15e4b4b4fc0"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574115601_Raw_0.png": {
+   "size": 263697,
+   "md5": "1d11f2d00f36ccefc8ea1ef957c86b5e",
+   "sha256": "f105c2fe2316f9298661797f1f1a24e5f8427b6303c58a4db04734956e030855"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574115619_Raw_0.png": {
+   "size": 244059,
+   "md5": "24b4f782351ed58f54f34f9963384647",
+   "sha256": "9888be58eddbe33a28ab98d7184de740b158083351735b718e03d98228abc4d9"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574627793_Raw_0.png": {
+   "size": 203344,
+   "md5": "06b5e6306c1851d35caaa7e22c5f088a",
+   "sha256": "ae8d55de6f3c9016025a0a3093bb5df715c3249f4e84149a88d488c865d11660"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574627811_Raw_0.png": {
+   "size": 148005,
+   "md5": "8cbc98016af12971a9b32261dd27cdca",
+   "sha256": "1955d4fb6918178ff30d1e1880cb7a3846937db246b7d2211bece74a4c411154"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574627830_Raw_0.png": {
+   "size": 216924,
+   "md5": "1a68434333923a3c8cc47925912a95e4",
+   "sha256": "c97586b074ac1a2a20fc807258691c241f702bc2a04b7e14ba04259935ae8a72"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574627935_Raw_0.png": {
+   "size": 211992,
+   "md5": "93839958dcde95a4a29089ec4c2919d8",
+   "sha256": "02da456c98eceaee040d321ac2d9d823272aea0babf141e269d9088e3debc872"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574627955_Raw_0.png": {
+   "size": 182515,
+   "md5": "bb19aff99ecbaa68e5562aabeedc80ea",
+   "sha256": "549d4051a02dcce379790a39bbf03b2585fbf4feb3253d0df5ec275733373d6f"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574627986_Raw_0.png": {
+   "size": 207657,
+   "md5": "7627626788ab4a13cb1510ff6be22b48",
+   "sha256": "ce5bcd7f35c220bff3cd094358c1954a782375137ff47f609f70b494282644fb"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574628005_Raw_0.png": {
+   "size": 219117,
+   "md5": "20f918cd8fe8ebfbd8ba35ad3b30dbc5",
+   "sha256": "0cc89f3ad43deb5505e1de8c43888b6797e5a84a2f827cb71587b3259e0f91c7"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574628024_Raw_0.png": {
+   "size": 194262,
+   "md5": "b18fcd70b16a7a7cbbe6a2c764a79103",
+   "sha256": "2c9064755f6ad09c217115793e1c7eaf00da876e37da1be60699376ca7bc9249"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574628042_Raw_0.png": {
+   "size": 254716,
+   "md5": "f845188da285796de59e866219262953",
+   "sha256": "6797d312e4ad643dc8d5053274465d5ebcf23b5dc635c495a655194f9334ae50"
+  },
+  "11_class_activity_data/77GHz/Bend/04080029_1574628060_Raw_0.png": {
+   "size": 234345,
+   "md5": "76f713ec887945ad8e4f9c86e5e2efce",
+   "sha256": "c61d10a49b917e5ce753ab1c79001e9d5a76de3fdc4fbcbcdef99e584e74c1f3"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574194651_Raw_0.png": {
+   "size": 173394,
+   "md5": "beacf2cc596c31241ecb2e0dfd5e83b5",
+   "sha256": "8121937a03b0dc8068dbbbe4e719741f7727b342a9e053b572ca8a381da4596d"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574194672_Raw_0.png": {
+   "size": 184345,
+   "md5": "10a484559504cc622fda79f3fb1d184f",
+   "sha256": "a1959a6d3cea426337b8e93f99c13a8a9956775a7559aa7d970f2d770ea983cd"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574194692_Raw_0.png": {
+   "size": 222935,
+   "md5": "3bede8550c8d20034a16efad6622b4f8",
+   "sha256": "200a9d3d27c54d8b7aebbbfa72fd056c0c69f7fc042c4d8c9859076e6ba88f3e"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574194941_Raw_0.png": {
+   "size": 205759,
+   "md5": "8313559190ae0ecbe3a6037dd3f81fa5",
+   "sha256": "a6dedb35eab4a6beb3300847fd068d645cc2c30ed27e077294f3d60a21d6ef4c"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574194962_Raw_0.png": {
+   "size": 220265,
+   "md5": "8caf2b82f144e585062a83b3823ac941",
+   "sha256": "ee2a2d43e5116824a2364bdcfc44690de50dc02f4c5f56ba83098e53c0d9b186"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574194982_Raw_0.png": {
+   "size": 182059,
+   "md5": "32c3aebb7569196fea3b0002ce2c9602",
+   "sha256": "72142a1d7a0d5e3adc590bd8a45c1e6f94e35341f16a6e347d3124dbc7793c35"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574195000_Raw_0.png": {
+   "size": 192062,
+   "md5": "e895905783049a372bc077029735db38",
+   "sha256": "7663e4adee5518e312cf38842edd69ce2d38ec8b9e36a152021269b00c5ffcf0"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574195019_Raw_0.png": {
+   "size": 194661,
+   "md5": "4721aa40a86fb3c70a9eb9a135eb9642",
+   "sha256": "905020729d2284f45a8941c1876456ec288c0d9dbd5690a63f2695d1be7b7121"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574195038_Raw_0.png": {
+   "size": 210210,
+   "md5": "d3dbc52312fceade461fe8cd34ca5f7b",
+   "sha256": "891447d94c8557cd4fdb2136a858dad4f1c2e77a167cad3e5f9e4f0b10500e0a"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574195059_Raw_0.png": {
+   "size": 181428,
+   "md5": "4e53e16ea4c42b9fdf8a0b3724617aa2",
+   "sha256": "5459c60d5332c8f686e4c9696f099cd7761e5f77dcfbf656a21fcc6e8d558042"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574457972_Raw_0.png": {
+   "size": 210689,
+   "md5": "e7894fa43d13b86157fb10a969be8a2c",
+   "sha256": "075b41c9d75398f70fb76da73ec8a4465c10e695486fb6dfc6afbaf598122160"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574457991_Raw_0.png": {
+   "size": 180212,
+   "md5": "2c512d3e2226c2c1a40e7c6bedd22b7a",
+   "sha256": "d47335774666b9b8f02804552c12eabb1dad3512e56a9b92eb98b730caab0849"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574458011_Raw_0.png": {
+   "size": 185841,
+   "md5": "240e816e90efadd89f9012404227abfb",
+   "sha256": "2979fb3d29700e731384036a8b42ccf393e0920c81de89ee535aec3d7bb6b991"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574458043_Raw_0.png": {
+   "size": 220429,
+   "md5": "fea352abcbba5b10deeb26b535c6f718",
+   "sha256": "f762e702169bb6da607e8d24def95a41a3c55b0cae725852b13ffd553dbf4b23"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574458060_Raw_0.png": {
+   "size": 194375,
+   "md5": "72bb9640b0252eb74e93cff2fe0241cf",
+   "sha256": "048da1f41092a2fbc62bdab35d9c612fb024f65b26c76454d77f7ec5749dd607"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574458078_Raw_0.png": {
+   "size": 174089,
+   "md5": "bbfb5528bb252400ab38c14e01b38488",
+   "sha256": "caf1d04e4c2bdd697b7b9951199dbafd2b3dc80019da38f4be927dc20f30eecd"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574458096_Raw_0.png": {
+   "size": 189550,
+   "md5": "73836208590ebf0e9fcc3de548757784",
+   "sha256": "2490cd7cea7446f26e3d9b954a6d5eb2bc19a559864b3a915eb2c488be4d96b6"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574458114_Raw_0.png": {
+   "size": 162668,
+   "md5": "281a7150e8cfd46a9d4a89f666d78d09",
+   "sha256": "e795e674d32ca3cc3d6b30b82bb6e3c026339955ed447eccb2975d469291b051"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574458139_Raw_0.png": {
+   "size": 195473,
+   "md5": "cbc34c24b83df59f9779b4a29f0ff851",
+   "sha256": "c48c09881c31ca98388c95674c8d9d3d82d26de1185559260c0f3444471b293c"
+  },
+  "11_class_activity_data/77GHz/Bend/04080030_1574458157_Raw_0.png": {
+   "size": 209781,
+   "md5": "0e955c4dd20f195421b8d41501f7d859",
+   "sha256": "cf687d1101c11cd48245b21dcffcb1657efed3c363bbcfae496ef24f6a2d656b"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838681_Raw_0.png": {
+   "size": 167299,
+   "md5": "208559f92d2a75a876798b89ef8294ea",
+   "sha256": "37eb16539d5986d8ce3f45ef5b19cfed01655130675cf75ace3c8246302ba53c"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838702_Raw_0.png": {
+   "size": 197979,
+   "md5": "cc3f2d7875f5e8ad57bf66fd923f554b",
+   "sha256": "4ad757664dbca5269c894561ca13db28e49e28b0d1439882b34db9c8793337f5"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838722_Raw_0.png": {
+   "size": 221229,
+   "md5": "5beec3caeb74e3bfc8c9def3066cf73a",
+   "sha256": "282102f8705af9b3804e14012ec61f98c4b6dec093915741c3a77eccba933471"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838744_Raw_0.png": {
+   "size": 165206,
+   "md5": "4ad46b4326ded67ef597c60d7bab85d9",
+   "sha256": "3164423efff58b3c1a15f6f1af0a805eec109c1b097a31d59096a7ea5de6cf02"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838764_Raw_0.png": {
+   "size": 219026,
+   "md5": "5ab162c9d4b703b204d98abfb3673c6c",
+   "sha256": "dea0ec5bf558cf8347f5ac47b4e83eb9eaacd11d8451c323e3a31058c72b066b"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838789_Raw_0.png": {
+   "size": 236508,
+   "md5": "a000921519a68d8195f4afa235bc5c15",
+   "sha256": "952121fd4ec505b8c341f4f0e7d1d728d5fed199024fc0b0c5a24aa94d5bcbff"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838810_Raw_0.png": {
+   "size": 185214,
+   "md5": "e5f23a3bb28b4d91390d5037ead10fdd",
+   "sha256": "12215ff3804d28710d85561bc82204f1c68bbd0776b0b1ef018b8881b27d9f68"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838834_Raw_0.png": {
+   "size": 187303,
+   "md5": "de2f7ede5d68b5635f28934ec339ee6d",
+   "sha256": "0e569684bf74600e0eec76add0386dc4b02faacca5d25dff8196cca225a50912"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838880_Raw_0.png": {
+   "size": 179738,
+   "md5": "85eaf3c2eec9b04a7aa5bb84ec3cfa8a",
+   "sha256": "f301d4d340864a6860146367331dec0b091480738dc2b58ffd80489954e26186"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838901_Raw_0.png": {
+   "size": 183893,
+   "md5": "c69755f5b3eeeeb5fecba8501e3a0d79",
+   "sha256": "31ccf38cb48d0918801d8c78ac72f869f8bcc12196aba50eed97e88073e0ad5b"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838921_Raw_0.png": {
+   "size": 150174,
+   "md5": "cb2034acecc5847bb22e523e73cd7d2d",
+   "sha256": "2e10e3ce072c06b0c63338e42f437d7b4d9e0fcc9e5cafde85d575b2ca0ab181"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110010_1573838941_Raw_0.png": {
+   "size": 202767,
+   "md5": "15c0cbbf26e37a6e4245b92fbf5e015c",
+   "sha256": "78e6a3fc14f35517733b6cab71cbd99b5e21b2c1a9945b74ce383a02d193c228"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110014_1574698309_Raw_0.png": {
+   "size": 117853,
+   "md5": "bfc02fbadb6a4df348a68398c0f3ac83",
+   "sha256": "7c0fb2acf47ccbaa745e8e917f826042403e2b6910f124a0f249ee27c7c699ce"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110014_1574698343_Raw_0.png": {
+   "size": 143102,
+   "md5": "f1b9234b91f3a99000003baa57c7a3a1",
+   "sha256": "d0c4e9083437938b97f9190b1f78aee0324109f96e899e2142a943ca57372b90"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110014_1574698362_Raw_0.png": {
+   "size": 189300,
+   "md5": "3b1be169362ea7f118e7b7428d7d6843",
+   "sha256": "6c952d0de4754303fe1cbf26f8ec1181facb13105e509fb7aeaff5901f2b2ffd"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110014_1574698381_Raw_0.png": {
+   "size": 147982,
+   "md5": "7cb8a1b7de4214b9c27793e3f11efe53",
+   "sha256": "5c379437faa6e184ac99b1297ce7e8348e2b580205151812c185b16ea7b4cd77"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110014_1574698400_Raw_0.png": {
+   "size": 168080,
+   "md5": "a668166ae3b7e25db1e5c61614d3ffb6",
+   "sha256": "b3b159a17cec6b544f552ba1f6a19ec2c4d4667358b0c4cc941a564f1c77a300"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110014_1574698419_Raw_0.png": {
+   "size": 197415,
+   "md5": "ecb9f36b8cf6bcd1c2204300984e2134",
+   "sha256": "1394634b0bc0680f8d4bef722cdbc1932b48c7337660004d2811e31ebc385295"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110014_1574698452_Raw_0.png": {
+   "size": 181349,
+   "md5": "4774e2e946bc8b885c1ac136714e6c05",
+   "sha256": "4a459af7af1ce5836f2610b67d53c3ea8d1bdb55aa722ef6b5ec093149270456"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110014_1574698473_Raw_0.png": {
+   "size": 177211,
+   "md5": "ce84b8b1a9b72019bc7844f425ca322a",
+   "sha256": "ddcc9ddcb4ab080541dcd18c197255633f51b5292ad5c8619e5a2b3ac6f84683"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110014_1574698497_Raw_0.png": {
+   "size": 153031,
+   "md5": "74504013bce0627181ce1c007de4bf48",
+   "sha256": "4d82d91cfb8acb0b7bf8491fa5ce11212b7a7bfd23d63289b272dc2878550de7"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574116213_Raw_0.png": {
+   "size": 215165,
+   "md5": "121d510618a79e9ae13cc6eed2d42c0d",
+   "sha256": "a2a322b0e166580fc03545de1a0bb762a28c735f0f7cff10e49e60b2095cf1c3"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574116251_Raw_0.png": {
+   "size": 251295,
+   "md5": "786857f72316d4ceb66761abd8afdb5d",
+   "sha256": "c7bbbaab5864bec2f921eae476016af2066472994034fd4e95f0591d4fd20eb4"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574116271_Raw_0.png": {
+   "size": 229278,
+   "md5": "f600a89430f879179ab156372a8bb0c7",
+   "sha256": "65b932a1e305ac8b80aa3e0b4b9298498ae099f4875bc30b1c1e8d0f9d1f402f"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574116293_Raw_0.png": {
+   "size": 244537,
+   "md5": "12e377360d253809d84030688d4e5aaf",
+   "sha256": "ee224ea1571cdf60b343f0c4f86d64867d908a6ac6f026b897e71c6d0cfa36d5"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574116313_Raw_0.png": {
+   "size": 185263,
+   "md5": "da4a64cf0ffcd863700e2b4f7a84b103",
+   "sha256": "399ff54da59ca6bece6e5ccd0efade869afe956e5283337fd0cf99730c9647fb"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574116331_Raw_0.png": {
+   "size": 237705,
+   "md5": "83cfad392a0842c359d0e8d72ec25db4",
+   "sha256": "403becf02eb02dfb4f7aaa1f6e7d2a3eefca210c92c2a7b770d8115732ef2c4d"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574116351_Raw_0.png": {
+   "size": 240991,
+   "md5": "f8dffe57fc92e825896aade84b01eb1b",
+   "sha256": "d8ecbed8fe8402fb67cec78889f861c94c10fa76f6cec9daf046dd5c2a0c36fc"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574116372_Raw_0.png": {
+   "size": 219220,
+   "md5": "25c54b1a958520a61e2204dcfc031f6b",
+   "sha256": "d113eb2857be68669ea41600b6d02a26d65e11ecb5ab9ed9a13f25765acf3d45"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574116394_Raw_0.png": {
+   "size": 214772,
+   "md5": "5da0661c23db9fba878cac0c83161c06",
+   "sha256": "af94c091d0af3dc16dba45eef2cfb95a9c20470cdb7fa6472109dc3f6c2bb56b"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574116414_Raw_0.png": {
+   "size": 238888,
+   "md5": "18e26d48832b79fa6857669bd875cdc8",
+   "sha256": "9f29d68f364167c64450f7ca088f6bbd451409418c0ba72c3d18cc227336f1f9"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574628699_Raw_0.png": {
+   "size": 185194,
+   "md5": "e44ab4d977eff28edb6d5faa8425117c",
+   "sha256": "c4d89b1dd2d1784149dd8490c77dacf30061cf8cd8f8dff9731ca0b06950ef43"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574628718_Raw_0.png": {
+   "size": 168159,
+   "md5": "16826874cec1e553c5ef9e01c00903a2",
+   "sha256": "271f683c02c1e4b3a5a1c4b6530509e99b6c1addb4ba64f26b4ddeac78af2305"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574628738_Raw_0.png": {
+   "size": 172669,
+   "md5": "16014e13548cdc1731ae99dcdd1726a0",
+   "sha256": "37af2a8f00f73bc45e11613983a25fbbc0da0f8accf8a9646f9cbc89cacb1d69"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574628757_Raw_0.png": {
+   "size": 197371,
+   "md5": "e71f968441a8cdfc0b3cc3f1dff46b29",
+   "sha256": "ed6043ef3ce695e94f0ef12fa54a0b28e781e8085395bc214af16bdd8b69cca2"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574628776_Raw_0.png": {
+   "size": 196081,
+   "md5": "205a479026eb534c8b5147c434dbbbcb",
+   "sha256": "148f36eaa747bf2217f591eccab8138f751c077b7937f519da574a1cbed37c91"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574628795_Raw_0.png": {
+   "size": 162900,
+   "md5": "0f173eb9ae5fba17d5d7e9450825d0f9",
+   "sha256": "2e7e9dff839c7ee02e3fa833328eca013040a8f78c80ed0b25eaba69f162f7e1"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574628814_Raw_0.png": {
+   "size": 199277,
+   "md5": "3d2e365bf5b466ecbc15296b25d11aa5",
+   "sha256": "21bc8c9a83827711387f64e929a5f19adf6bf5d0516458fde921e45a002b04ce"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574628831_Raw_0.png": {
+   "size": 196995,
+   "md5": "ec02cfe9c44411af219c4e065b9d05ee",
+   "sha256": "95aacd30e5b1c845a7a09c5a9dca53a4b5de0bf5d1616fc8ede04996e41ee91f"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574628905_Raw_0.png": {
+   "size": 140221,
+   "md5": "98d61fe5397432d8ec75ce37ce9473f0",
+   "sha256": "e67c9376db8a06a1657cc2834f4bd1b603ae485d9b0a656d3778d8222fa2c647"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110029_1574628925_Raw_0.png": {
+   "size": 191353,
+   "md5": "c0b85cb2b524c3ce5df26fb78f93dd65",
+   "sha256": "63c3640cab3cfb25c9d60b5223c430ea7d94e6ef7ec98b0a1067c17241c62f73"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574195847_Raw_0.png": {
+   "size": 172060,
+   "md5": "28f588d088c422cda140212ec656de16",
+   "sha256": "29ab6fb0c94498a0ff3ccb8d86400c8d226cd7b2e2d3028ef6088b6544ee147c"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574195873_Raw_0.png": {
+   "size": 163416,
+   "md5": "6146f5b8e1a3b7311f23b3f241cd2e0f",
+   "sha256": "e0e32a5c51860b1cfd90b479458843bdc30a6a9caf6b5522c292e45b0249b434"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574195896_Raw_0.png": {
+   "size": 185752,
+   "md5": "5fbaefdd267ab09d0ca49b30929b69bc",
+   "sha256": "c724a6ed84a4c45937b40d71d6998b6661477e7493382b99c333e634337cd0f5"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574195919_Raw_0.png": {
+   "size": 172034,
+   "md5": "c57b3545f88eb4004dbbd96633d7b2f5",
+   "sha256": "428386e63cefa9f93a204b3f7a17d9aa191f408b819d2937219bccdb4cb41f68"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574195945_Raw_0.png": {
+   "size": 164455,
+   "md5": "6222f390a739e2638df22313af912590",
+   "sha256": "e8c37ac1e1f83a1da3fa006ce4c1a69751eeba863f122dc21de0fdd1eb275864"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574195969_Raw_0.png": {
+   "size": 165280,
+   "md5": "e3d95f386b681d5d6a3f645f10bb8ae1",
+   "sha256": "872f8174eedb7cf82453a6b3bb1198d8efebe4fe07cbe33ab1e1dd05ca69cd0b"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574196190_Raw_0.png": {
+   "size": 159062,
+   "md5": "04205b76e669ef0901045679780b4c6f",
+   "sha256": "e896f1ef6b67599ff40405f3a9a9bed77a6f62deee36318108cf846b65285bf7"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574196216_Raw_0.png": {
+   "size": 132013,
+   "md5": "b3b6cb9cfc57b7330667d162ea70df25",
+   "sha256": "6f3951021c86aadfd6aad14514565854ffbc0dd916a800640c95ed8cc08b170d"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574196240_Raw_0.png": {
+   "size": 161004,
+   "md5": "1eec74cbd82a3b0965fda126cf890f3b",
+   "sha256": "4eec5e2fa927acf8c8ed7edd1b047f71d0365af74eea984bf5e936e1b0269a26"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574196264_Raw_0.png": {
+   "size": 144798,
+   "md5": "f13f9da0e8de1508cd5516d9a27983d3",
+   "sha256": "bb339210e5b8b68f045db05009b010355978a48060ab07c6806fce6780cd1c33"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574459058_Raw_0.png": {
+   "size": 155770,
+   "md5": "472acaca51292e3459931591137f2623",
+   "sha256": "fe972e620085e7c4cab750e3c78c6887a53770524e6e2ea981135ee7deb98e3c"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574459079_Raw_0.png": {
+   "size": 152686,
+   "md5": "9d224b5899131c1e0ccc0339cce65412",
+   "sha256": "ac8386e53806fe73bcf6b30d281ce330f6e5ac8e9696db2e53d7294c87ca284b"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574459101_Raw_0.png": {
+   "size": 185610,
+   "md5": "e93c89b785d63a3d542bba3840153173",
+   "sha256": "66c9a40bfbdff6597971c0e66d4bcf4cc99d1df9bd8835af958a352486c307af"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574459121_Raw_0.png": {
+   "size": 151473,
+   "md5": "a37149ba5c506a99cd21b843a1a71607",
+   "sha256": "c371a0fd295c638d3d6039af45bac8c5fa2b86b7a71c3fbc7301f6f1514ca284"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574459140_Raw_0.png": {
+   "size": 172783,
+   "md5": "7037d1d15fa3a9003c001e7949753bf0",
+   "sha256": "43b13f3c0f1e091199de22f1417b5cf3528abe833e149b2efd405bae12d4d891"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574459159_Raw_0.png": {
+   "size": 177327,
+   "md5": "3405a8e5352485663d963f9d986047d1",
+   "sha256": "60c9f8398c88d73a15a99bf6a0fdd370341a108d176d6a3076f1708af06de8d5"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574459184_Raw_0.png": {
+   "size": 160113,
+   "md5": "80d35e73510617e45d975f6066211649",
+   "sha256": "2036d0fdd26412926f190aa6c23a7561278b696fd8dc91dca0fe4f8529c6152e"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574459204_Raw_0.png": {
+   "size": 167563,
+   "md5": "be33155c8131166a542ddbba63c23ad6",
+   "sha256": "30ce47a61aece0021c6e592813dc8751cffa68bdcbded4eb48b0aa2c65d0c912"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574459225_Raw_0.png": {
+   "size": 170768,
+   "md5": "daf665ac5e3909330920b4abbaad19fa",
+   "sha256": "26ded7d25f3100bd797e8ab91f63cfa0e2a6b519f12d0af485b16dfa9a5d600f"
+  },
+  "11_class_activity_data/77GHz/Crawl/04110030_1574459245_Raw_0.png": {
+   "size": 175659,
+   "md5": "5952fa2eb29f3201b31d03c2e969d130",
+   "sha256": "0f77963a1f62903fdb5f27b968a403b1ff56b2a4c0446721a89d03f23ae0f897"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838384_Raw_0.png": {
+   "size": 195365,
+   "md5": "0923bb08ec9cc7049440ac8f6aa2d882",
+   "sha256": "0452d7f30dca5870cba534f4e2619eb87f407d4004eba4ae5adb2d056f12042f"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838410_Raw_0.png": {
+   "size": 173478,
+   "md5": "4b7501f7ff3d2252bcf55dc53326b22f",
+   "sha256": "2e61673a4e3a7cb00c54fe9f56bf2363b6028ac672b2c878f9de0518f3f8c19f"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838430_Raw_0.png": {
+   "size": 174754,
+   "md5": "3b86d5d6a71d26258177c4addc5509f5",
+   "sha256": "8d63813ff7a01865d39ad294b712bc6bcabfba8c634534567fe68faa4e7427ef"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838448_Raw_0.png": {
+   "size": 178002,
+   "md5": "52e670e507c3a2b1fadb81550e8da2a6",
+   "sha256": "13fdfa46a2b806b87e0df6efd7ba6ec9459b0a9f88195b04d6a23b693a20a007"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838467_Raw_0.png": {
+   "size": 144694,
+   "md5": "babb5af0052669b5deb139ef20d188cd",
+   "sha256": "256e3b2237d312acc1846a9ee1953ac671d6c16ac88372773669ff6b4a4f6783"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838489_Raw_0.png": {
+   "size": 199624,
+   "md5": "e4dcddab5ad934df6d1095df386e545e",
+   "sha256": "ae80df42c43c73427e4797b82f82b2360118e8d96f9f80f129ea1bc4320485f7"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838508_Raw_0.png": {
+   "size": 210738,
+   "md5": "b912a7e3817e7dd171b4b3603832758e",
+   "sha256": "884d8dbafa1231da7144f3d63bb5e8530ea5134f29a1adb79358109307fa2470"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838526_Raw_0.png": {
+   "size": 167892,
+   "md5": "13077e924d6bcfb2d2aad576968bfbe9",
+   "sha256": "9afc588244a0529d6a4f13c5d6ef9138c2c755b824d37e48e8910bd7d3ce2500"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838544_Raw_0.png": {
+   "size": 204577,
+   "md5": "080a76463500adea5c92c2bd4ebd9da6",
+   "sha256": "7d7809af12a366cc71ebe5bc9bba776a56961ead1a8cf66712c671cfa025d288"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838564_Raw_0.png": {
+   "size": 188364,
+   "md5": "f3dc645bbe73acd6de4d1b7272c16465",
+   "sha256": "ca7afa302f8075a781a02cf3502b3e681778ace173955e383d809197a9e942b0"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838584_Raw_0.png": {
+   "size": 213531,
+   "md5": "1d6f320f4c0506c1a66c934238902b33",
+   "sha256": "a4cc7a6a5d3855af3df5db1d8bcdd5e01e134c777e4631c885c7c5fc9d44cf06"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100010_1573838603_Raw_0.png": {
+   "size": 179836,
+   "md5": "d58bdac4d1b37ad2e4d09337834bb08d",
+   "sha256": "d3b663fd76d13a8958f5b074611b80811f2cc114c8466147091d306c63fc9051"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100014_1574698031_Raw_0.png": {
+   "size": 208184,
+   "md5": "3271bfe85402cc5d723e6df3f6ec7453",
+   "sha256": "eb56acec7f72f96f890762f390cc5c4a3cf9d65ed31ea6ce50a335381fdc41e7"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100014_1574698067_Raw_0.png": {
+   "size": 211053,
+   "md5": "fe9d2b54baa74d178d52f325a346f82d",
+   "sha256": "a236615752f5dc1fa143ab264f32678b85235c20095c6399b6ee218426fd6a10"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100014_1574698089_Raw_0.png": {
+   "size": 237875,
+   "md5": "6495df1c2c02889219d48db0d409fda6",
+   "sha256": "f4e451b2771994431fa8f2456adcc7eb21bc489a7ac34a3be24f1e108b1b6d55"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100014_1574698108_Raw_0.png": {
+   "size": 219451,
+   "md5": "b7d573d1777f9a52ab43db95d70642c0",
+   "sha256": "297f470abc7473960148e4f7dc85c3d52da35579698cd4fe5c9caeb99725edbb"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100014_1574698127_Raw_0.png": {
+   "size": 236379,
+   "md5": "ce910efddcc17e4724b5868f66df3270",
+   "sha256": "79effb9542929d8dc37f97a911b0463b0fcfdfa09dd9aea5308ecbc0d4afe86f"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100014_1574698146_Raw_0.png": {
+   "size": 235494,
+   "md5": "8bee438621721a91b5b9fa008c28ff66",
+   "sha256": "3d2b081ebfab52b916a206b67c1cc555c0cca77b4a92a9671b85688d5bfa9739"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100014_1574698165_Raw_0.png": {
+   "size": 254972,
+   "md5": "336583dafde0ead960db7ebaf2872f98",
+   "sha256": "efe4016e93786564a5c4f8a9e7baf04263efcf94c8f0c801a2136ab5f9d1ca7c"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100014_1574698185_Raw_0.png": {
+   "size": 232318,
+   "md5": "a0d07ca3368854a4217eca704c829562",
+   "sha256": "732bbcd2ccf7fe2f3f462fe295573b3f6a11b2f500eb8819e36b6284308a5ba9"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100014_1574698203_Raw_0.png": {
+   "size": 275087,
+   "md5": "bb5c35bfb014125a7f7edc54aa87ba6d",
+   "sha256": "8495f4f5c902866f33195d6397d6a65246d2d5ecd021f268fa678220426bef11"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100014_1574698222_Raw_0.png": {
+   "size": 261254,
+   "md5": "f51f3d9b3908ccfdad989e1cd476e6c3",
+   "sha256": "04e95e341f4250d6875c57169c8081b0ffd6338f8f03bff6313942d846bd62d3"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574115915_Raw_0.png": {
+   "size": 167201,
+   "md5": "f85ccd0be897763464e999ee477958d7",
+   "sha256": "dbbbb2bdbf8095fadb2a3afcdda4a814d357e338841ee0c1ed3c06a66f066918"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574115983_Raw_0.png": {
+   "size": 249866,
+   "md5": "d272c041bcd5229163a7ac63603e576b",
+   "sha256": "5f107566006c2c7cacad9aba82e97d49d1c45666219c84a9283944386b823bb9"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574116001_Raw_0.png": {
+   "size": 271068,
+   "md5": "35ff6b415c27ce90b3881bc848101e25",
+   "sha256": "f7c595659eb8526e34ecd6092b44c8f037789c00a0822dc90d1be1ac412b2272"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574116027_Raw_0.png": {
+   "size": 250624,
+   "md5": "2fa4938cf53fcebc192014720a9384a5",
+   "sha256": "bb2d17ac2ba88f32febdf0201708988a7f14eb52c47875b4938a81fb1dda9781"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574116046_Raw_0.png": {
+   "size": 225890,
+   "md5": "2663a4ef19817ba480a3f6ca5253d5c1",
+   "sha256": "04785954e9ee7293bf810c582ffdb0fb92fe2246902a4a6999fea8d2edd1f60b"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574116064_Raw_0.png": {
+   "size": 223589,
+   "md5": "73d2dc9a7ab9de878e1c45552e4bc9fd",
+   "sha256": "416d04917c945410590f952d3c23e2c0ed43dd6709b9fb541bed51e42425476c"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574116083_Raw_0.png": {
+   "size": 260596,
+   "md5": "ee0800063a14da28811361a59d43ada2",
+   "sha256": "48e2a766959224d70a2eccae5ca5be9093002fdf519ae90f4ef09c56717ff190"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574116103_Raw_0.png": {
+   "size": 251941,
+   "md5": "fbbcceb949382c9fc963896891ab4d9b",
+   "sha256": "f2230595a7b95ad8bd34d528173e31f633ddceb2627ce17cb6e864a76e84dc77"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574116122_Raw_0.png": {
+   "size": 220170,
+   "md5": "2a4938c2eb2644019ba6b5a9720b86f2",
+   "sha256": "cd07562b92111a2dabfab08c06c2fb4e3793f1ec1023c33e97f1c477fb7e1916"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574116141_Raw_0.png": {
+   "size": 299379,
+   "md5": "68fc36bf06eb987cdb3acf492c681d9f",
+   "sha256": "2bca1310d157ceb4265312c218727e9882137efe807d02e8e711282c9dd09d0c"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574628484_Raw_0.png": {
+   "size": 271870,
+   "md5": "3a0d1c5cbcb037aafc8c0bf968fd891f",
+   "sha256": "b25e177351062ec36b22487049528a93a7b52036619b219f2a68596ef3cc2ddd"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574628503_Raw_0.png": {
+   "size": 255586,
+   "md5": "ab4cd93dac5f5df713a551a19a44eb6d",
+   "sha256": "8697d30a60c1157d9c4ee406172b630d80cb218375dcc9bbb944ebc840d57f76"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574628522_Raw_0.png": {
+   "size": 261930,
+   "md5": "4e45d67ec175ff9a2b713a974994aaa9",
+   "sha256": "85f5437ee90e3b7a8cdb88b2e4491044523bf8a9f9ea0f6a9a7794886563cab9"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574628541_Raw_0.png": {
+   "size": 249035,
+   "md5": "c14e620a02a512c13effac48b2eb8ec9",
+   "sha256": "05f0f8e0d106e49c76607b3cf0bd103aeb4c87cd105190e3474c9d66b9a4818b"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574628560_Raw_0.png": {
+   "size": 234183,
+   "md5": "eaf8bf18c27ae277383c4f3ce5426067",
+   "sha256": "68f04c182a179a1beae55302276240b29146b9ef7227661525421d488d29dd41"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574628579_Raw_0.png": {
+   "size": 211971,
+   "md5": "87cbba104df5309d8d0dd344757a442a",
+   "sha256": "f2f1ac693b4f4ec60d728b437af13f503b90021acd3327304d45030209fde3de"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574628598_Raw_0.png": {
+   "size": 262740,
+   "md5": "3141f8c148344d4a6fe3b139c0b7a15e",
+   "sha256": "4ded9fd8afcc086c67b53857bb761d7cc7357e6ed532a5ed618bc340e4139487"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574628616_Raw_0.png": {
+   "size": 270680,
+   "md5": "61cdc13acf67151d545c072aaeeeefe3",
+   "sha256": "266d1934f08a0ee9f1c08ec7a5ac1c883a0ea74d91e3437a9d85d9aeef5bbf3d"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574628634_Raw_0.png": {
+   "size": 237129,
+   "md5": "f5ca2912db68939ce0640638c3349ff3",
+   "sha256": "33db93989531671e0085cedf22b17e6dce5647c0672b32f52cfdae4f598ea0ac"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100029_1574628652_Raw_0.png": {
+   "size": 227321,
+   "md5": "e98e1145d3a135d70c9492c3ed246e8d",
+   "sha256": "172ee6f96991dd2b7d39a33ae98f7b76f09ca08e4a0b69e962f94ca8589a35f9"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574195423_Raw_0.png": {
+   "size": 194750,
+   "md5": "52cbb0c234640aa99bce767a19618c17",
+   "sha256": "6777ae31f7d13941a183111f4f44d7e47c51a496a6934f8c21239297c6c81624"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574195442_Raw_0.png": {
+   "size": 238109,
+   "md5": "87fd625a403f851479b3e0f7471424bc",
+   "sha256": "a23bd059878b429267fe5b47700abf186733c059b008b07e61ce283266e6d330"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574195462_Raw_0.png": {
+   "size": 214657,
+   "md5": "309ed4ee2661a41352d6f02e0ee15c09",
+   "sha256": "a71e1b61bdd97299c5c537307ad75abae08ca105dac5c829edee514c571cb184"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574195482_Raw_0.png": {
+   "size": 198254,
+   "md5": "28ca7f4b7c725202b94e0ceb9a4cc7db",
+   "sha256": "e24c43d5fb744bbc281dff0674ad55ae702148c5adfc44b992869910955e0ea1"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574195502_Raw_0.png": {
+   "size": 213641,
+   "md5": "9ee1babdbf32d4f542f89c36df57e083",
+   "sha256": "b6c805487d1c1eccb685e56b7d031c31d2192bfb9e6a10b36b9fafd7937c0439"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574195520_Raw_0.png": {
+   "size": 208674,
+   "md5": "53e71c19abc400d0c222a348520096dd",
+   "sha256": "e94c029ebe7a6c1a3879b8303fcea0edf3d5405bcd12ab5b29bf2341b2298f7b"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574195539_Raw_0.png": {
+   "size": 206670,
+   "md5": "85e7efa41b5a3968ef9a4be56dc33df6",
+   "sha256": "676bcd4aeb3572116d6c95a0039f8c99548b10408287f294a8773f7d788acbcc"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574195557_Raw_0.png": {
+   "size": 183298,
+   "md5": "32b5bc3f80cbe035ebf4310f7dac7a61",
+   "sha256": "c5ddd2cf1872cc6d52559ed5709bb9315eb37665028550ef81d493fbc430659a"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574195802_Raw_0.png": {
+   "size": 221976,
+   "md5": "c3f5a4ec72047fcae2f1538275f4e7e9",
+   "sha256": "85a3e6523b323a91d795897ad3fdc5e087116f3fbb01a2b3e05bf729bd2846ec"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574195822_Raw_0.png": {
+   "size": 243335,
+   "md5": "da120d3f89474ccdb8c48164d6bd1ebe",
+   "sha256": "e081cd0fee0c468c38e06c73edd0f363e153f7e51d9594b82eb0b76c47236e51"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574458850_Raw_0.png": {
+   "size": 240695,
+   "md5": "f39b298c8457338ba9ff8536bfdc5949",
+   "sha256": "05cf91a700d50ff5d3274770e41eb280e23c195a391d69881b7881389ff6317b"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574458866_Raw_0.png": {
+   "size": 210750,
+   "md5": "b01b775488b7fabf8825942df5ec250c",
+   "sha256": "9aebb180e515bdfc063b9de960d4b05aef9f4cbd60185c96a0951fa7c0168e7e"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574458884_Raw_0.png": {
+   "size": 202663,
+   "md5": "9635bc58423f632fd678b1ba2c2a1d3f",
+   "sha256": "09667bbc262251e9f096a1703ba45df55a44d592c7e172513c72f89b9c37c240"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574458902_Raw_0.png": {
+   "size": 215469,
+   "md5": "f6988d56525813519186e4ab69fd784f",
+   "sha256": "47acffab977588c191acc60560e64e19474eb2fe169a9dbc2503607b17ce22b4"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574458920_Raw_0.png": {
+   "size": 213643,
+   "md5": "8dd28dbfb3a827d31bc365a461f591db",
+   "sha256": "c65bcd25a9352828754786f0c628e15de8ae72a6d1c17b696baccf38d5a61429"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574458938_Raw_0.png": {
+   "size": 203953,
+   "md5": "c3d148b5b157df078127156db924988c",
+   "sha256": "a67b034e191aae4b156603ab10d820d53d32e17e6392fdd6a79c4d351f1a61ff"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574458956_Raw_0.png": {
+   "size": 244702,
+   "md5": "48d135f2dad277643dcc25c3e8fe072e",
+   "sha256": "0b5cd79adf1faec383f27be3b2a0c5561219c68155fffd918b850d79f0cc24fc"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574458974_Raw_0.png": {
+   "size": 228486,
+   "md5": "3b8d9865031320df796e4b26415728de",
+   "sha256": "a3b444c74e97aac98d36f48487e0d4cea0c4b20dfc8b1b5009ba7f2a2c6ec062"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574458991_Raw_0.png": {
+   "size": 216931,
+   "md5": "5bf15cfbb2151a62318fa6df433fe667",
+   "sha256": "f845491a912bfd5f3d8ee4d0e7a1b1e3a46d7aee1cc7aa30e57d312e666d0161"
+  },
+  "11_class_activity_data/77GHz/Kneel/04100030_1574459016_Raw_0.png": {
+   "size": 201641,
+   "md5": "a7e3830a4004af677fbe27acdd5ef70a",
+   "sha256": "36628e921bf6d630179819173fad676d4db112dad013210a63e435eb0644078d"
+  },
+  "11_class_activity_data/77GHz/Limp/04170010_1573840004_Raw_0.png": {
+   "size": 244138,
+   "md5": "99e7d46ae44db88c3f3a5289ba2f4369",
+   "sha256": "555b539b06cc2dbda08183085b162f94f6e787194587c96836a493a5b1f9a3d2"
+  },
+  "11_class_activity_data/77GHz/Limp/04170010_1573840029_Raw_0.png": {
+   "size": 258789,
+   "md5": "2f8b39c100c67b5bae0abe8348510775",
+   "sha256": "082e8c2ddc4a662e386ec14bd15070ed85e9b925c43de4fd19572b601bc0436d"
+  },
+  "11_class_activity_data/77GHz/Limp/04170010_1573840050_Raw_0.png": {
+   "size": 229577,
+   "md5": "7c938d9552e99d5012f2af9232f2d307",
+   "sha256": "e017b662ef79287ceba0a78bb3610612d832d690567a9d446a5847d1109a392d"
+  },
+  "11_class_activity_data/77GHz/Limp/04170010_1573840071_Raw_0.png": {
+   "size": 239046,
+   "md5": "a0d15fbf6cb7cd56312e7b5c6cb35fb5",
+   "sha256": "335ba737b7475ec9e5b29ac353f2ee188d0b93e01d704844d00965df82414b79"
+  },
+  "11_class_activity_data/77GHz/Limp/04170010_1573840091_Raw_0.png": {
+   "size": 259896,
+   "md5": "753714ebc69e431615227f125ec67f2a",
+   "sha256": "9d9aa76b32d1e31dae0c350b185b3fc29eb1d653b0302b84f200da82789264dd"
+  },
+  "11_class_activity_data/77GHz/Limp/04170010_1573840110_Raw_0.png": {
+   "size": 282871,
+   "md5": "58a010043bc1c4782d802a17643ac541",
+   "sha256": "71a51c34b0a41384fcf90061576f55911fcc2ae565d0cfed66b8b23f430ae304"
+  },
+  "11_class_activity_data/77GHz/Limp/04170010_1573840130_Raw_0.png": {
+   "size": 281653,
+   "md5": "ca189d95fedc4976caef533da5c05db2",
+   "sha256": "8ce40cbf9ea013e854b48678f26b44ed6ffc9e0d7e50163374636d314a3f65a6"
+  },
+  "11_class_activity_data/77GHz/Limp/04170010_1573840150_Raw_0.png": {
+   "size": 279169,
+   "md5": "0a426d551a62d43714874c0a097c6902",
+   "sha256": "a031b80c6d16187312850b4556a1cd39bc00d8574474af9e95cd129823d78e08"
+  },
+  "11_class_activity_data/77GHz/Limp/04170010_1573840168_Raw_0.png": {
+   "size": 279386,
+   "md5": "5df25e1c8501c8914f830f0482193185",
+   "sha256": "b17c2a8f5e0979adc6773a07b9f200c68b2778d4306e3d7ae43f59d95b18f1e8"
+  },
+  "11_class_activity_data/77GHz/Limp/04170010_1573840188_Raw_0.png": {
+   "size": 271394,
+   "md5": "c4701784a87a6bbcf594b001c246c7c1",
+   "sha256": "84f0ca936cd0b6fc8977bc0b9758a0fb59ad5505205c43968713ec681c820b21"
+  },
+  "11_class_activity_data/77GHz/Limp/04170010_1573840212_Raw_0.png": {
+   "size": 283027,
+   "md5": "b55e0473c3cfa3919df2022d9f591684",
+   "sha256": "ae755b7b7c6b0f606b5bf1472616bc03cabc48472803c6ff43907716d405957d"
+  },
+  "11_class_activity_data/77GHz/Limp/04170014_1574698907_Raw_0.png": {
+   "size": 239251,
+   "md5": "2f41b5e85ed138ecde66938bfcc7053c",
+   "sha256": "4014d0ac23629951219a216897f1230f3229e97744bd4764f4665960e7b39f29"
+  },
+  "11_class_activity_data/77GHz/Limp/04170014_1574698926_Raw_0.png": {
+   "size": 234951,
+   "md5": "f40f1e57ebd34e2b8279ad76067e8a01",
+   "sha256": "01b2cd63a01d8a7b481373d5f71de02d2afb1e115f12c6fbadac023130d76b2e"
+  },
+  "11_class_activity_data/77GHz/Limp/04170014_1574698947_Raw_0.png": {
+   "size": 238166,
+   "md5": "ae6f99c172027f287c5727ce4dfc49c9",
+   "sha256": "c9557ebf51fae0d63b07bbbfd82d1944d05876205d9e6fcdd23d02edfbce29d6"
+  },
+  "11_class_activity_data/77GHz/Limp/04170014_1574698967_Raw_0.png": {
+   "size": 258041,
+   "md5": "516a25230a3670b0b47e268f9f985e59",
+   "sha256": "7ed35fcf685a9b5c8fe33c3ffabe852b0448a7464f89dddd955ddaf87dd48217"
+  },
+  "11_class_activity_data/77GHz/Limp/04170014_1574698987_Raw_0.png": {
+   "size": 242183,
+   "md5": "e3894bddf7d7bbeb4a31a058531ece3a",
+   "sha256": "993b2fa833f013d33cfb2c9ab6529676f9e89784450f60ae8bf23bf49852e557"
+  },
+  "11_class_activity_data/77GHz/Limp/04170014_1574699007_Raw_0.png": {
+   "size": 237488,
+   "md5": "d95497996a3ecd37f0b1f82521bba872",
+   "sha256": "6f49a1c154c74bc312c903d83d1f318f5fbdda2a729f3d73554d7b5fc09d5f00"
+  },
+  "11_class_activity_data/77GHz/Limp/04170014_1574699027_Raw_0.png": {
+   "size": 236748,
+   "md5": "8a8b67cf562790333e0efb99a0689552",
+   "sha256": "dec35392af68974fba8e4fda44bb406fc2e99511c008b361f703d4efec5639db"
+  },
+  "11_class_activity_data/77GHz/Limp/04170014_1574699047_Raw_0.png": {
+   "size": 260541,
+   "md5": "4f9a87834eab769bebb689f240e52af7",
+   "sha256": "d58d45e5162137cc85720ea0403d3e222f28e287ae0aa9d2be7b71d87730fb00"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574116735_Raw_0.png": {
+   "size": 242032,
+   "md5": "5c9e289590929a0c232cd65197cb9ac3",
+   "sha256": "c4bb1eee38aa6bf26a940a21337d05e808e1fd3cb2f5c51e498b8f0157a69798"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574117066_Raw_0.png": {
+   "size": 320608,
+   "md5": "1c4b07e7e750bd721dceb95d9794f56d",
+   "sha256": "062635bbde25b5252213722fc4438a528675ad73a40994db5e38ba9ec7882f1b"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574117087_Raw_0.png": {
+   "size": 304625,
+   "md5": "13fe5c600b84a9586feec7811bf5a99e",
+   "sha256": "2d05521584a5154b6d12877eec3758b707bd0aecd69f85e7e646624799ece61c"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574117345_Raw_0.png": {
+   "size": 309993,
+   "md5": "d8bca92c80886f9385cdb469528e254b",
+   "sha256": "37cbf82caced84056f61d4b408f60234b1d425728b9e1503d4a45ff5771247b3"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574117365_Raw_0.png": {
+   "size": 288017,
+   "md5": "fd4ad063b40041ce9bf3ade9cc9a60a8",
+   "sha256": "7d88670bc03205eecf94f9460e520ca9bd3bf11fa13ec6bd2b08c15753d57923"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574117385_Raw_0.png": {
+   "size": 288981,
+   "md5": "e834f81925513ff130f0ef8c351adcaf",
+   "sha256": "2d273bc974b316a4b7941ff1a4a5b0cd5c801ff5a2872f1e3debb9647d50c017"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574117403_Raw_0.png": {
+   "size": 296470,
+   "md5": "ecbe7d49f5ad3dd5dae03560a4b40cf3",
+   "sha256": "22796aec4757fac105038378dd33566aee4d3a86a0cc83ed41dc24c36c7d0347"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574117423_Raw_0.png": {
+   "size": 299153,
+   "md5": "2381ba5214e7df7d7cab3d5c35f65b03",
+   "sha256": "c32f67bed998ffa624887079bca9d34d62c73175da6ab36f35167f2807539420"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574117446_Raw_0.png": {
+   "size": 255953,
+   "md5": "a109d9b066706a7aedfbbfddc7ab5802",
+   "sha256": "35606e424a4a8e2f5e27d92028b22e53e8018b43ae8474b642433238b94675d9"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574117465_Raw_0.png": {
+   "size": 310824,
+   "md5": "b9b2e0c5be65e36d873055fc942cb572",
+   "sha256": "52b18e0f3062f4cd7edd7308450ccd6e491da241ad813fa7348562b9e1868100"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574629161_Raw_0.png": {
+   "size": 270545,
+   "md5": "b0a135b98fa19febe028656d60670c45",
+   "sha256": "09ff5231b6e14260fb0d95190bb539b695548f87376e6440e722e2dc4c65dc3a"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574629180_Raw_0.png": {
+   "size": 294437,
+   "md5": "59aa4733d105ade1f07e38dacf25c319",
+   "sha256": "4419339c9bc9ac4c7b9e61b87cc55fb552206cec573bc74f2978290f420f9532"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574629197_Raw_0.png": {
+   "size": 300654,
+   "md5": "04d524b59d0206fd9bcc7cbb7d55bac1",
+   "sha256": "df3c54b83bd6cb127ab24b7157637c7f1ad34c5d78efc8c5bc89c9ae2292d532"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574629215_Raw_0.png": {
+   "size": 275532,
+   "md5": "70291b24e0a2ce0f071902f547646204",
+   "sha256": "081aaa71b73a832238325beee4b18fe1fb1ec2adac54b5f2dd9cf0599587a3fa"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574629233_Raw_0.png": {
+   "size": 246989,
+   "md5": "76cf60de89eb954b6ff8c0419b80a34b",
+   "sha256": "44a0429d7abae8e068e40239f640ee3377e64068cc7b50be2bd3b4fc90da8881"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574629251_Raw_0.png": {
+   "size": 287744,
+   "md5": "6059122801ab5b8e44fdc576ca220060",
+   "sha256": "3d55caa2a6e5c416437bde21386cf5e76a6a2deb59b1c335a7b0d64a10f99820"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574629298_Raw_0.png": {
+   "size": 291575,
+   "md5": "7101aea1d22aaf7c8604fad3085ffb23",
+   "sha256": "d58a9bd664e80f12d3a6e322045128fbd9cfbfcf3a1007f6fc974ce6fa517f6d"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574629318_Raw_0.png": {
+   "size": 289298,
+   "md5": "4f8a0549a49ca0e47e7088582b14780b",
+   "sha256": "53395aff370c608f83b7488a2b11d9e1419cc2ad44bc41af643dba28018bec2a"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574629335_Raw_0.png": {
+   "size": 263628,
+   "md5": "ae79ee6729cd1cd43bdeb4d08a12a591",
+   "sha256": "ad7b371ce8a666a0be3b4434f163ab9465a4d2bf624aeb9083143c073e52a127"
+  },
+  "11_class_activity_data/77GHz/Limp/04170029_1574629354_Raw_0.png": {
+   "size": 292527,
+   "md5": "d54e3b4b1f3e551320a0812dc0dc06f7",
+   "sha256": "e5dc5379722219fd83b8a16144fcedaba2df0c0a96215d081f5b13394ee6f97d"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574196601_Raw_0.png": {
+   "size": 284101,
+   "md5": "4f64a61906b4cca890566b583fe5d554",
+   "sha256": "35d7f03d7cabb6ced49d98a9ddcbd17dad2deffac7b28eb3cefdd2f638176eb3"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574196649_Raw_0.png": {
+   "size": 270248,
+   "md5": "cd7b85954a137691160b36ca2bf48937",
+   "sha256": "d3b2f03fcdd8e0115ab29d456c044e7f1e9e9478784292b5ede86970f50cabe8"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574196669_Raw_0.png": {
+   "size": 293554,
+   "md5": "226f3c38c036211012565cec120e1514",
+   "sha256": "96adeaf1b72b15b01afbca1bcb86c761f5e795eb6da08149e7ed2b31186afb06"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574196688_Raw_0.png": {
+   "size": 310107,
+   "md5": "9b3e5719fefb6e1ee00691cf02c1379e",
+   "sha256": "3502ee4557cfbb0ff3a8578e4f9fac13414376399789d20216fd7ba9038b3d27"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574196709_Raw_0.png": {
+   "size": 283339,
+   "md5": "64058cc114544e475db0f26c050bc2f3",
+   "sha256": "ca837bb709b9f6cf45f6c75998e6ea0a64f045c2bce9c36ca94f84748ec93ff6"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574196730_Raw_0.png": {
+   "size": 274619,
+   "md5": "e6ef61086f97f70e03bdb92dd957d0ef",
+   "sha256": "ad6ac29fea87563dc46a081030709e3573d1cc9160e506b6436b25db4319415a"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574196750_Raw_0.png": {
+   "size": 296782,
+   "md5": "af23307b387e7344b4fb1ede0fffa407",
+   "sha256": "5b6c2dd7e841f68ffa1c6d3d1e51266f697d04ac2f3d6d7d257a5011ed863e1c"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574196770_Raw_0.png": {
+   "size": 246846,
+   "md5": "7882610bbc91fb102b096e653779d2c0",
+   "sha256": "c0ccb9d940853a0b297a8310bee9e4080fa6048c513e3f8de87bd5feaad9e54a"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574196790_Raw_0.png": {
+   "size": 246869,
+   "md5": "fcaf632b9ee19a433521bb387b30dc9d",
+   "sha256": "950a1d372273067476159c7a22801a5be9baa13109c3a270fb84585a901c456b"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574196811_Raw_0.png": {
+   "size": 273210,
+   "md5": "1f548540911c63fe212f373e8f2f40c3",
+   "sha256": "b8f0303b109e5f9f25384b5257e6d5d3cc9f3d032206abb2bfe993c381bf059b"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574459511_Raw_0.png": {
+   "size": 268867,
+   "md5": "e47c42423b712f3839cab1a46bd7347d",
+   "sha256": "c259b7e4385b743144217284df001612f2bab89e71bb19fea9b5b5c12af3babb"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574459528_Raw_0.png": {
+   "size": 295221,
+   "md5": "62b0da7334ab7bbd118171933ed8f3fc",
+   "sha256": "83acf31cbebc4bb4f1ae371023460bee5b6e0cc0820f5c29b524fb9eb592eecd"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574459546_Raw_0.png": {
+   "size": 299020,
+   "md5": "12712f3ca58f55ba457663620731430d",
+   "sha256": "978ca434a752cce4d1f6caa0c4eaf0da55e35cced5ab931ead7dcee7227b382d"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574459566_Raw_0.png": {
+   "size": 280187,
+   "md5": "5185e18aebd2e2fb943cb1cface1b227",
+   "sha256": "210cb22c0e07cf45fc6dfd556d3c788b4496e6cb1fd825645cf89cef95404008"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574459585_Raw_0.png": {
+   "size": 256766,
+   "md5": "9886ef7fe0d56ff844564773cfd536cf",
+   "sha256": "f7bcdbd2c9b1583ace2e73f408f3f8cb3732c5677d013254b58d858241b420ea"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574459602_Raw_0.png": {
+   "size": 262965,
+   "md5": "45d96d468dfa774d7b35eeb5690f04d0",
+   "sha256": "063d334cd55a03c58179a8cd10760ea464c109006dbd66fccf942314ca27ae17"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574459620_Raw_0.png": {
+   "size": 281581,
+   "md5": "74f072caae4d38fbd35ff30e9e2d2dbb",
+   "sha256": "3a2a64e60c98084c3e7e0b3c4620d788761a1cfad7548177c6d886218f4873f7"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574459638_Raw_0.png": {
+   "size": 283418,
+   "md5": "6403a5d6997195e455892cede851617a",
+   "sha256": "62ca933e510c4af26c4d1481ab1d686f4fffddbcc623af09464ff12eb073233a"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574459656_Raw_0.png": {
+   "size": 272972,
+   "md5": "106faf10af90b36e46d22dadface2978",
+   "sha256": "c059e8a54965006751c9932cb807aa28d876e800cb52fd2b52bbd38dc14692f8"
+  },
+  "11_class_activity_data/77GHz/Limp/04170030_1574460109_Raw_0.png": {
+   "size": 246439,
+   "md5": "8bbf555b94bdf103658541e36dc3ca33",
+   "sha256": "af054d5e9a542f236ffb76a1868647a14e950591aae28f593dfb6394b6409aff"
+  },
+  "11_class_activity_data/77GHz/Pick/04070010_1573837435_Raw_0.png": {
+   "size": 217319,
+   "md5": "41b771503e79bdf4f9593ccfe335db1c",
+   "sha256": "d3db549b4be6f43cf097effe57e10e6366b8f79c9f76e8255e2f64fbe26b8539"
+  },
+  "11_class_activity_data/77GHz/Pick/04070010_1573837456_Raw_0.png": {
+   "size": 192978,
+   "md5": "a360cd588f6267a6bcc8202306c79f33",
+   "sha256": "81fe54c5b6a6ee229b923b9e53a3aa7348b971e4d0c7f144ddab035365eef61f"
+  },
+  "11_class_activity_data/77GHz/Pick/04070010_1573837478_Raw_0.png": {
+   "size": 196660,
+   "md5": "b20c6ee2f83aa15a98d2cbd7669581e5",
+   "sha256": "3ac564c8d55f833d12a083dcefa1ae0f2d36ed8573f80be5049629ff6101d440"
+  },
+  "11_class_activity_data/77GHz/Pick/04070010_1573837502_Raw_0.png": {
+   "size": 271216,
+   "md5": "e033fb74830c6e1030adbad67da55489",
+   "sha256": "cc0331a0e2c1f82ec0ea64640b14c8d28f4c9a19ae0acdb4706c9febd0c23873"
+  },
+  "11_class_activity_data/77GHz/Pick/04070010_1573837531_Raw_0.png": {
+   "size": 202273,
+   "md5": "f3424aecd2164b91792a536a293eba90",
+   "sha256": "aff34e9d4ba0ba512821ea9f952af024f856f8f7c57d22b9b9014796a3765602"
+  },
+  "11_class_activity_data/77GHz/Pick/04070010_1573837550_Raw_0.png": {
+   "size": 199604,
+   "md5": "4abaab1c88e5f5036b67eb924d5ba3a5",
+   "sha256": "24a92c57613351ea42655b53588ea46942eac9203f84307ca21e89e4595b00e5"
+  },
+  "11_class_activity_data/77GHz/Pick/04070010_1573837573_Raw_0.png": {
+   "size": 227691,
+   "md5": "46c78090525709845454ec53067d3416",
+   "sha256": "ecdcc103ef5ec177c377355aa16c8832e9a21f126db01e6b1f727746c9f6dd4e"
+  },
+  "11_class_activity_data/77GHz/Pick/04070010_1573837593_Raw_0.png": {
+   "size": 241349,
+   "md5": "3b9fe3de13dd3229f4231746ef01391c",
+   "sha256": "5984217f7058d582b23548af672cf804dab0a5f6a5c73337cb47af4db4da6867"
+  },
+  "11_class_activity_data/77GHz/Pick/04070010_1573837622_Raw_0.png": {
+   "size": 204155,
+   "md5": "631e402c7233037918a4809e8d4f8fb5",
+   "sha256": "c5fdd5df50152b8226c133f485fe21575e16c86dd9d244900c5d5f1730e22e4e"
+  },
+  "11_class_activity_data/77GHz/Pick/04070010_1573837641_Raw_0.png": {
+   "size": 223472,
+   "md5": "b94ede37d4594949fcfbf11adb66f0bd",
+   "sha256": "0062e91cf599ce29720fc967020a78df7a3def8f4a6df83473043b8c7d560c0b"
+  },
+  "11_class_activity_data/77GHz/Pick/04070014_1574696535_Raw_0.png": {
+   "size": 182377,
+   "md5": "f18aa03ba15045b82cf3fd9559d87662",
+   "sha256": "9c43ea34bcd87870143cea170120d1f4f6c9d2d872b66aa4fd534129f8bc578e"
+  },
+  "11_class_activity_data/77GHz/Pick/04070014_1574696560_Raw_0.png": {
+   "size": 171739,
+   "md5": "938687d3fde7a3b6fff58e4de620dac3",
+   "sha256": "5e2e4157f153588f535745e7b5b1013c13804ba49f8483076c2ed0ed971cce3c"
+  },
+  "11_class_activity_data/77GHz/Pick/04070014_1574696589_Raw_0.png": {
+   "size": 183033,
+   "md5": "63a285a410cb868845bb17899a126e12",
+   "sha256": "01534bb8af0195562bb462fedfeb6fe5036687b8945282538abbb7714c6378e6"
+  },
+  "11_class_activity_data/77GHz/Pick/04070014_1574696618_Raw_0.png": {
+   "size": 193273,
+   "md5": "9aadb4261030cbbe5bce03d47b8427cb",
+   "sha256": "2d6af90bd0f3f77c1a1291145325675ab551b836876d49bd7b9d2df94690bd63"
+  },
+  "11_class_activity_data/77GHz/Pick/04070014_1574696638_Raw_0.png": {
+   "size": 191613,
+   "md5": "661d22e750dea6971571401a4d4e1898",
+   "sha256": "a535c75153368ec48932f9a37a7a3da3f3d9f8429ba2f1191ae7db6a70a91d98"
+  },
+  "11_class_activity_data/77GHz/Pick/04070014_1574696667_Raw_0 (copy).png": {
+   "size": 207132,
+   "md5": "a080699b0069f2b8d400a6ba55b81d4a",
+   "sha256": "72afaf218f93deb75a2a6a04ca674258d9e9c2c175163cad94a864f9ec34cf2a"
+  },
+  "11_class_activity_data/77GHz/Pick/04070014_1574696667_Raw_0.png": {
+   "size": 207132,
+   "md5": "a080699b0069f2b8d400a6ba55b81d4a",
+   "sha256": "72afaf218f93deb75a2a6a04ca674258d9e9c2c175163cad94a864f9ec34cf2a"
+  },
+  "11_class_activity_data/77GHz/Pick/04070014_1574696688_Raw_0.png": {
+   "size": 173567,
+   "md5": "acaa08d36fccd8093678e5a6499d7fd6",
+   "sha256": "f5f3201536d42cf6559fb56531a30aad31296c6f9830000e1502615819d96fc1"
+  },
+  "11_class_activity_data/77GHz/Pick/04070014_1574696706_Raw_0.png": {
+   "size": 176290,
+   "md5": "b897cc0eb0c8fdb812c17c1db4924d12",
+   "sha256": "408d47af0d9acf2c4389ee7900685f90edcfa30239c517976e8374b9137838f7"
+  },
+  "11_class_activity_data/77GHz/Pick/04070014_1574696727_Raw_0.png": {
+   "size": 189439,
+   "md5": "af0f86a801844ca78e37241d8ee70f92",
+   "sha256": "e2e622bfcd71dc6a68ba99604bbb9fa14b113d5f56edfa3da96727f9d5567ef5"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574115138_Raw_0.png": {
+   "size": 220221,
+   "md5": "994c83e1679fb82ef5e454cac7b03a23",
+   "sha256": "f6d472b427adc1a94c1cdc6fc9567922425bcbfc4cdf4ee49e3b523566f48896"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574115158_Raw_0.png": {
+   "size": 201112,
+   "md5": "227f5bc6407bd2b394451231d8cd34b6",
+   "sha256": "1764dc6ba8b8786c782eeafcc0c9e5ea2d9d841d69caa99c76bffda3af1ccf40"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574115178_Raw_0.png": {
+   "size": 174372,
+   "md5": "e984e578027ed869c133df20a660f64f",
+   "sha256": "a35e211360a99d60aefaf6b9a365ff4448398ac59e7948f19d5c83a2ea0500bd"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574115196_Raw_0.png": {
+   "size": 227957,
+   "md5": "3e278ae6746ded5fc5c8eb9b9a05b42b",
+   "sha256": "a04628e7e3c2880c2dd2d6866f7cae7c0857881152eb862ab2cfab0eaa883ec7"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574115220_Raw_0.png": {
+   "size": 269904,
+   "md5": "b62c640b227a6f7c26e4140a5a20948a",
+   "sha256": "8676b76d3747e1e5dbf42df304b43f5c09a67f2a9fb366c29a6fafc8e7e4a67e"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574115244_Raw_0.png": {
+   "size": 253922,
+   "md5": "cde56953e2220afa2d945ca274880a3a",
+   "sha256": "8a35b0c03e7195a71b2c5f5ae02cc61438e70da2367ae256299c77aa2681d09d"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574115263_Raw_0.png": {
+   "size": 232619,
+   "md5": "561bbe9f4c63ad7b2c6b5160b7a66283",
+   "sha256": "1deecc8939274e7aee388ef0a93447594ac087da1554dc4440113add75b68fce"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574115281_Raw_0.png": {
+   "size": 217909,
+   "md5": "8da2164f382b7cb467f42e511669f4cb",
+   "sha256": "b0d6af4bc346e8ecb56d218b87fe0fe14d7d82dc0f43e77974815accf9648311"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574115300_Raw_0.png": {
+   "size": 228578,
+   "md5": "4a4e2efc2c92c5e4e06154ec6e9139bd",
+   "sha256": "b2e0054be721eef20e3039a0c545ad0699acec99cff85c27bf4a8e07829e317b"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574115399_Raw_0.png": {
+   "size": 219286,
+   "md5": "1d7cbfe6f842492b1a64bd755056c6a1",
+   "sha256": "608f97527d15d5a5929abbc5a27dadadc9697ca76e5518090b19bb0dd8b7c6ef"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574627323_Raw_0 (copy).png": {
+   "size": 231988,
+   "md5": "aa9d00bc70bc3ebf722cba083f484730",
+   "sha256": "5a883b44a489908c122f9bcb044b7244d07785de454c6d0a7ffd4c829f2550f4"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574627323_Raw_0.png": {
+   "size": 231988,
+   "md5": "aa9d00bc70bc3ebf722cba083f484730",
+   "sha256": "5a883b44a489908c122f9bcb044b7244d07785de454c6d0a7ffd4c829f2550f4"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574627347_Raw_0.png": {
+   "size": 230015,
+   "md5": "b148c7eb8256351f6c95d8de4600e23f",
+   "sha256": "92d76fff970db9ed18274edb182e183862065340522fdc612620e26142b4b13b"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574627368_Raw_0.png": {
+   "size": 172312,
+   "md5": "d0ab8e149941ed4d3306bf96fd4f410c",
+   "sha256": "8217c4f20c1f33d4ff562c41b220595573d3a1af9ec64d1a6f4187ee0e2115fe"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574627388_Raw_0.png": {
+   "size": 186226,
+   "md5": "c8981414287f108b2a5473536785fd10",
+   "sha256": "a14b00d5cd7307b0b01c9a9c9820a2f3f987ad9deb232a15388ac35f39e305b3"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574627633_Raw_0.png": {
+   "size": 195487,
+   "md5": "57cb19ac7184351ba2a75cd2fb0394e4",
+   "sha256": "f7286acf63a825c73df93047b14c287ccb55b0116c5bc94cf2e6f01be88fb8ca"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574627654_Raw_0.png": {
+   "size": 201692,
+   "md5": "c57d9ebcef8af98c249792c40a4d5d73",
+   "sha256": "8627e344d3295fb897a1077e9102d2c9c42f78ea89928af52b7b72110069d1cd"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574627704_Raw_0.png": {
+   "size": 176263,
+   "md5": "b9befa1c6ef8e17c83cec0bb7341d659",
+   "sha256": "a20853ac6dc3ec1a4f37d435b075222c0d0ea7b68a70264b2b810c058de33998"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574627723_Raw_0.png": {
+   "size": 196783,
+   "md5": "8ed7666f27bee1d22075321b7f1368b7",
+   "sha256": "056fc4322f1b7825a585d6dcc9bbfee4c72bf30262a4f784c45b55077e536951"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574627743_Raw_0.png": {
+   "size": 211742,
+   "md5": "c5362f861a9a7b9e6c85e9dd52e96ff2",
+   "sha256": "c43b254275f2202459d629312d82a703e38614462f00e57cd06e2e7db77a63f2"
+  },
+  "11_class_activity_data/77GHz/Pick/04070029_1574627762_Raw_0.png": {
+   "size": 176628,
+   "md5": "d44405f87042051e5aa32b6fe2fe482a",
+   "sha256": "7ffa351922c778c8aa87af9acebf8bec24b7fc65a6f02125a27c50d74d3bb543"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574194424_Raw_0.png": {
+   "size": 217907,
+   "md5": "8248591e2be68ac423c903d575942b0c",
+   "sha256": "5fad15a20b4b3f9291dd4bcc44063340fa94f333911844a5903e2befd642bf2d"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574194444_Raw_0.png": {
+   "size": 169640,
+   "md5": "054ca0e6878b2420f1c823c736fb5036",
+   "sha256": "c3a203540f36e17265f48ce8cfc91332edef8909e94b76af97bac9852b486448"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574194468_Raw_0.png": {
+   "size": 206085,
+   "md5": "09819501a85778638ab5a4059ab672ad",
+   "sha256": "45ed00b4a86168304cf625d628c01d00d88b32e929906d3c175ede030f8c3b18"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574194488_Raw_0 (copy).png": {
+   "size": 161689,
+   "md5": "191f11a8c6848646bd7988f3ebb48b3c",
+   "sha256": "07ba9be1406880f94956e0ff69b0fef9d3de9b35bbede5d4334969a8311a28ba"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574194488_Raw_0.png": {
+   "size": 161689,
+   "md5": "191f11a8c6848646bd7988f3ebb48b3c",
+   "sha256": "07ba9be1406880f94956e0ff69b0fef9d3de9b35bbede5d4334969a8311a28ba"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574194508_Raw_0.png": {
+   "size": 181522,
+   "md5": "c4f61cb4957b6b4adc895783c0931d78",
+   "sha256": "d308d2f9300442418611cff8d0dd7ccddc91f6fa2820719a112daa8b2a75a6a7"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574194528_Raw_0.png": {
+   "size": 170379,
+   "md5": "ac964b77fd1f2ddea7e8c941b23963c0",
+   "sha256": "ecc81c76c7a562387c48d116d1aafb2908c4c57f38e1eeec71ec06584c62723f"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574194547_Raw_0.png": {
+   "size": 209930,
+   "md5": "a9b7c1380283212f89c511a7f7fbeb20",
+   "sha256": "2aaebdaf622136c79f5b18c71646212ff5d7c6c5b4b2b68821ae425d0dc57991"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574457169_Raw_0.png": {
+   "size": 171158,
+   "md5": "2b238c541f8d25f91f5acb4d02262401",
+   "sha256": "ef68d57ddb545f89cf5299960f4ec7ea49a3a50b500d54738a6411e18726d01b"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574457190_Raw_0.png": {
+   "size": 200173,
+   "md5": "06ad4d03d7e431a01517f190ce81f418",
+   "sha256": "5e11a67ba8c5906b66f87bc66b20659fbfdaaea39a75580c9e605fd4948aafa5"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574457212_Raw_0.png": {
+   "size": 164037,
+   "md5": "7ae798ffc7441ad89b64226847c9b0ee",
+   "sha256": "7ce673bb948ed41893fd12a67347f17d36fb0179133bf30f07daa10e77444db6"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574457231_Raw_0.png": {
+   "size": 158825,
+   "md5": "ed6845ce6776b71156fcb2310c5bafae",
+   "sha256": "e21ce9a1dfe8f20d85246f18b46476e6a2d704829bdd0c9872c6b23e05a45e53"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574457253_Raw_0.png": {
+   "size": 182197,
+   "md5": "80d836172231c3c150f307fc0d075028",
+   "sha256": "a9b17792733d2e6232ebec038bb00e0d1fb9282844f50ea249cb22cd93241b97"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574457274_Raw_0.png": {
+   "size": 191314,
+   "md5": "68a1c2b1a8561a30ce8a2a24b934b57b",
+   "sha256": "2d73203159ec32e24adcd3fb01b7198f0338dffcca37e8efacb1b1da464c2fcd"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574457294_Raw_0.png": {
+   "size": 161623,
+   "md5": "316a6e768378eba6b53934ba21704973",
+   "sha256": "8ac5dfdceb3e34566570f33870d34794c78e9ceecc923cbd4dafcd97ff61d669"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574457315_Raw_0.png": {
+   "size": 157115,
+   "md5": "f2b2a93610b3df64d318d5c163d5fd87",
+   "sha256": "9be39c1477ce2bc5f1de7920fc783b3cebf3474dd1ac39e8705bc58e39d8cdbd"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574457335_Raw_0.png": {
+   "size": 184996,
+   "md5": "19b81224189e7d5f8d5eda0a1de27232",
+   "sha256": "f785cd532b0fca1c47c750336f298b83f1e840792c8b125ba5df3a3efb71b018"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574457946_Raw_0 (copy).png": {
+   "size": 191797,
+   "md5": "9dcdb1c79672350051874eb7f4ff54b2",
+   "sha256": "a67f8a3d26fdfcf67206441e1f9c8731cde5a50566f21f4f2b9860b8321fcd1d"
+  },
+  "11_class_activity_data/77GHz/Pick/04070030_1574457946_Raw_0.png": {
+   "size": 191797,
+   "md5": "9dcdb1c79672350051874eb7f4ff54b2",
+   "sha256": "a67f8a3d26fdfcf67206441e1f9c8731cde5a50566f21f4f2b9860b8321fcd1d"
+  },
+  "11_class_activity_data/77GHz/SStep/04180010_1573840267_Raw_0.png": {
+   "size": 257254,
+   "md5": "9e162d5345472875b9f82febd54309ec",
+   "sha256": "92b8b6c513ff7689efe8b133eb8b11ef19e5deae68ffa8ab4fb75adf48f31dbe"
+  },
+  "11_class_activity_data/77GHz/SStep/04180010_1573840288_Raw_0.png": {
+   "size": 247839,
+   "md5": "41a49bcb1d04053d48c268b78a2937b1",
+   "sha256": "5733e749172762eb6adb0febe631cb6de52390cd2200562d2cb48de374ce28fd"
+  },
+  "11_class_activity_data/77GHz/SStep/04180010_1573840308_Raw_0.png": {
+   "size": 236452,
+   "md5": "6546fc4f7a5c1b6ad4b011470ff50536",
+   "sha256": "38d884698a297ab3acd2ac05ec9edcdb4c0a744ed17415b3ea6e6166de1c94fd"
+  },
+  "11_class_activity_data/77GHz/SStep/04180010_1573840335_Raw_0.png": {
+   "size": 285411,
+   "md5": "cb3c64e33c07565e8d6c810698be94c7",
+   "sha256": "6b291dfb502e7edffc75e82ff623029b7bf8f548416fb45aec9cacc43d239c4c"
+  },
+  "11_class_activity_data/77GHz/SStep/04180010_1573840358_Raw_0.png": {
+   "size": 294129,
+   "md5": "947e09b7d64a71caae0832bac45112be",
+   "sha256": "f2576faf8326e56074a0b8d0c395e508502c99bf58d6fda564d4d6ccbe045306"
+  },
+  "11_class_activity_data/77GHz/SStep/04180010_1573840377_Raw_0.png": {
+   "size": 261095,
+   "md5": "2008ed6adc4e83c38423486edcce8ef1",
+   "sha256": "787a5f74b30f33f6d50b40b3c97c947adcc96ea57a0e44d70df1cf8fb485336f"
+  },
+  "11_class_activity_data/77GHz/SStep/04180010_1573840396_Raw_0.png": {
+   "size": 251231,
+   "md5": "5ad386068af4576f9ecc655b2fc707cb",
+   "sha256": "ba5a54524c11c6c4b800dcf7c204384a9e2520cb149f9159699d7d1cc87083be"
+  },
+  "11_class_activity_data/77GHz/SStep/04180010_1573840416_Raw_0.png": {
+   "size": 244601,
+   "md5": "d670f6b7889ea77610c7850a1250202d",
+   "sha256": "0eecfb679436c2f25f72444812574b323823990c3fdbc6d1a9eacf3bdf3b3185"
+  },
+  "11_class_activity_data/77GHz/SStep/04180010_1573840458_Raw_0.png": {
+   "size": 265962,
+   "md5": "d29bff1ee4c0288b420bfe20213eb3a1",
+   "sha256": "e9d9c648ac449760cd3213826a3cb16d4d1c9dd74445c18ea673898a79c44be2"
+  },
+  "11_class_activity_data/77GHz/SStep/04180010_1573840477_Raw_0.png": {
+   "size": 215129,
+   "md5": "054d565c6d585d8da69dca6959d08ddc",
+   "sha256": "aa6ce3c823a8773d40e5dd8079e9e3a05566ff74114974402dd4517798908af2"
+  },
+  "11_class_activity_data/77GHz/SStep/04180014_1574699070_Raw_0.png": {
+   "size": 263813,
+   "md5": "d7cb7013d59cd769ebd91141055c547a",
+   "sha256": "ce3cad0e5e603ac675e1bd1567be77bda3f53b8bed1881ebf58ab4b67c30455b"
+  },
+  "11_class_activity_data/77GHz/SStep/04180014_1574699108_Raw_0.png": {
+   "size": 236537,
+   "md5": "d67cbc180c7b49df9c87df09909ee59b",
+   "sha256": "7ab166c7585b1e316ed44d8b5b3dbd5b726dd17a250c98745add56395cada6a9"
+  },
+  "11_class_activity_data/77GHz/SStep/04180014_1574699126_Raw_0.png": {
+   "size": 301155,
+   "md5": "06580c34c1da39e4291801698664b4e2",
+   "sha256": "dc50c91bb9bf5ef24c31da3dafc90606f5d53de5aab644e24cf399de3e1f7128"
+  },
+  "11_class_activity_data/77GHz/SStep/04180014_1574699146_Raw_0.png": {
+   "size": 247075,
+   "md5": "abd1a6f8c8633b39ebec3372e9dd3681",
+   "sha256": "446f70c1c20c457eac66a5ed9a20e26581e1ed6fbd118a7cb4f5efaba703d045"
+  },
+  "11_class_activity_data/77GHz/SStep/04180014_1574699165_Raw_0.png": {
+   "size": 293188,
+   "md5": "71a537f62e4036e3e967c0dc77ea6de4",
+   "sha256": "17245f7a452d0f41d5686647738a7f635fe74181319c1f5dca47b3f58ddec5d6"
+  },
+  "11_class_activity_data/77GHz/SStep/04180014_1574699191_Raw_0.png": {
+   "size": 259729,
+   "md5": "1ffa6e9fd8272407f76fefe4bd70c48e",
+   "sha256": "3f3f1014b09d2259c217d89ef6b190fadaf78f0bc6ccc56a862c6f9f0ef28202"
+  },
+  "11_class_activity_data/77GHz/SStep/04180014_1574699211_Raw_0.png": {
+   "size": 286653,
+   "md5": "4281a4f0c35545f953164f064f1021e2",
+   "sha256": "c5eaa10196ededa0515e1d118e0c121eced2910bbd17f7815f4a215e84a45cdf"
+  },
+  "11_class_activity_data/77GHz/SStep/04180014_1574699230_Raw_0.png": {
+   "size": 256057,
+   "md5": "1da3c33db585df5c4da2e9f1917486a2",
+   "sha256": "a50fb823f556aa62c509745a912e6057dff92439ead853f59934605313df89c9"
+  },
+  "11_class_activity_data/77GHz/SStep/04180014_1574699251_Raw_0.png": {
+   "size": 261675,
+   "md5": "62072cd9e7570021714b610adb6f4fe5",
+   "sha256": "61fa513e1c2e2444cdc405491807bff5b56424bd2a10c06ca6d22b0ee10f9bc5"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574117498_Raw_0.png": {
+   "size": 249533,
+   "md5": "eb8c6e6257785cbd1cddb2b4c149500e",
+   "sha256": "42fa84ab9f4981313e65c593f0597c3c79029b45295baa3799c018a18ec7317e"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574117518_Raw_0.png": {
+   "size": 269661,
+   "md5": "0282c3b3199ba37c0af7a940cc0a6375",
+   "sha256": "f23df5701c4730021b1f66367909b392bcf0880c163225bf23a09cda0258bf90"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574117536_Raw_0.png": {
+   "size": 274967,
+   "md5": "f8810ee5c101d39e5116706a4b7f0c28",
+   "sha256": "8cb995c1f4419a4c3ea352acc4d189a2552b387426c2693335075dd8df5bcad9"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574117555_Raw_0.png": {
+   "size": 264604,
+   "md5": "dc9e85a068f6a0c5ef4666631fbf5dc3",
+   "sha256": "0e7e62b3b653e6c6d1ee41ecad68b3f48e2480796d6e5739837e68c159eea6c0"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574117573_Raw_0.png": {
+   "size": 258037,
+   "md5": "66c38d83d7f983266d9f0e1ef612fe70",
+   "sha256": "22cbd1beb33a420919cee1352666c404629b3f3882b8f7620dc24e787106dc25"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574117591_Raw_0.png": {
+   "size": 272574,
+   "md5": "e6f4e2b647c33ca8b1ddf0e98a70fc1d",
+   "sha256": "c5b0fa2483e48b7f421bdb5ca1650cecfc5b6115449285163d1d39eac940a5da"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574117609_Raw_0.png": {
+   "size": 277476,
+   "md5": "f65a112cef9553e4c508daed434e88c5",
+   "sha256": "dbeb2b2befc1ce256b006a72d0cef2e6c8af04cdb9385b02fe67092229a41d69"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574117627_Raw_0.png": {
+   "size": 277777,
+   "md5": "0a8df1301e7d50f911bfe4d20eddd2f4",
+   "sha256": "095c0afb91798742a98629e506ba4a04bb6669cf0c50f1d36a8032cf74bb2857"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574117647_Raw_0.png": {
+   "size": 256307,
+   "md5": "f8e0c7fbcce8f65457ddffff1193b9d3",
+   "sha256": "2c7174db13cfa1deeef3ee8052381e191b0a5db103d0bf26f6b0db36b99e1e96"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574117666_Raw_0.png": {
+   "size": 259839,
+   "md5": "86015d7ce291c1424a3049cc9e29196c",
+   "sha256": "ac2e1fed65d852dc04b990390991239e451061f5de8e9f78b67f91241a0b24a3"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574629378_Raw_0.png": {
+   "size": 275813,
+   "md5": "164eec9baf3c44beea347c7f8daf01be",
+   "sha256": "07fb850b7a82a840956830e2429bf950249e6bcbf8ae2370303af94575aaa55b"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574629397_Raw_0.png": {
+   "size": 272381,
+   "md5": "527b68e43513c2c3f59e3be984252a75",
+   "sha256": "276e5c57325e5f18642fc81386a52945262bf5c45b905d7c494bdcbf2853ba2a"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574629415_Raw_0.png": {
+   "size": 250801,
+   "md5": "0ae2883568e34ce3a69f79d19619be52",
+   "sha256": "82b60a2106fc6d04caa6272308806773f0876b8ce87bf559b4f21685bf2dfabd"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574629434_Raw_0.png": {
+   "size": 233865,
+   "md5": "266bbfb5ea097d5f2991fd1870f0772e",
+   "sha256": "6529c20a1f4485a39624ef4a5f852c77e36635c58eab1d898f8abd5794bcc486"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574629453_Raw_0.png": {
+   "size": 254760,
+   "md5": "6073eb19a01ac7d59fd60b57896df733",
+   "sha256": "140b8984f78f3e21dc8c5a2853942bea2122c95d5d4c9aeec573229e927dec35"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574629474_Raw_0.png": {
+   "size": 239057,
+   "md5": "2f4f06eff0f017ffcaa785d3099766c1",
+   "sha256": "9082af9610681ff894b20a645bec80b8d3cbf1c1f898964d3992364818faf1cb"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574629493_Raw_0.png": {
+   "size": 247317,
+   "md5": "d8fb04a64bac880f9c5da250c6908a60",
+   "sha256": "d7757dcf6c48b9d7a59e49769aeb70d98232f34ff440becc691b98faea3d8d9b"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574629512_Raw_0.png": {
+   "size": 304271,
+   "md5": "fa036e0a428b39f1a3aa1b0d2d9b0f59",
+   "sha256": "753f2c646d0c720125cd921fb470c1f9b2863456f1022eb875e59a35a825e14e"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574629533_Raw_0.png": {
+   "size": 291357,
+   "md5": "3331fee6038cb79cf83bbd325a104569",
+   "sha256": "831a767f9b8c0cda210bfa2832f3ab908fb8d0eac68f36b5537e94d4bf2b413e"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574629552_Raw_0.png": {
+   "size": 265649,
+   "md5": "1d06cd1cbd14af47dcfc0cf4ce69dd1a",
+   "sha256": "93d0a26a7c8713a6ad5a04cbabe2a15da796f6bc6a068b2ef3fd3285c29d3280"
+  },
+  "11_class_activity_data/77GHz/SStep/04180029_1574629570_Raw_0.png": {
+   "size": 259249,
+   "md5": "8ed1cb442b5fcb233c7770178de99b59",
+   "sha256": "4ed2375a6a9c7507bcffc1ba91a12c5fcaa3897e6677e4f1b33017b61377197f"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574196837_Raw_0.png": {
+   "size": 244589,
+   "md5": "b68de888351e887f6376b35c4c1823a6",
+   "sha256": "52abf746110a00475abd413ee4b8189266ed1eec92b19249c9fd05dc8ef28520"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574196864_Raw_0.png": {
+   "size": 245730,
+   "md5": "d930e1e352861c48ecebbf47d0f4bf9a",
+   "sha256": "1fd9b20f1043c4847c4ce15ca344ebd9268e585cff982f54f2d91879a8236a7e"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574196884_Raw_0.png": {
+   "size": 268714,
+   "md5": "da300dcbbed7aa45501e9cce91da65a4",
+   "sha256": "b8d02e233f1a270f2d8decdc0e9e8db0e5720f140333e3ec380e63299c8d547b"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574196905_Raw_0.png": {
+   "size": 275299,
+   "md5": "9320ebb922693e90640a456ebbdedc15",
+   "sha256": "46685abc9017645a402391083277bb9d70c546942b0a7e94f920b95ed465b71a"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574196927_Raw_0.png": {
+   "size": 273508,
+   "md5": "858caa1cbf8acbbc5e82bcab1b24977d",
+   "sha256": "bc3082a06936c6b90cbf29407ea6447897a28fbdbfc11d5ee5e89326275aef2b"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574196950_Raw_0.png": {
+   "size": 273153,
+   "md5": "3f1d86c76cb7c0d22fc8a6dea412e917",
+   "sha256": "bb1850763ec85e8c1810fe38defebebb6d5dfe0e822dcd3547f2dc936f2dce50"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574196968_Raw_0.png": {
+   "size": 254022,
+   "md5": "fef7c08fc923fe0183024db0f2e4f250",
+   "sha256": "633fd0e47d843440ae19ae6ca9dca5a6e18e63f6f17439556e26653016c42803"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574196992_Raw_0.png": {
+   "size": 264548,
+   "md5": "eb2c10a60cf4ccdeaca748427584acfb",
+   "sha256": "eef1ff2ebf0278f48b8196edceb8f93b12a7096bcb80156eb7c988cd57aca9ae"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574197013_Raw_0.png": {
+   "size": 263106,
+   "md5": "5c9d3b9dee00c2cbde36f9a34a2df6ec",
+   "sha256": "30e41ae213932eab26be14dc9b9b889d7f94feab30bb907210b50439d133296e"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574197034_Raw_0.png": {
+   "size": 241362,
+   "md5": "699d0b6a1af6f95f4ad88f72830e8584",
+   "sha256": "8a560f894887dcf4a0ae352eaeaafb0c6ac9f232ebbc6794c2bd065d3d0d6ae0"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574460138_Raw_0.png": {
+   "size": 242839,
+   "md5": "d1daf3c33d450eaedcc13a14cc7861a7",
+   "sha256": "82134501cdf72b124aa8a1e04952738e8d2a203486bcb4c1baa590a6c52e8b85"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574460157_Raw_0.png": {
+   "size": 237473,
+   "md5": "b55a13c81395b6a8defd6f1f0661858f",
+   "sha256": "354d9b9bdf75f56ddcafb751e70b4015e4d74208e6f6bff19c4dce40cfebfe33"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574460179_Raw_0.png": {
+   "size": 257802,
+   "md5": "477c80206c7591eefb3ee685876f1f17",
+   "sha256": "5e68480ba3bdd876a561cfb892bbfe56e93deb5f25b87c3cae7b8edd539669d1"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574460197_Raw_0.png": {
+   "size": 285070,
+   "md5": "20692f8633dddafb0f96dc55cc831795",
+   "sha256": "d435d90226623f5f8b4f5a1f63b50172d26565732e8715972f893489478a765a"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574460217_Raw_0.png": {
+   "size": 286182,
+   "md5": "4a1d190723c7381b452e5cbea703365d",
+   "sha256": "2383d83897e601771125ff5813ed45ef259111d2049d98dc2e649ea504c382d5"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574460235_Raw_0.png": {
+   "size": 295000,
+   "md5": "c0bf61240bff9b79c8b6a082e37f4449",
+   "sha256": "c08db75844de90a6076d7c9164235a7c79aa77c6518547649abc9def842958f2"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574460254_Raw_0.png": {
+   "size": 279326,
+   "md5": "c95e6374b5810302154d93009e9d963b",
+   "sha256": "8922fcc368498048033f1ee467511f4bec428d55a7ca1e5da53be5f22d185ef6"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574460271_Raw_0.png": {
+   "size": 262540,
+   "md5": "1bd7657fe58abd0a4044fe02999d975a",
+   "sha256": "bc4f05221b636be94b4c0f64694fbdcbac21f1a1c60e20a22a3ca6b2cb0f1ffa"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574460290_Raw_0.png": {
+   "size": 242151,
+   "md5": "ff3a4bb862e9c31f661f116f6cb837b0",
+   "sha256": "1db49058334e3293a7d8ac0f41d2a3f818cb2f95bc6c5a3a216f0f315cc075ff"
+  },
+  "11_class_activity_data/77GHz/SStep/04180030_1574460680_Raw_0.png": {
+   "size": 271363,
+   "md5": "01cf8428b1a71c3852a0f1749366cfe6",
+   "sha256": "536be3dfbc9b1c86aa535c2b59633fbdc6ecd2ee741bc7aa7c2e46c8ad7e5f84"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190010_1573840513_Raw_0.png": {
+   "size": 272533,
+   "md5": "c649dfc278e16af85dd9d2a86b79dcaa",
+   "sha256": "146bb812c777caab9a7dbdd232441914e050fc92a88e9d9bce0bfe7c377f7959"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190010_1573840533_Raw_0.png": {
+   "size": 276566,
+   "md5": "993bc7f054a930634a26d1b45d96c9b8",
+   "sha256": "0519228c8a0d50d8a7b256e846ffd4972a06d7413d563f0fe328aa7e0ad15539"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190010_1573840554_Raw_0.png": {
+   "size": 298318,
+   "md5": "e2b1b8bbf2895ffc9104aaa3fb2c6150",
+   "sha256": "3865ad63e7cd6af3d37bc04438fbabff396faf223b835c74430932c3116d4d93"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190010_1573840686_Raw_0.png": {
+   "size": 317743,
+   "md5": "3bc820633cb2c1a9cc41c68c76c57e46",
+   "sha256": "c5bbe2e4e9f9ecfa60263a224813ca7e1e5fd830e964b84179d1ec22d6761b19"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190010_1573840711_Raw_0.png": {
+   "size": 278768,
+   "md5": "4ff456352553c9390bff8196cc2ce9d2",
+   "sha256": "3b66e4d314b25ad047de108c7fb16b5a0997b7aaa5f2f3ab23b2d51f57f8464d"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190010_1573840734_Raw_0.png": {
+   "size": 304149,
+   "md5": "d261892c34f16499e7c50b80f1499aaf",
+   "sha256": "11b090016533d1b7a9a2046993cf5733e5dbf29805f31e0488f740b494db5f54"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190010_1573840759_Raw_0.png": {
+   "size": 295297,
+   "md5": "3124c6b9fa8b58ea76c5de8d74fe5b6a",
+   "sha256": "5ba2ff303c97c804eee682dbea3a2865321ce9480e714d079bc8476748af13ab"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190010_1573840804_Raw_0.png": {
+   "size": 296168,
+   "md5": "c2d52cc752ff900e4442e092a4968ca2",
+   "sha256": "b51edb052cce7d8d0d41de089aa41413b452d7649931d609b76349ebfcc4c45b"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190010_1573840826_Raw_0.png": {
+   "size": 282459,
+   "md5": "85b2633c274ed3b5a5db2542382b1ae2",
+   "sha256": "ddc9d4d626619a8c8a96eb7a80b1d3f251a714d3595677cd6134748d7540ce96"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190010_1573840846_Raw_0.png": {
+   "size": 301574,
+   "md5": "e89fbd3ed06f8b84b3d48f1f39f744ed",
+   "sha256": "463eff33b6fc93097aba1c71ba2cb8617e5da3969ed287dc63439693e86a8214"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190014_1574699279_Raw_0.png": {
+   "size": 301071,
+   "md5": "846f8ede7ed12a3ddac7e15f1881db0d",
+   "sha256": "df14181ed9d06c1fecf3ab7440dc3a83bc378d67e10f7a36ac774f7580bbb300"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190014_1574699303_Raw_0.png": {
+   "size": 285554,
+   "md5": "0cca9e6a08c4878729e0259e49b586ba",
+   "sha256": "f744f9fe6136a82e1d2c0293682b3592d276ec71363584de3014d806bdb87aff"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190014_1574699322_Raw_0.png": {
+   "size": 338835,
+   "md5": "5876caa74d86c77ebd25212492102cd0",
+   "sha256": "e140fd975d234ef99c8a5a39277b1cc20cd980bc7f0275a7c9a9b143f6538833"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190014_1574699342_Raw_0.png": {
+   "size": 317942,
+   "md5": "33f2a22b9211def99d64bafb5fb3faac",
+   "sha256": "7a9f48ff80988a8861067913100ddfb95f51d49c5ec52d82bda2bb5ae19b6106"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190014_1574699632_Raw_0.png": {
+   "size": 274529,
+   "md5": "4ed7146dd18f2585a9508f1f1bc7cf45",
+   "sha256": "b86405e7b229c8faa3a2f0758e85f03a597f52f8f61649223da334dd5316fe6e"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190014_1574699653_Raw_0.png": {
+   "size": 245506,
+   "md5": "6b3f77638cb3d954743de780e1d39715",
+   "sha256": "5964cbb2a407688a6a1c4958fe277ba9de2ec127a3f38775b8e62574ca152088"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190014_1574699672_Raw_0.png": {
+   "size": 278708,
+   "md5": "b5e7392f8a07abd53aa5c666f2ad6bff",
+   "sha256": "d356012de69e7a438318729d03057cc198cd48df07d1386d29352d4914b73805"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190014_1574699690_Raw_0.png": {
+   "size": 268194,
+   "md5": "08e833884e43f3b19536e8ececa1a084",
+   "sha256": "2eb9a9dfcf4c7d4306fa609a0816cdeb41ebd75fb90931c1e19b0bdd1068b61e"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190014_1574699712_Raw_0.png": {
+   "size": 273355,
+   "md5": "43dd889983a677374856499ab3d4a499",
+   "sha256": "7b52162afaf240a06b70115f04dbc6ae4fcef6a5a998975d6e683dfe90d6f451"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574117690_Raw_0.png": {
+   "size": 273523,
+   "md5": "b3608de60f1902d2c1ce22001ebce555",
+   "sha256": "97d2a4a1acf526ebdf9c98a02fc1443c93dd696fd5b2689515a41714320d5f99"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574117711_Raw_0.png": {
+   "size": 296445,
+   "md5": "8dbc435ab4423478e51d5904cdf3ecbe",
+   "sha256": "8829addb0c380583ed793ceafc98d52e3ee85b10a711f4f85b9284eb1e73ccf6"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574117729_Raw_0.png": {
+   "size": 293315,
+   "md5": "4876f1dd69a641ead411c69484a8f756",
+   "sha256": "faf9a9f592b89e25013a93c390869d0769a86fd093d4c9f485519415d98f65bf"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574117746_Raw_0.png": {
+   "size": 245689,
+   "md5": "b01625fe565a13cb2bde55881ecdcdd9",
+   "sha256": "e4520131ee602cd5ef77458937876a59eeee2dd1383bd342e738d71f51ef1c46"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574117765_Raw_0.png": {
+   "size": 288450,
+   "md5": "8e4e53c45b28084c99eb9fe6117df0ed",
+   "sha256": "d5a03ec3156544b8812888cc45c20751e0582072f76fb488507864e0da53d73f"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574117784_Raw_0.png": {
+   "size": 256836,
+   "md5": "68cdd04cb2e4b6f5306e177f8473631a",
+   "sha256": "56ac575103e79b46b486b9d83ccc474340f82a5d62f486dfc23780b8fdc20268"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574117803_Raw_0.png": {
+   "size": 245716,
+   "md5": "72e5c95b20280898b7bd8b1928a7fcb2",
+   "sha256": "ab0f5f5e944b6abb8f6d39d7c5d1ce36c4c9162af39a1b52e4165c9571984530"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574117823_Raw_0.png": {
+   "size": 264596,
+   "md5": "1eb9d6aabe5f9d89255f02465a4f5f6f",
+   "sha256": "2ae32a0c80566720345504b47c21254e26e663df95785325fe5e1882198bad6d"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574117842_Raw_0.png": {
+   "size": 283087,
+   "md5": "c251f7e028db81ef99756d88ff5345e9",
+   "sha256": "d6f5743f4ff395ff1e1d8309c9b4c209506f6833c55e1623a471c683038ffd6b"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574117862_Raw_0.png": {
+   "size": 315123,
+   "md5": "528dc14e168c8b973dc90a0a86d92d24",
+   "sha256": "3a0dbaf6c46cd9d56bdc1e2d0b50a448cf5ebd866f5729a616a7b50099738e9a"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574629610_Raw_0.png": {
+   "size": 287036,
+   "md5": "1072bbaeaa06379fdd7aa05d7d997733",
+   "sha256": "f7af4641d6442c56719ce394e06c3a04ec0a358f03defe58b0452222a1a38453"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574629628_Raw_0.png": {
+   "size": 305738,
+   "md5": "6c619e34da4a73f0ee531a8f39432368",
+   "sha256": "9f3cb232ad7eddb0979cf3908411aedd22704b908c31afe02312d2f06e538f21"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574629649_Raw_0.png": {
+   "size": 270774,
+   "md5": "0543d8c632ee85955e6bdefea9ff67ac",
+   "sha256": "83ec958c17221344e12a7c2f22b55233a61ef72cbd40c5c097dbc9c1b43f6b1d"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574629669_Raw_0.png": {
+   "size": 285156,
+   "md5": "12d50d59d219e059558293514b8e66bd",
+   "sha256": "2c68dc5ae706bba262f429eae64948ae8c04b82eb9ff4a85545716e0300db43d"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574629689_Raw_0.png": {
+   "size": 242747,
+   "md5": "267b547f68779d7ea725550829e10cf6",
+   "sha256": "e7051319bbe89048c3de79eadd8bf6af476c610a26f48d4c75264c90494bf184"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574629707_Raw_0.png": {
+   "size": 319441,
+   "md5": "5616ff45f2c054cca88c1fcb5249260c",
+   "sha256": "027c7b2e223544e5e73f41fb5da602ed0577da55c5959d4fe7bb570ec7c7ae7f"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574629725_Raw_0.png": {
+   "size": 303762,
+   "md5": "6c211d9d5e7984880e6e76f516adaec0",
+   "sha256": "18d408a0bf5523146453508eab3fd983651cca6734afcce6e38a7f485942e4b4"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574629742_Raw_0.png": {
+   "size": 341784,
+   "md5": "c49bff237146868cb9acc32ca80fcf6d",
+   "sha256": "b36ed7a971dbe7b7de4b22f3b34d5b60daf9c200b26a94e274f8565fdb947df2"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574629760_Raw_0.png": {
+   "size": 287185,
+   "md5": "8dc128a007006c863360164057b76656",
+   "sha256": "55f107b74fba4dd1d0745b61d16ad15e38fbabc2157932a33dc5888dd12077ed"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190029_1574629779_Raw_0.png": {
+   "size": 242458,
+   "md5": "ef9525d00f95e47996d5c0a56878bbe7",
+   "sha256": "b6df9e42718f7c9b9d6d557f299b4367b9ac83e2ea334b0f6fd0a03628e3eafb"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574197059_Raw_0.png": {
+   "size": 298325,
+   "md5": "2116f1c462bd6ac46b75553e900b33bb",
+   "sha256": "9c78fb2d2f2cec42ec5994e4f75f48412f3c3bdbafd78a6ce07bf550e776b6d6"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574197080_Raw_0.png": {
+   "size": 261527,
+   "md5": "9724a19dd8293a4ec9dba47414616cde",
+   "sha256": "8aaad141aacbb200f293cff10005ec838f9ec596414b15e19560dc461ba2823c"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574197099_Raw_0.png": {
+   "size": 268502,
+   "md5": "a11c1bfb094d5c2f7fe1dd84b6c40def",
+   "sha256": "b949c1e02be689491baf10d9cc72424214e258ae31cfc4a2731894b19fb610a5"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574197345_Raw_0.png": {
+   "size": 228843,
+   "md5": "62e7f567eb3863cbb8a9351fa6cecdc6",
+   "sha256": "b3932cfb535eceaa6f48dfa8b90fcf5cce0665f3f420d5cb5490f3b05812236d"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574197364_Raw_0.png": {
+   "size": 290184,
+   "md5": "3820d9e7126c989ab858144a8b063169",
+   "sha256": "7cbc72771fc4851eed560b1adbe30743a58792a7ccf5383c637900bf14a515b6"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574197385_Raw_0.png": {
+   "size": 321239,
+   "md5": "8c86743786018fdfc05e7850e8560949",
+   "sha256": "76a89deaa6390f5956b2e27f58115ac782bbbf84144ea776ed793d1a2be35526"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574197408_Raw_0.png": {
+   "size": 290256,
+   "md5": "b233b04bf2ce1fac30e454f4cf85b996",
+   "sha256": "d030a65d971d11f6d9c4d06ed207b83ee97e968c71716a8efc72d1d3ee702c5d"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574197430_Raw_0.png": {
+   "size": 260196,
+   "md5": "8e370602daf916f8b083724105f4de80",
+   "sha256": "984dcb7225473bbede129aecfda1503e3e090ec98092d9b94c1a7cbad234496c"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574197451_Raw_0.png": {
+   "size": 295327,
+   "md5": "d64c98255a50412020cd38dd63f08ae2",
+   "sha256": "cdfcced1aff0e0d88dad5759fac919458945ca7ccca6d49d1b2715c388e925b9"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574197473_Raw_0.png": {
+   "size": 282426,
+   "md5": "174e9e67677d5736b39e6a3fe6e92351",
+   "sha256": "6dc001b78dce34ae5fc933453d0ae93bf16d4077db64f3e6a13bd29061976f03"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574460704_Raw_0.png": {
+   "size": 284078,
+   "md5": "512086064c80cddbc22e8691318a3027",
+   "sha256": "6342a6dc8bddfb0471bfac557728365c400da326c614b87d81cd881dc09ee8a0"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574460722_Raw_0.png": {
+   "size": 310563,
+   "md5": "5ddf8c4aadd3d8c540e8bdcc88f4aa6c",
+   "sha256": "8471e66a1937831f7f57a02ec08f332373879e30cccbf9cdb5fcfb4f543013ae"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574460740_Raw_0.png": {
+   "size": 315525,
+   "md5": "3d026527a4e159b4c2f367def677b6e4",
+   "sha256": "8548d835ed8cc184f967da0c42138cd8a324131c07f1b8e073b0c3864b04d9a7"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574460758_Raw_0.png": {
+   "size": 340676,
+   "md5": "15ee9766a08f5a33f061d3cf0c3307f7",
+   "sha256": "4b1ff50204b92fb01e1500e8011484ade561d5275e1220ef92e56c750f80d75b"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574460776_Raw_0.png": {
+   "size": 296314,
+   "md5": "a237186e66610cd96790a0083320ff42",
+   "sha256": "2f16c45f23c12a0b03b1f1f1a392725f09da4aa94c794aeeccdf7ce14f54d1cb"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574460795_Raw_0.png": {
+   "size": 323841,
+   "md5": "30c6d9e43e428d36aeec913f87cb547e",
+   "sha256": "4bb6013f93585abb357008e97aecbdf908ee4d190c5866323248d9f5ae0a65af"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574460813_Raw_0.png": {
+   "size": 336793,
+   "md5": "309f4c3ed16ec270161c5af06dda8ad7",
+   "sha256": "16fd2b539e701e7500bd922aea32e7fe207458db87ae31eb56174fc624146173"
+  },
+  "11_class_activity_data/77GHz/Scissor/04190030_1574460830_Raw_0.png": {
+   "size": 324990,
+   "md5": "857489f6ca62ddbc02539dc2042fe7d1",
+   "sha256": "10e41cf717e2531061d5195590863cfa4c3401d78a02103177daaedb57a18c56"
+  },
+  "11_class_activity_data/77GHz/Sit/04090010_1573837974_Raw_0.png": {
+   "size": 209689,
+   "md5": "4829e83384fd7d13aa76a3c99b479f4d",
+   "sha256": "32364c57453d956c04fd0d4ba3aef826c6ec66b8be49fa7d4c096dc4b8564729"
+  },
+  "11_class_activity_data/77GHz/Sit/04090010_1573837993_Raw_0.png": {
+   "size": 253500,
+   "md5": "0b9ff3e79fd98f64d6f13f757ecaf451",
+   "sha256": "c221d06aab4a6d2939bbbbd5cfc10aa56d297094fcbeabeee9d85104cd58a7c0"
+  },
+  "11_class_activity_data/77GHz/Sit/04090010_1573838030_Raw_0.png": {
+   "size": 213891,
+   "md5": "e5d2ae814d88e47489a901ab8a4baa99",
+   "sha256": "439735aec94280859a9082c457bba22380deb5178b2bf736e500dd5ab2adc575"
+  },
+  "11_class_activity_data/77GHz/Sit/04090010_1573838066_Raw_0.png": {
+   "size": 251137,
+   "md5": "5217b3f6b7050a5d584493b8568b3cc6",
+   "sha256": "a06003e1e9506c8eda3e2680ab270b57af14ba282cd0ba8b61df48df760c05e2"
+  },
+  "11_class_activity_data/77GHz/Sit/04090010_1573838086_Raw_0.png": {
+   "size": 211162,
+   "md5": "d42a8939307ff0eedad24a815905ff73",
+   "sha256": "2856ba66fd2648f9de1d728e781b122dd5b5be6934ce92eb8a13ff216394d7d8"
+  },
+  "11_class_activity_data/77GHz/Sit/04090010_1573838127_Raw_0.png": {
+   "size": 237306,
+   "md5": "b3f37d30d1e211ece549016d9b09239e",
+   "sha256": "72c55e78d4d3b2eb09cc5730ade73ce3a8496343951c97ea6e9e67672d0972e0"
+  },
+  "11_class_activity_data/77GHz/Sit/04090010_1573838157_Raw_0.png": {
+   "size": 209321,
+   "md5": "b3d5f89ff6198e4b5e45a130dfb3a8d7",
+   "sha256": "43d8bad1eadd6bc16113dee6c782b26b2667d9aea465abd521ab83cd7fe81383"
+  },
+  "11_class_activity_data/77GHz/Sit/04090010_1573838182_Raw_0.png": {
+   "size": 214063,
+   "md5": "7612649e16a0814e63c533e0b931a0b1",
+   "sha256": "dbf70a21becebd67732b2e19c12f5462032d33bed8517635022c0269834d17be"
+  },
+  "11_class_activity_data/77GHz/Sit/04090010_1573838201_Raw_0.png": {
+   "size": 155199,
+   "md5": "5d81a4ba4fca0859014e0d008f994a19",
+   "sha256": "ad3f2af67fd2fd4af3089e32c29d71b0b15e70e2f52038fb86f2ec5145534b87"
+  },
+  "11_class_activity_data/77GHz/Sit/04090010_1573838334_Raw_0.png": {
+   "size": 212349,
+   "md5": "8488f3287e2df8422221d134949717ed",
+   "sha256": "688e85563225161bb7741fa50e6898f28561aeed802e1e5f08a29233b1f133da"
+  },
+  "11_class_activity_data/77GHz/Sit/04090014_1574696977_Raw_0.png": {
+   "size": 160921,
+   "md5": "23a06f534dd987e55ac7d31b82de7c72",
+   "sha256": "26bc60e91925eb173bd43edd42e17b11d3dee92846fad2a585af02967cea57e5"
+  },
+  "11_class_activity_data/77GHz/Sit/04090014_1574696998_Raw_0.png": {
+   "size": 131637,
+   "md5": "4107fe62b8bff9a6511aa8fd1f5a7118",
+   "sha256": "86de8d337cbda303c618de289bb02bc12ba0feb61baaecc334da6790a0c9ccea"
+  },
+  "11_class_activity_data/77GHz/Sit/04090014_1574697018_Raw_0.png": {
+   "size": 129462,
+   "md5": "7782502aacd7a103b422bbb2de23abd7",
+   "sha256": "9c9e605eee597182ee0bd0c97895bbee6d0f0cf35f37e6fab1d02f3326288dc0"
+  },
+  "11_class_activity_data/77GHz/Sit/04090014_1574697038_Raw_0.png": {
+   "size": 129939,
+   "md5": "ad5a65e85585d61dd2da75434f6bd369",
+   "sha256": "59d0545fbd69b44f77846ec78502cf59a9dd9b0534d67e3ec1c84327282d05d5"
+  },
+  "11_class_activity_data/77GHz/Sit/04090014_1574697897_Raw_0.png": {
+   "size": 157902,
+   "md5": "2dfd96e6c2154d307f56a3bd2f2cbc60",
+   "sha256": "4f2369193a877cda6e87217cfa8727aeec778ba998a1f8c3e9450a9d9bf73e14"
+  },
+  "11_class_activity_data/77GHz/Sit/04090014_1574697917_Raw_0.png": {
+   "size": 140506,
+   "md5": "e9d058f47df7ee00061a95e6664bb05d",
+   "sha256": "d2f40257451831234bf9bd259d8e8438b49a7b87c74fc24b9f5007fc7e64ab05"
+  },
+  "11_class_activity_data/77GHz/Sit/04090014_1574697936_Raw_0.png": {
+   "size": 153044,
+   "md5": "c0feb333359f945fe0c6f98615a55060",
+   "sha256": "be88ad8183b6336017dd95284e32e2447bd4a694bbc0c0c44c90554121f06a1f"
+  },
+  "11_class_activity_data/77GHz/Sit/04090014_1574697955_Raw_0.png": {
+   "size": 138089,
+   "md5": "4fcd35957991e1efdb85882cbc64bf22",
+   "sha256": "3cdf2e6a230a624476df7c6835481bc259a688f36762b4ece3febf9c87b3e29f"
+  },
+  "11_class_activity_data/77GHz/Sit/04090014_1574697974_Raw_0.png": {
+   "size": 156454,
+   "md5": "311a2fb2d531996cd17bf9c95cd6c978",
+   "sha256": "59c97370b10dd5339b88c7f934f2512f4fe4c26fcee8d804f79e316cfe83fa76"
+  },
+  "11_class_activity_data/77GHz/Sit/04090014_1574697993_Raw_0.png": {
+   "size": 145056,
+   "md5": "eead076f07f361c6ca43fb95fdb14cb8",
+   "sha256": "5cdf9685b41e014c60ff46ba1ee1a67afd0d755c5199e8eeb235fdb19844ce82"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574115666_Raw_0.png": {
+   "size": 217672,
+   "md5": "667da55db855796a74f0c112aa12228a",
+   "sha256": "f60b742044dd191e3f3773cd166b3e4daf720e4119ca38968fcbf299a758388f"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574115686_Raw_0.png": {
+   "size": 223650,
+   "md5": "27140b45fab2f2e62379ba07e525c9d3",
+   "sha256": "07de224d64a8cafdf26c75dce4a164284565b3c85f5f71bc999d1d81eb79ee98"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574115706_Raw_0.png": {
+   "size": 170487,
+   "md5": "05408e45930ac4ef0a68bfc78036b3cd",
+   "sha256": "f162306c328db550ed566bc9ab5458120f52072d36bc344704d72da36906058a"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574115726_Raw_0.png": {
+   "size": 161244,
+   "md5": "2a1c312c8152445bcd708725c6bcc4da",
+   "sha256": "43b146803a24f00b7168a6cdc0ada03d2e88eab3ef86988617b5305ae689c3e2"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574115745_Raw_0.png": {
+   "size": 184042,
+   "md5": "7ad080df7db3cc0efca06699953188e6",
+   "sha256": "e3dd113c7290a7c8cea55574a25ed80e5674c49bad6e37e8fed0c0341835c37d"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574115764_Raw_0.png": {
+   "size": 156198,
+   "md5": "a1fe9e0c6288ec42fabca0f84e3f349f",
+   "sha256": "aa2c7c2ba53c4293ac05c526c53d053cae2ea5615ecde30aef91ada319513c86"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574115784_Raw_0.png": {
+   "size": 141837,
+   "md5": "30c491227e2b97f18f0eae3b8be81811",
+   "sha256": "a73814a2fafde7425f3a4a176447960c9f750c0dfd7f9fac2be9e1b06324991b"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574115803_Raw_0.png": {
+   "size": 203812,
+   "md5": "3b0ddd37d9e025bb823c4b6fc272f1be",
+   "sha256": "cff98f3b3960f1edf26b4a971a668a548ccca91f27366afe0bf939fef3840884"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574115823_Raw_0.png": {
+   "size": 189404,
+   "md5": "0dc1ffd281531c8bf75d370b31ce26d6",
+   "sha256": "b6eb149b2236cb7a1b1647e794e101c61aa5ce2d6a9e2ee609959d9f210c52bf"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574115842_Raw_0.png": {
+   "size": 173781,
+   "md5": "d4341cd9ed2bae5d0f8ebce4b677bc40",
+   "sha256": "6c2ebf7407af6476f3d2303c2ef4101855988283bc126622e3165102a9c5ebb9"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574628100_Raw_0.png": {
+   "size": 185285,
+   "md5": "73c42654c8263b7a5d74797529c2b9a3",
+   "sha256": "17a45dfbbc16a192d08c30fdd24cdfd2e3361548e08a51047878568de99c05ab"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574628120_Raw_0.png": {
+   "size": 147772,
+   "md5": "7ffb69bcdf83d98c7ad0565af29cbac9",
+   "sha256": "2ba7f0f68ff644721752aa61fb7cd8b5d5800a37e48a850cf4d829132e611d20"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574628141_Raw_0.png": {
+   "size": 125442,
+   "md5": "a1e2ddbfadd55905c27004f476f15a00",
+   "sha256": "c31204cbbbe499b34b28c4cdaa2344971a325a61ac005b1c76ddf3af842d4e2f"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574628160_Raw_0.png": {
+   "size": 144250,
+   "md5": "42adc40cd2a665dd8a24b9a4b9309d1a",
+   "sha256": "65588a768cc8af21592001fdf917fb230b8e5f2d0ec8ebe9102fe572ee1632f0"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574628180_Raw_0.png": {
+   "size": 164447,
+   "md5": "42913b80e25cf6e2e7993e45fd077d32",
+   "sha256": "40375cb06654f6ab7e2c089642941b03a1f0fdae29854c858fa1fd7425f1f283"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574628246_Raw_0.png": {
+   "size": 154038,
+   "md5": "bc7e9e3636bf0d217e666c07b18403ad",
+   "sha256": "15a5da67a903dbc505d985619e95f3e92545160cfce8158d67263002417c0b79"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574628309_Raw_0.png": {
+   "size": 151067,
+   "md5": "9366788bc7f002028675c346cd569128",
+   "sha256": "e9cb342fa66d438dad5540498aef6344e667db97571a28c0dd9c59b40bee36ff"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574628343_Raw_0.png": {
+   "size": 160414,
+   "md5": "74a766a48f98defa3ad25566c055c284",
+   "sha256": "bf893dc98c644570c818a04065a39e9fc972f235a668c594f1b6035bed30d8a3"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574628440_Raw_0.png": {
+   "size": 157250,
+   "md5": "3ac8d03072cb58f8d0122f61743e88ed",
+   "sha256": "7ba11c2d8546bbc25c3bdab17fa416131deb5b78b2db25707f9c9eb447ca7e8f"
+  },
+  "11_class_activity_data/77GHz/Sit/04090029_1574628461_Raw_0.png": {
+   "size": 139227,
+   "md5": "8d5462c6c490d94b2a5f10307b2172b2",
+   "sha256": "6116821de64b4913ec7dbd2f7467cb0be8a3bfb19a27cb1004d5ec87764de71d"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574195230_Raw_0.png": {
+   "size": 168530,
+   "md5": "68217d3d7a03827772b3d2c69ca9239a",
+   "sha256": "51da1af703d655ef15774db4869432841aa2b7d780bf025f1a92b8c84cfc4d89"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574195254_Raw_0.png": {
+   "size": 156270,
+   "md5": "7f4ee2a66f4751c2bc714f4c3c3fb3cc",
+   "sha256": "ff92024553474fb2abdcaea63fb6d7883462f2d85126b1b08fc22fe7eb41a236"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574195274_Raw_0.png": {
+   "size": 154075,
+   "md5": "122b5cd04a5979999f0f351fd6342b43",
+   "sha256": "a6d9dccaf13ff9908ad2bd636c4c4c944f48e51b743bb9359e850d53578307c5"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574195293_Raw_0.png": {
+   "size": 129056,
+   "md5": "6fb0adeef8b63a2cffd18e715090ae77",
+   "sha256": "d9857122c11b9449b3be1800017bcff8645f84ebde4985206034174b18731d69"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574195313_Raw_0.png": {
+   "size": 150047,
+   "md5": "d3505a55e8998a1e21d0e340e4bf1be3",
+   "sha256": "332d67c3d541d9af140ba1b59f34612c1aa769fb2f4417aecd4632d505e672f3"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574195332_Raw_0.png": {
+   "size": 168572,
+   "md5": "07eee7afe0a94d9996461e2d1da299f8",
+   "sha256": "5968a8ca4e9daea809dc5d01f3097e12d1f96a613795417d73ddb81f2c75d040"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574195351_Raw_0.png": {
+   "size": 178036,
+   "md5": "0d79e6da453b6a022f39ab280197d5c1",
+   "sha256": "f67ba8d1bebfb1ff766382c557bff7dffbf3a9bb5af5dfe9ebb8a9dc70623210"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574195371_Raw_0.png": {
+   "size": 170994,
+   "md5": "654f36a2cca78e7fdb468854b8d8d6c7",
+   "sha256": "84ae70c128c0c5be10e8aa9d7660c8d10f88a052923c17379807546bcc6150ee"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574195391_Raw_0.png": {
+   "size": 158883,
+   "md5": "f661144c70a325c443da42ddd99c0c3d",
+   "sha256": "e0a4edf24fea7d57e64e0023950c03db5dce8d6cfd56b8082b337e9a6b97cb51"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574458188_Raw_0.png": {
+   "size": 150285,
+   "md5": "85e515e3eb8fc547a73f671dceea61f2",
+   "sha256": "56f2a7678fe132321095fccac9ffdb8f73f0ff3180d4fefa0d7e1a557f1ef591"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574458207_Raw_0.png": {
+   "size": 163762,
+   "md5": "21b83d31f363859ade02e77fc527e70b",
+   "sha256": "45a7d49c493d5a0f887a5d13a2ed4c7a26a68b48cb537ca08a3cf43cce71ea31"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574458226_Raw_0.png": {
+   "size": 155183,
+   "md5": "fbe95d904b3c24017d467c35354127d8",
+   "sha256": "92bd5476a9abb15a6bc692a1350326b8085f709a92228cadca05dcc567c28acc"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574458245_Raw_0.png": {
+   "size": 158977,
+   "md5": "95fec746c2550b97f481719ac2e9e9fc",
+   "sha256": "929b1a4d663ee0a9a765b504fc5d976998f802b7f319b337b3c08eed54bbc61c"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574458265_Raw_0.png": {
+   "size": 147033,
+   "md5": "01dd7ab8a7620eb7d8398ddf52614f32",
+   "sha256": "f5e932ed97c50d345e6c970fe52dccf6b8ebb890cd0bbb6284f1cf99da86dfe1"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574458283_Raw_0.png": {
+   "size": 174519,
+   "md5": "5251c45aa459696b710e2bfa581a5e3a",
+   "sha256": "c2c5ca7174fab074d193cfbc8de45f3f305f3863496c0c6b87daff83b6df69ac"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574458785_Raw_0.png": {
+   "size": 103455,
+   "md5": "7a0af9e524e41d2fb26fd4e6acea24e0",
+   "sha256": "e01d06d0b9d3f3e385c074db41a6155ae65c581a2529eb6f13a916348783a13b"
+  },
+  "11_class_activity_data/77GHz/Sit/04090030_1574458803_Raw_0.png": {
+   "size": 146087,
+   "md5": "555d9bacc6913a9f8e72088c3b5f278a",
+   "sha256": "acdc8a64ce94bfe8ce8bbe83b25ebeb3d0442bee64d4a7223519865b62514505"
+  },
+  "11_class_activity_data/77GHz/Toes/04150029_1574116516_Raw_0.png": {
+   "size": 291442,
+   "md5": "91574d1653da3955ef568ffc93678127",
+   "sha256": "67eb84974a688c8ecd47d54400d00b0b51588d82603c7b2edf3d186fb7a35d62"
+  },
+  "11_class_activity_data/77GHz/Toes/04150029_1574116537_Raw_0.png": {
+   "size": 250785,
+   "md5": "b7c5d9da19c679a36b8fe3e27d89e3ca",
+   "sha256": "55a9a1af798418552c1107e962ca36df18fa8fc54be40a974902bbc48e09fcd4"
+  },
+  "11_class_activity_data/77GHz/Toes/04150029_1574116554_Raw_0.png": {
+   "size": 287274,
+   "md5": "2e58b1657ad2fc02dd74a24e499f9e92",
+   "sha256": "8957729247d96deeb11e3db2d1f3f9fcfdf601e8ade4595c7d0d243feea87604"
+  },
+  "11_class_activity_data/77GHz/Toes/04150029_1574116574_Raw_0.png": {
+   "size": 268442,
+   "md5": "4fb2fad1a8eebb89d22fcb9eb17ccc03",
+   "sha256": "858444968cf3675f1b7a30e2c310fb29d61848e1a951d7716bca028a1c4a36b2"
+  },
+  "11_class_activity_data/77GHz/Toes/04150029_1574116594_Raw_0.png": {
+   "size": 281739,
+   "md5": "5b893aa6134c43f312df401d063c8ba8",
+   "sha256": "be21d83ab6022cce47597de8ca231ce360b2608898f9e7975fce414886fff422"
+  },
+  "11_class_activity_data/77GHz/Toes/04150029_1574116614_Raw_0.png": {
+   "size": 305611,
+   "md5": "4695eeffab8282a10d23e930b303bb64",
+   "sha256": "800c75b88ead34887df94313c0e7900b336d1b77cc869696e599033df41b946b"
+  },
+  "11_class_activity_data/77GHz/Toes/04150029_1574116634_Raw_0.png": {
+   "size": 278466,
+   "md5": "c843fc355a1f56e9b70b00e08ac9260c",
+   "sha256": "951eb681b9eb10c07c0a66265f55b3d36a41d00c9d4e77209496bc7a650f872e"
+  },
+  "11_class_activity_data/77GHz/Toes/04150029_1574116654_Raw_0.png": {
+   "size": 225540,
+   "md5": "35f3c655ec97b968b497c0c908aa2731",
+   "sha256": "94779506ba30e4ac0886ab80e01d8df01365e25e7e88abb911e27e26c4e9b87a"
+  },
+  "11_class_activity_data/77GHz/Toes/04150029_1574116673_Raw_0.png": {
+   "size": 284046,
+   "md5": "ca0d60a37204496a9a0174fea73d63a9",
+   "sha256": "c9200af0bc8f8ec027e5b926e8118c0dd6c97ab078e29b7bfc2cce2444b0f0b9"
+  },
+  "11_class_activity_data/77GHz/Toes/04150029_1574116694_Raw_0.png": {
+   "size": 284373,
+   "md5": "6e0dbd1fc7043129e8d0469afa4c0301",
+   "sha256": "c4b6792d29039d1250462bf5d61f6a573674ab7f787d695c3eec783f85676af1"
+  },
+  "11_class_activity_data/77GHz/Toes/04160010_1573839138_Raw_0.png": {
+   "size": 334200,
+   "md5": "a99b21029fefdb332516395940becf22",
+   "sha256": "8a9dd51797f3efda0d496e17bcfaa18573ee4fe7c4755b17ec2572017378f533"
+  },
+  "11_class_activity_data/77GHz/Toes/04160010_1573839168_Raw_0.png": {
+   "size": 286660,
+   "md5": "61ef8a8e696238a1d53c9ed6b1a1f54c",
+   "sha256": "db6d79fd2b0c551966a74468e62efec3c5f64e8e03665905a5131712b7caba8e"
+  },
+  "11_class_activity_data/77GHz/Toes/04160010_1573839195_Raw_0.png": {
+   "size": 311831,
+   "md5": "56f9a22c97772f5d20b3ea7acfbfc389",
+   "sha256": "9af81e4591728463c5711756a76c789c2dbf66e206c8f974ceacd3a8a4bfa741"
+  },
+  "11_class_activity_data/77GHz/Toes/04160010_1573839227_Raw_0.png": {
+   "size": 262314,
+   "md5": "d7e6ecd349e1e3458cd9824a68089b0a",
+   "sha256": "b732e40113857148150ba73658d6fb256f6e4acd68f7a62da2231c524c6991cd"
+  },
+  "11_class_activity_data/77GHz/Toes/04160010_1573839260_Raw_0.png": {
+   "size": 327907,
+   "md5": "51ec00abb82565ea375491e775c8f54f",
+   "sha256": "15856b71d4c3165f8b0f4539f897651e77dda04d3ab1df2a444ea5a33181590b"
+  },
+  "11_class_activity_data/77GHz/Toes/04160010_1573839279_Raw_0.png": {
+   "size": 284391,
+   "md5": "1d42dc7d57f5ab4cbe7b585e92aa1c81",
+   "sha256": "43e3f5dfaa551e595f94ad2653d28d798aa038402db8d5a9e082589feed8fbc1"
+  },
+  "11_class_activity_data/77GHz/Toes/04160010_1573839298_Raw_0.png": {
+   "size": 257221,
+   "md5": "4916c73b03f02f076ecddcaff8b5d81f",
+   "sha256": "78c281b0af7ff4d2365acf46942cf471e64635b87bdf2882db09281b650af9aa"
+  },
+  "11_class_activity_data/77GHz/Toes/04160010_1573839319_Raw_0.png": {
+   "size": 221479,
+   "md5": "7a09d272f26ccd14e42eab90e9809e4a",
+   "sha256": "1ddcd2b84507338121facf18b1b1251670ff4789ede98d59b087d36dbfdcc945"
+  },
+  "11_class_activity_data/77GHz/Toes/04160010_1573839338_Raw_0.png": {
+   "size": 289644,
+   "md5": "ba83644b141d4f172fbfa8eaa0218a1b",
+   "sha256": "be377f51c6a0db9313ca887085479db6fd6636a43406acb70ea1bfb172badae3"
+  },
+  "11_class_activity_data/77GHz/Toes/04160010_1573839358_Raw_0.png": {
+   "size": 255633,
+   "md5": "afcf5514f48a68b291107d84a06968e7",
+   "sha256": "5f6791c237edc537f07be345f27607726daf0374577ebf8bb9769576f9c1272e"
+  },
+  "11_class_activity_data/77GHz/Toes/04160010_1573839379_Raw_0.png": {
+   "size": 229848,
+   "md5": "e32d34866555b1d62b232e7cabd84c16",
+   "sha256": "b26c4b11c1e6cfd1cf3b6139fff69f4d6f3419b1aa15dbb4adb6d3ddbf93c4fd"
+  },
+  "11_class_activity_data/77GHz/Toes/04160014_1574698531_Raw_0.png": {
+   "size": 283442,
+   "md5": "fb6ab26a56800b961921b994f3f31c6d",
+   "sha256": "ce45a5674281fe255048d05fdade70c7a169d125b4dd19e844c16ab22ec8a540"
+  },
+  "11_class_activity_data/77GHz/Toes/04160014_1574698555_Raw_0.png": {
+   "size": 260635,
+   "md5": "141e8d1c4c52fddb84143b3087066722",
+   "sha256": "26510571a1fd3333dc051d5b1e85ed237ea88677090fe31eb0a3304a68627a21"
+  },
+  "11_class_activity_data/77GHz/Toes/04160014_1574698576_Raw_0.png": {
+   "size": 230602,
+   "md5": "241603d2cf4d63bae661547f651b00f7",
+   "sha256": "dee2bb645fb56b0ac335c212990c04b8fa41a9a04d2b9deeb2dd5efebbddb82b"
+  },
+  "11_class_activity_data/77GHz/Toes/04160014_1574698597_Raw_0.png": {
+   "size": 225977,
+   "md5": "32215c0e338851a21fabb02c480fc2e7",
+   "sha256": "5858d425f5c2756ba8b9152acfe38b9a7897a7ef53dc28b3dd129ee73cda822d"
+  },
+  "11_class_activity_data/77GHz/Toes/04160014_1574698617_Raw_0.png": {
+   "size": 274341,
+   "md5": "e9180ba62afccd5734ee1e37150608ae",
+   "sha256": "bbc7eed36b7f389bacc7d01370165e308d0369a21f6051657d7a11262e3698ab"
+  },
+  "11_class_activity_data/77GHz/Toes/04160014_1574698638_Raw_0.png": {
+   "size": 265343,
+   "md5": "ca8e839dfcc362844941f75e4863990d",
+   "sha256": "e94b1c0e9d123755a033ef01ead114cb9c552780eafa075d1c4cca2946eee5bb"
+  },
+  "11_class_activity_data/77GHz/Toes/04160014_1574698659_Raw_0.png": {
+   "size": 269159,
+   "md5": "14f96ecc37343764be9c5882f333b74a",
+   "sha256": "912bbe0f2c622c4bf345dfcf6f2840013b2cda88a4ab37a53eb96e5f8079ba63"
+  },
+  "11_class_activity_data/77GHz/Toes/04160029_1574628954_Raw_0.png": {
+   "size": 285386,
+   "md5": "1907baca89b515b115bcd08fd43c7c1f",
+   "sha256": "c5ebbff48889645f7dd312be65a35ca16355a9fd605498cb682c0331d989762e"
+  },
+  "11_class_activity_data/77GHz/Toes/04160029_1574628973_Raw_0.png": {
+   "size": 297333,
+   "md5": "96e6c46869b7a602431de81287fbd586",
+   "sha256": "362a1d15c14f70d6c3f3fced9f7c741e76e1e6cdec21b0a12360cb364230b3f2"
+  },
+  "11_class_activity_data/77GHz/Toes/04160029_1574628992_Raw_0.png": {
+   "size": 290635,
+   "md5": "3f6f76a83a461f61a2ea63f3ac869fe7",
+   "sha256": "e914f21ff64f003ea164615329f0fae4506c98a888f65c85ad8f5aae115249b8"
+  },
+  "11_class_activity_data/77GHz/Toes/04160029_1574629010_Raw_0.png": {
+   "size": 317655,
+   "md5": "49b588849f2fa6c7d2bad342332a5b26",
+   "sha256": "e542ba2e7358eeb00218cb869515239b737221f6d27ad96776ee0867c8c023bf"
+  },
+  "11_class_activity_data/77GHz/Toes/04160029_1574629029_Raw_0.png": {
+   "size": 271310,
+   "md5": "0ccf7d33f9a9d9330b20c8bfd3df6dc9",
+   "sha256": "8023af2e63a6e06645a7c2142c9cb46709df456bc7dbea91d62feacd3817e022"
+  },
+  "11_class_activity_data/77GHz/Toes/04160029_1574629048_Raw_0.png": {
+   "size": 301766,
+   "md5": "ad8ab727de2a6feb74fcb8ca99a5a130",
+   "sha256": "fca14cd36e0c7af2f1f770049235345e4954a9fa73c54142c577c4e6ea8178b3"
+  },
+  "11_class_activity_data/77GHz/Toes/04160029_1574629067_Raw_0.png": {
+   "size": 283232,
+   "md5": "56c261d9b88018a25702926840c36217",
+   "sha256": "ed7aaeeafb455a4aa6e7bb07571f34ad4a7ca502e90b13d1996e2d4a843da12b"
+  },
+  "11_class_activity_data/77GHz/Toes/04160029_1574629087_Raw_0.png": {
+   "size": 275299,
+   "md5": "be68ab627f9ab08da446aa8934d22991",
+   "sha256": "db274a2a12c69c6bed8a70931cf99aa6dc99746127b43a59b273b140f216c1f8"
+  },
+  "11_class_activity_data/77GHz/Toes/04160029_1574629105_Raw_0.png": {
+   "size": 306462,
+   "md5": "1fcd424d0691021e8a523f0aaba1582f",
+   "sha256": "9f8ea4539c83e4a818b545c786f5ef7cbbc3cbd6a64a3840e2195304b1dc91aa"
+  },
+  "11_class_activity_data/77GHz/Toes/04160029_1574629137_Raw_0.png": {
+   "size": 284482,
+   "md5": "a69029d7aaae1735832c43a594f65cde",
+   "sha256": "815809b9776c4457e54063ae83ed84835f740cafca3324c1fd98fc19b271441a"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574196386_Raw_0.png": {
+   "size": 250034,
+   "md5": "7ea83e0c8dde7fb91a010951d9804554",
+   "sha256": "97c3bcc10df85093864009c83b32ca8538515fbf3e08c3b0e749d94e0d4a30e5"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574196407_Raw_0.png": {
+   "size": 220950,
+   "md5": "53970d6424886767cb07bb37a12e36d7",
+   "sha256": "6579574196374f1925bae691250c20093fe3209e3bffdfd12c7d74a3b926fa8b"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574196432_Raw_0.png": {
+   "size": 231453,
+   "md5": "f2b4503f9e8b736f2d7759653549e3d8",
+   "sha256": "17284716efa3337d4da310fe2a5bea35ea430c6a2cda0a066e19043059e9df31"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574196452_Raw_0.png": {
+   "size": 240450,
+   "md5": "809a80632b7b448446b2c15ccd97eb7e",
+   "sha256": "854aeda3cc929eea904b5c7bc77c52cbc997d52998be0c955f6946feabd20349"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574196472_Raw_0.png": {
+   "size": 230875,
+   "md5": "b260fa161cb46d53054572a6cdb88d5c",
+   "sha256": "bd141145a7326413d3ecf4504d7676063ee3e45a3562378482df09137d926e1f"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574196492_Raw_0.png": {
+   "size": 268541,
+   "md5": "a9d5f453e2a4e18b91979cf6d89ade5e",
+   "sha256": "5473f701f8761754337cdfd0954dd4d3acdb1b9cc7554a991903f3af6ea45b98"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574196510_Raw_0.png": {
+   "size": 246564,
+   "md5": "3436749526954291e6791a1a23d317c4",
+   "sha256": "e119e7d1af3ab66f68f7a97da1159ede86ed01e413bdfaf33ca6fe1615d4326c"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574196530_Raw_0.png": {
+   "size": 215811,
+   "md5": "aec6515796cfb4c93121221138edc026",
+   "sha256": "eb13d9ee01ac4e855e44a30d706a48bf5535bf8c662e0f4ea653ddee66ea8535"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574196549_Raw_0.png": {
+   "size": 267240,
+   "md5": "f84934af0940572d61d69f98fb2e1af6",
+   "sha256": "036b43643047000622a443402b5583cda3607a7b5aa8ca64fdf698d8462e08a8"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574196569_Raw_0.png": {
+   "size": 262412,
+   "md5": "de851f117e3ff2f66ca09628a7ba24f1",
+   "sha256": "f39d34c3674aaf497097eb7e9ebf69bfde66383211c27481370b39722f64dd25"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574459307_Raw_0.png": {
+   "size": 223605,
+   "md5": "3f41d59982b72c9701dd373b50accaef",
+   "sha256": "c07da2939f185e04e56db0e2836f76204fa1b80c8111d454d1969d540e42d5c9"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574459325_Raw_0.png": {
+   "size": 254562,
+   "md5": "2bd4bb9b8e826c523b424953c8cd9fa8",
+   "sha256": "cf636f9c7cc29d7bf2cd8947f9e2630bc2826de4b1ab637bba54d6fa9a96c5dc"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574459344_Raw_0.png": {
+   "size": 236974,
+   "md5": "92352f43d2647c2283b139f935df296c",
+   "sha256": "f1b1ac83073d8a685859916d99bb272e4ed0fe70afba3d5fe51db564a401ccd2"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574459362_Raw_0.png": {
+   "size": 251421,
+   "md5": "cd1563790ca7fdc06e12ee576e3e38f8",
+   "sha256": "4bc7b96f43605f67dcb67ac2b98c5482b825d8d05c1bfd1d2786dd99fc91b630"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574459380_Raw_0.png": {
+   "size": 208352,
+   "md5": "39d5bffda503f09ce7fa458bed8c8921",
+   "sha256": "9f75d0417a9969cde887a418e472a1e08b4600d54867708ca0bbaea075a2df14"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574459399_Raw_0.png": {
+   "size": 267254,
+   "md5": "4b29552f8821d0dd52aafd5fae3226ea",
+   "sha256": "0191682201fcd5ad0554bf0d27bea49287ecd9f802879eff26d5478a627712e5"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574459417_Raw_0.png": {
+   "size": 275550,
+   "md5": "044762e9cbaf845fc10aaa46fc6f0b97",
+   "sha256": "c114859958d783bf68ecc2fbcd77917b2278fded9f45a8bb61139b3776bb5900"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574459436_Raw_0.png": {
+   "size": 247006,
+   "md5": "11f8baf1b0a8bcf7b77e041ba6bd0121",
+   "sha256": "4b3e30fb3ec5548505399428dfae681248fe9697f75ea2a191f31f45f95b34e0"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574459454_Raw_0.png": {
+   "size": 232154,
+   "md5": "9f2733b3d941597a6c58e9ac764cf19d",
+   "sha256": "0284a893bbf727ff35f173670e56fa780fb343e9a4a4baf15f14861570d5d21d"
+  },
+  "11_class_activity_data/77GHz/Toes/04160030_1574459473_Raw_0.png": {
+   "size": 271233,
+   "md5": "f1ba6ed42aec7c8e0f0605c4f3591659",
+   "sha256": "931eb6b3f11c781c1842ef404eb42aebf6ea53abf5685b76c6f25483ff5dd50c"
+  },
+  "11_class_activity_data/77GHz/Towards/04000000_1574696114_Raw_0.png": {
+   "size": 215213,
+   "md5": "421b9b18fab4405f4f32d69e651900d4",
+   "sha256": "fd3a8ee08444bf25cef135280cb6f52d0b11fbf2287c5c0055705989f5600258"
+  },
+  "11_class_activity_data/77GHz/Towards/04000000_1574696136_Raw_0.png": {
+   "size": 232756,
+   "md5": "fbcf89e8541d763cc8d04f60c30234bc",
+   "sha256": "3f6d355fdb339aeb96db39b50ce9025f749dc43ff0f836071a9c61dcfbff2b26"
+  },
+  "11_class_activity_data/77GHz/Towards/04000000_1574696159_Raw_0.png": {
+   "size": 223261,
+   "md5": "e2499c91ea4e6ec6f9465709bfb89e98",
+   "sha256": "ca1ce3ced7cbb0ca1ca460cee9156c6052ae21a0ac6eb2de863a7f1a849ea5d5"
+  },
+  "11_class_activity_data/77GHz/Towards/04000000_1574696180_Raw_0.png": {
+   "size": 229831,
+   "md5": "5f05432c2c0a0bb6f6f079c2b10b24e8",
+   "sha256": "5fe40cfc6a374c7e60c8e8d0ebae2039b221608165a64ea0309f594b88585f70"
+  },
+  "11_class_activity_data/77GHz/Towards/04000000_1574696201_Raw_0.png": {
+   "size": 212097,
+   "md5": "7e0bb78b4712abc06c87a87cc3649c59",
+   "sha256": "1bb4908266d631c736455270368fe904036e46e160cdde6fc6418a068e9b091a"
+  },
+  "11_class_activity_data/77GHz/Towards/04000000_1574696222_Raw_0.png": {
+   "size": 224032,
+   "md5": "c58d13e8ea19ae6dd3e3b563f06d82df",
+   "sha256": "4b144261da22b0d0bf4c9d20f92e6a362aef27a46916754c7450ddb3139ac487"
+  },
+  "11_class_activity_data/77GHz/Towards/04000000_1574696243_Raw_0.png": {
+   "size": 240743,
+   "md5": "3236d9c809b8562ac19da69eb86d16eb",
+   "sha256": "3d51680ab742d818c2d7396cd07b993fce5ce26bb7e86041f0fa13aea50ccb75"
+  },
+  "11_class_activity_data/77GHz/Towards/04000000_1574696261_Raw_0.png": {
+   "size": 211165,
+   "md5": "9a1fd4c616814a39693ad32e8c108b01",
+   "sha256": "2e9eb159ed674d1a0ae2512a22870a5bdae783c43dacafbb413b4fda77fb6f03"
+  },
+  "11_class_activity_data/77GHz/Towards/04000000_1574696280_Raw_0.png": {
+   "size": 237218,
+   "md5": "10cbe23858f0dbdcc24c0498995acca7",
+   "sha256": "8dec82d41c39daeb9c3c957a9c0e6487868c7bd18355135d70d3f76938de567a"
+  },
+  "11_class_activity_data/77GHz/Towards/04050010_1573836822_Raw_0.png": {
+   "size": 241596,
+   "md5": "aadeb16a6baa43ef6b22ca1c6eea9030",
+   "sha256": "9e265f7d3cc467d74cc9851645f3db872ae6e7ed69a3c0f7240b2ab2d8fc6326"
+  },
+  "11_class_activity_data/77GHz/Towards/04050010_1573836864_Raw_0.png": {
+   "size": 284130,
+   "md5": "8a0bea3961198d28ae0d72cd460f7392",
+   "sha256": "2820bd7c9b80efdf4d52ad813f0bbee208ba19b24e1118bb3e68c801507dca43"
+  },
+  "11_class_activity_data/77GHz/Towards/04050010_1573836889_Raw_0.png": {
+   "size": 241850,
+   "md5": "73a1802ddf08ad5e24fb75b723df4aba",
+   "sha256": "ae297b62040a508ad2990dc95564d0791ce01ea29b1fa310f16bc366e4027168"
+  },
+  "11_class_activity_data/77GHz/Towards/04050010_1573836925_Raw_0.png": {
+   "size": 227957,
+   "md5": "86220e5660012d749fbeb725ffac7dd7",
+   "sha256": "57aa5a312062a9e57c90e143376dece267c89fdde71fe33d72f4d2fc713c7850"
+  },
+  "11_class_activity_data/77GHz/Towards/04050010_1573836957_Raw_0.png": {
+   "size": 243831,
+   "md5": "89cd7b2e75323b1afc2844a831b44f0c",
+   "sha256": "ff03720c3a002837fe709ba513d9c935d2370b903a336c4158b036e7718a1c42"
+  },
+  "11_class_activity_data/77GHz/Towards/04050010_1573836980_Raw_0.png": {
+   "size": 236038,
+   "md5": "1d8272bbe767f3ba224d0a22c65d659c",
+   "sha256": "c58d22bfea590c66c37923c8538ac45aa7e5f22a8d49def2025ed289c482fb96"
+  },
+  "11_class_activity_data/77GHz/Towards/04050010_1573837002_Raw_0.png": {
+   "size": 222102,
+   "md5": "7863c55969f94209d8c755f170a18d89",
+   "sha256": "46384e3126123ca4ed0e034c9cc0a1fe9a37927f0d7e118e0a4bcd65653f960e"
+  },
+  "11_class_activity_data/77GHz/Towards/04050010_1573837024_Raw_0.png": {
+   "size": 219627,
+   "md5": "a3d287669df9aca21ac1cab6eb75ed80",
+   "sha256": "25f59f85bfb92b995e005ccac1217573ea39f8a7a61d225baa6b4a0b88ee19c9"
+  },
+  "11_class_activity_data/77GHz/Towards/04050010_1573837045_Raw_0.png": {
+   "size": 251452,
+   "md5": "c952b3f4cee6c64e83102dd9f359400c",
+   "sha256": "60a9ee7bae299a4f5f35e5f42cf5aaa2037d353210a1d12cb26e4326b18256f0"
+  },
+  "11_class_activity_data/77GHz/Towards/04050010_1573837067_Raw_0.png": {
+   "size": 250355,
+   "md5": "59b5759408c670d6e7368ba79a9362a9",
+   "sha256": "069936ebf7005fd720728f400c726cdaa18fb9d8bc23cb40563c1f66c3fff9c0"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574114240_Raw_0.png": {
+   "size": 187710,
+   "md5": "1bf292bfe8d2071e3e8a03443a3b68e3",
+   "sha256": "cdfe2fa1de74589376f3d07147a3ca8bddbcbecb5f6a754282dcbb6f043c5712"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574114268_Raw_0.png": {
+   "size": 265163,
+   "md5": "03bc43f6965882562739500c9943ba1e",
+   "sha256": "0a33678adef25d2f488496d16183b10c193f81fe520676da27df24c083295cb6"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574114294_Raw_0.png": {
+   "size": 234389,
+   "md5": "0adb8abd909a7c097ec65f4725adad8a",
+   "sha256": "83792789deb02e13c918dbf78ddf2e1f4737e89f7f24c1ec1a1ca67060c8ab00"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574114447_Raw_0.png": {
+   "size": 226823,
+   "md5": "2081c400b367b3e6de73fae292b390e3",
+   "sha256": "9b7467b81a7c2493be445a70432696d48aecc34a9ca1b0cba9e206fabaf1dc02"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574114529_Raw_0.png": {
+   "size": 269867,
+   "md5": "080eef028a69bdf7d43427355cb16307",
+   "sha256": "f266f657ed0b9bd583d090a7dacbf117e439febb985af30d417dfb0d549b5623"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574114550_Raw_0.png": {
+   "size": 282952,
+   "md5": "4f4ca7ee8e3cedd7bce5628bc2d6d2a6",
+   "sha256": "a253122eb16ccf208cbdfc8eaafe91138cdd9e3e811fb296d11d4c7e0d7a39a3"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574114569_Raw_0.png": {
+   "size": 229145,
+   "md5": "34e87fc5596fbcf4a3aa70b4c82a9f28",
+   "sha256": "97050c754a41fa28c2802e828029ef0e481bc0dc4852c067c39d35edf3e04b7c"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574114588_Raw_0.png": {
+   "size": 271805,
+   "md5": "89c8d7c896deca53a4774175b8391bb8",
+   "sha256": "fed79802e461f539ace3ee17caeb9098b1a6d9ad46f4fbc15d5f5c0201d93c55"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574114606_Raw_0.png": {
+   "size": 265270,
+   "md5": "2c5cd35edb57e9b4a17e18457e681cac",
+   "sha256": "3afc002d3770d34c716b51885f886ea3785c03f8e1823524183a23eebd951b2f"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574114625_Raw_0.png": {
+   "size": 244291,
+   "md5": "f07e8e532eb1db1579f99cf43522a147",
+   "sha256": "a03dc387e07f0e740cd48625b1c6438250d4990399f51c65f3d3ab69e9c3f2ec"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574626039_Raw_0.png": {
+   "size": 226714,
+   "md5": "b0bbeca3f92e6ca0a733816c7eb4b46b",
+   "sha256": "f0fb2ed308af1680d959f9aa1c70b33671973916e968c19db4e0f458b6cbc7e3"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574626078_Raw_0.png": {
+   "size": 223088,
+   "md5": "2f03175b16b4036f6b5d5408b065c14e",
+   "sha256": "02b18e8cc6d6aa22c1b713c395e3e10c01c4407683b13ee5425e7369837c3a4e"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574626109_Raw_0.png": {
+   "size": 272520,
+   "md5": "3b9c3749c22a0bce33e63f87829f1c98",
+   "sha256": "eb79fc1a6b2285756d0d81376e5a954c77f4baf81ec17621c0073f1bb91e1054"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574626164_Raw_0.png": {
+   "size": 238647,
+   "md5": "f1066920344d65654807030a6b2de420",
+   "sha256": "eb1512e8cfe660026229fb56ec1849075359c83b8354b022f9d06fb89361067f"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574626188_Raw_0.png": {
+   "size": 281000,
+   "md5": "7dc07693c2b7a68235afa303a04b4e93",
+   "sha256": "f7882858604acbecd9b5b398d0efa2a9137b031569ec8a0f9990c0eff7914176"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574626210_Raw_0.png": {
+   "size": 292328,
+   "md5": "59523e8844eeec9a0d95373aaf49d907",
+   "sha256": "aff055fdf7ad98b335e9df8dd365f5f3505e21c21565bd6982fb355608831f7c"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574626307_Raw_0.png": {
+   "size": 210771,
+   "md5": "73e4ccec9f42de49e18330879ae8d935",
+   "sha256": "a7aec468ad2e86dcd7af00787e5bf936581680b73ed47c14c72f43dba6c5c478"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574626331_Raw_0.png": {
+   "size": 209920,
+   "md5": "5a107e74ca9a7408d66eb750058860db",
+   "sha256": "f6cfe2fe85f229a2a90f1b776cad9fefc895ca1383c289aa938baa018e82b796"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574626372_Raw_0.png": {
+   "size": 230596,
+   "md5": "955bd90cab690edfb4f04492e2257783",
+   "sha256": "5e04c112c458ae60ad3514dbab6ab24cf1aec8b05c55a6ccd4ee13947f52fc65"
+  },
+  "11_class_activity_data/77GHz/Towards/04050029_1574626392_Raw_0.png": {
+   "size": 274937,
+   "md5": "cff84d1f41723708baf53d664aba6868",
+   "sha256": "04e9cc880620add04bc198e5bd79df11723d9f48df03d2e6b298e63c1edcad1a"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574193843_Raw_0.png": {
+   "size": 191780,
+   "md5": "f1b2a5c3a30f3e0a2aa20658594ec913",
+   "sha256": "047f639f0cab3346de7f2c3396cbb639ffcce3080fba73fb75faa1d1117e8580"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574193880_Raw_0.png": {
+   "size": 185996,
+   "md5": "e1535be48f13d23c3718a61db5ae62af",
+   "sha256": "edb9aa7e62349cf5005da6452b42f12cc787a7e1a4febebc40e2c19730ed2661"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574193902_Raw_0.png": {
+   "size": 196157,
+   "md5": "ed96cc28478e13eeaf4eb8dd54b44d7d",
+   "sha256": "605e6c770d8018b44b7f0761d522870cbbb73964980c1ba1947d3843fcbae833"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574193925_Raw_0.png": {
+   "size": 199363,
+   "md5": "3910738ed2be7187e3646516ca226370",
+   "sha256": "62b26d1e44f074671d075a55384c7ef37e689906232b8e3abbfb76bbaa993fdc"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574193946_Raw_0.png": {
+   "size": 231587,
+   "md5": "ca362feed10865b8323b114e53ecf31c",
+   "sha256": "f27bf918f4e6b632fe42cc8f6934013fa762b6c94501440882db56b045dc22e1"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574193984_Raw_0.png": {
+   "size": 194623,
+   "md5": "01206946aa9cbbdbcfbcdd47ac15348b",
+   "sha256": "40df1044ad29df38255957442848ba76e18771209ac949c5c7aab1a959b77236"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574194013_Raw_0.png": {
+   "size": 236509,
+   "md5": "fd7cbdede207dd6899ed8149039932d3",
+   "sha256": "d63a635d6a3161d63a602f566fec53500b64e8b41b00e8212f7e46ea420d0bd2"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574194043_Raw_0.png": {
+   "size": 197815,
+   "md5": "0e97463df1d1e20fe32a5ae19343d62d",
+   "sha256": "069aa5077a59afe36a6befb45766443ca86bcb7d52d33de6add81584ef238b9e"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574194068_Raw_0.png": {
+   "size": 218783,
+   "md5": "f31c5bf3144b684bab29200ee39aae84",
+   "sha256": "347400fc244b0962a71adec7b16bbd563b6536ccc7da2a4947c2003708f4eeff"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574194145_Raw_0.png": {
+   "size": 181645,
+   "md5": "0fb637fb20574d6a9af4270109e6241c",
+   "sha256": "4b0f10e7ecab1943e4ca4d286d26c96ef04c7631363f7f46ec75c95d181a691c"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574456596_Raw_0.png": {
+   "size": 202744,
+   "md5": "5f009b58e0f1613881428a313fde1edd",
+   "sha256": "c5457a6b63f4572ed7e583e9e125de8ca6fbcf5bedc6ff8bed06fe49c272ecce"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574456646_Raw_0.png": {
+   "size": 214875,
+   "md5": "3c655c216ede44eebc37a2f0519e18c4",
+   "sha256": "08f6310ab7df3255bc0eb191486b33b622d5517f98cbce7e40643ef31c84c211"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574456705_Raw_0.png": {
+   "size": 214419,
+   "md5": "09e0a0fb88d96922032953b047773d51",
+   "sha256": "05111162953583b0aa9e6e5c5341eea94c1be6de18c8a5a9f80e1abaa5f45a00"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574456747_Raw_0.png": {
+   "size": 187957,
+   "md5": "55a00785bc0e428579a4adccc0b27ed3",
+   "sha256": "9b65f974b20b5c622fdfa28568afa3b69b592a226682a0ddebf9de8e0b1fc06a"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574456771_Raw_0.png": {
+   "size": 194841,
+   "md5": "df65c50cb5ede5e429eca923e61d2a07",
+   "sha256": "4d3af1cd9dab4281c5e09ba5d919ef4c55249be877197f452d1430d2ae3442d5"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574456812_Raw_0.png": {
+   "size": 173681,
+   "md5": "a30e39b87d018f692f7f4adab5d7a8ee",
+   "sha256": "4adca0a510518c2f61cf531e79aed6d5b792deaa41a42263ca8ba7ce522f11d7"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574456837_Raw_0.png": {
+   "size": 181748,
+   "md5": "4e675ece458216294b32401f0b584444",
+   "sha256": "9b93e89559e60c89a1724096e60addcffc092b3404691c6d505b2af5997f71ef"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574456859_Raw_0.png": {
+   "size": 193721,
+   "md5": "6084f665c5c4219a885d207ce6cd06d2",
+   "sha256": "5110af3116e45aeb0de1772ee2b68d533005c615698dce3eec9c046642860026"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574456884_Raw_0.png": {
+   "size": 230890,
+   "md5": "dc959e8c1f9cee0dab896f535655e66f",
+   "sha256": "b1625c7efcbe1786e2e13ad2aa4f0a220a8c2a1b023e081617b47ae2bd56ebe3"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574456906_Raw_0 (copy).png": {
+   "size": 233434,
+   "md5": "8f02479d40f2da5d6ef23e3b350263e7",
+   "sha256": "769151cc360985a05e85eacf2e0ab9070573dd9f803902d910230683d300c983"
+  },
+  "11_class_activity_data/77GHz/Towards/04050030_1574456906_Raw_0.png": {
+   "size": 233434,
+   "md5": "8f02479d40f2da5d6ef23e3b350263e7",
+   "sha256": "769151cc360985a05e85eacf2e0ab9070573dd9f803902d910230683d300c983"
+  }
+ }
+}

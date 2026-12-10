@@ -1,0 +1,223 @@
+loaded 645 recordings in 114 s; {'n_recordings': 645, 'class_counts': [58, 59, 60, 62, 59, 56, 60, 57, 57, 58, 59], 'duplicates': ['Away/04060010_1573837276_Raw_0 (copy).png', 'Away/04060029_1574114770_Raw_0 (copy).png', 'Pick/04070014_1574696667_Raw_0 (copy).png', 'Pick/04070029_1574627323_Raw_0 (copy).png', 'Pick/04070030_1574194488_Raw_0 (copy).png', 'Pick/04070030_1574457946_Raw_0 (copy).png', 'Towards/04050030_1574456906_Raw_0 (copy).png'], 'constant_bin': ['Crawl/04110014_1574698309_Raw_0.png'], 'participants': {np.str_('10'): [10, 10, 12, 12, 11, 10, 10, 10, 10, 11, 10], np.str_('14'): [8, 9, 8, 10, 8, 9, 9, 9, 10, 7, 9], np.str_('29'): [20, 20, 20, 20, 20, 20, 21, 20, 20, 20, 20], np.str_('30'): [20, 20, 20, 20, 20, 17, 20, 18, 17, 20, 20]}, 'n_time': {'min': 1475, 'max': 1475}, 'max_jet_distance': 23.80171405784824, 'log10_condition': {'min': 4.095035791653056, 'median': 5.401744645968239, 'max': 8.03217567258445}}
+[fold 10 d0 Away N=48] tolerance reached, 11 it, |grad| 8.02e-07, 0.9 s, t=115s
+[fold 10 d0 Bend N=49] tolerance reached, 9 it, |grad| 3.43e-07, 0.7 s, t=116s
+[fold 10 d0 Crawl N=48] tolerance reached, 27 it, |grad| 7.77e-07, 2.2 s, t=118s
+[fold 10 d0 Kneel N=50] tolerance reached, 8 it, |grad| 2.24e-07, 0.7 s, t=119s
+[fold 10 d0 Limp N=48] tolerance reached, 8 it, |grad| 4.81e-07, 0.6 s, t=119s
+[fold 10 d0 Pick N=46] tolerance reached, 9 it, |grad| 9.39e-07, 0.7 s, t=120s
+[fold 10 d0 SStep N=50] tolerance reached, 9 it, |grad| 9.80e-07, 0.7 s, t=121s
+[fold 10 d0 Scissor N=47] tolerance reached, 9 it, |grad| 2.76e-07, 0.7 s, t=121s
+[fold 10 d0 Sit N=47] tolerance reached, 11 it, |grad| 5.10e-07, 0.8 s, t=122s
+[fold 10 d0 Toes N=47] tolerance reached, 8 it, |grad| 7.41e-07, 0.6 s, t=123s
+[fold 10 d0 Towards N=49] tolerance reached, 8 it, |grad| 6.17e-07, 0.7 s, t=124s
+[fold 10 d0] accuracy 0.414  macro F1 0.390  10 s
+[fold 10 c Away N=48] tolerance reached, 26 it, |grad| 9.27e-07, 1.2 s, t=126s
+[fold 10 c Bend N=49] tolerance reached, 9 it, |grad| 8.81e-07, 0.5 s, t=126s
+[fold 10 c Crawl N=48] tolerance reached, 20 it, |grad| 3.92e-07, 1.3 s, t=127s
+[fold 10 c Kneel N=50] tolerance reached, 8 it, |grad| 6.70e-07, 0.4 s, t=128s
+[fold 10 c Limp N=48] tolerance reached, 13 it, |grad| 4.15e-07, 0.6 s, t=128s
+[fold 10 c Pick N=46] tolerance reached, 10 it, |grad| 3.23e-07, 0.5 s, t=129s
+[fold 10 c SStep N=50] tolerance reached, 17 it, |grad| 5.41e-07, 0.8 s, t=130s
+[fold 10 c Scissor N=47] tolerance reached, 15 it, |grad| 6.45e-07, 0.7 s, t=130s
+[fold 10 c Sit N=47] tolerance reached, 11 it, |grad| 6.98e-07, 0.5 s, t=131s
+[fold 10 c Toes N=47] tolerance reached, 14 it, |grad| 9.05e-07, 0.7 s, t=132s
+[fold 10 c Towards N=49] tolerance reached, 10 it, |grad| 7.55e-07, 0.5 s, t=132s
+[fold 10 c] accuracy 0.414  macro F1 0.392  9 s
+[fold 10 perp Away N=48] tolerance reached, 9 it, |grad| 8.23e-07, 0.5 s, t=134s
+[fold 10 perp Bend N=49] tolerance reached, 9 it, |grad| 2.73e-07, 0.5 s, t=134s
+[fold 10 perp Crawl N=48] tolerance reached, 24 it, |grad| 8.31e-07, 1.4 s, t=136s
+[fold 10 perp Kneel N=50] tolerance reached, 8 it, |grad| 2.01e-07, 0.5 s, t=136s
+[fold 10 perp Limp N=48] tolerance reached, 8 it, |grad| 5.09e-07, 0.4 s, t=136s
+[fold 10 perp Pick N=46] tolerance reached, 9 it, |grad| 8.25e-07, 0.4 s, t=137s
+[fold 10 perp SStep N=50] tolerance reached, 8 it, |grad| 6.46e-07, 0.4 s, t=137s
+[fold 10 perp Scissor N=47] tolerance reached, 7 it, |grad| 7.82e-07, 0.4 s, t=138s
+[fold 10 perp Sit N=47] tolerance reached, 11 it, |grad| 4.54e-07, 0.5 s, t=138s
+[fold 10 perp Toes N=47] tolerance reached, 8 it, |grad| 4.03e-07, 0.4 s, t=139s
+[fold 10 perp Towards N=49] tolerance reached, 8 it, |grad| 5.45e-07, 0.4 s, t=139s
+[fold 10 perp] accuracy 0.422  macro F1 0.403  7 s
+[fold 10 mean_euclid] accuracy 0.509  macro F1 0.503  0 s
+[fold 10 mean_mahal] accuracy 0.526  macro F1 0.506  0 s
+[fold 10 cov_only Away N=48] tolerance reached, 9 it, |grad| 3.60e-07, 0.8 s, t=141s
+[fold 10 cov_only Bend N=49] tolerance reached, 9 it, |grad| 3.32e-07, 0.7 s, t=141s
+[fold 10 cov_only Crawl N=48] tolerance reached, 21 it, |grad| 6.13e-07, 1.8 s, t=143s
+[fold 10 cov_only Kneel N=50] tolerance reached, 8 it, |grad| 2.11e-07, 0.7 s, t=144s
+[fold 10 cov_only Limp N=48] tolerance reached, 8 it, |grad| 4.07e-07, 0.7 s, t=145s
+[fold 10 cov_only Pick N=46] tolerance reached, 9 it, |grad| 8.97e-07, 0.7 s, t=145s
+[fold 10 cov_only SStep N=50] tolerance reached, 8 it, |grad| 4.85e-07, 0.7 s, t=146s
+[fold 10 cov_only Scissor N=47] tolerance reached, 7 it, |grad| 2.33e-07, 0.6 s, t=147s
+[fold 10 cov_only Sit N=47] tolerance reached, 11 it, |grad| 4.92e-07, 0.8 s, t=147s
+[fold 10 cov_only Toes N=47] tolerance reached, 8 it, |grad| 4.17e-07, 0.7 s, t=148s
+[fold 10 cov_only Towards N=49] tolerance reached, 8 it, |grad| 5.88e-07, 0.7 s, t=149s
+[fold 10 cov_only] accuracy 0.431  macro F1 0.411  10 s
+[fold 14 d0 Away N=50] tolerance reached, 9 it, |grad| 7.53e-07, 0.8 s, t=150s
+[fold 14 d0 Bend N=50] tolerance reached, 9 it, |grad| 6.26e-07, 0.8 s, t=151s
+[fold 14 d0 Crawl N=52] tolerance reached, 21 it, |grad| 7.67e-07, 1.8 s, t=153s
+[fold 14 d0 Kneel N=52] tolerance reached, 10 it, |grad| 4.64e-07, 1.0 s, t=154s
+[fold 14 d0 Limp N=51] tolerance reached, 8 it, |grad| 4.20e-07, 0.8 s, t=155s
+[fold 14 d0 Pick N=47] tolerance reached, 9 it, |grad| 8.34e-07, 0.8 s, t=155s
+[fold 14 d0 SStep N=51] tolerance reached, 8 it, |grad| 2.08e-07, 0.8 s, t=156s
+[fold 14 d0 Scissor N=48] tolerance reached, 8 it, |grad| 2.10e-07, 0.7 s, t=157s
+[fold 14 d0 Sit N=47] tolerance reached, 21 it, |grad| 8.74e-07, 1.7 s, t=159s
+[fold 14 d0 Toes N=51] tolerance reached, 8 it, |grad| 7.36e-07, 0.8 s, t=159s
+[fold 14 d0 Towards N=50] tolerance reached, 8 it, |grad| 4.63e-07, 0.8 s, t=160s
+[fold 14 d0] accuracy 0.667  macro F1 0.623  12 s
+[fold 14 c Away N=50] tolerance reached, 23 it, |grad| 8.51e-07, 1.4 s, t=162s
+[fold 14 c Bend N=50] tolerance reached, 10 it, |grad| 4.79e-07, 0.7 s, t=163s
+[fold 14 c Crawl N=52] tolerance reached, 19 it, |grad| 1.28e-07, 1.3 s, t=164s
+[fold 14 c Kneel N=52] tolerance reached, 11 it, |grad| 4.66e-07, 0.7 s, t=165s
+[fold 14 c Limp N=51] tolerance reached, 12 it, |grad| 8.24e-07, 0.7 s, t=166s
+[fold 14 c Pick N=47] tolerance reached, 10 it, |grad| 5.26e-07, 0.5 s, t=166s
+[fold 14 c SStep N=51] tolerance reached, 14 it, |grad| 7.24e-07, 0.8 s, t=167s
+[fold 14 c Scissor N=48] tolerance reached, 13 it, |grad| 9.31e-07, 0.6 s, t=168s
+[fold 14 c Sit N=47] tolerance reached, 26 it, |grad| 7.60e-07, 1.4 s, t=169s
+[fold 14 c Toes N=51] tolerance reached, 16 it, |grad| 7.95e-07, 0.8 s, t=170s
+[fold 14 c Towards N=50] tolerance reached, 10 it, |grad| 3.58e-07, 0.5 s, t=170s
+[fold 14 c] accuracy 0.667  macro F1 0.623  10 s
+[fold 14 perp Away N=50] tolerance reached, 9 it, |grad| 5.60e-07, 0.5 s, t=172s
+[fold 14 perp Bend N=50] tolerance reached, 9 it, |grad| 5.77e-07, 0.5 s, t=172s
+[fold 14 perp Crawl N=52] tolerance reached, 19 it, |grad| 9.36e-07, 1.0 s, t=173s
+[fold 14 perp Kneel N=52] tolerance reached, 10 it, |grad| 3.68e-07, 0.5 s, t=174s
+[fold 14 perp Limp N=51] tolerance reached, 8 it, |grad| 2.70e-07, 0.4 s, t=174s
+[fold 14 perp Pick N=47] tolerance reached, 9 it, |grad| 6.26e-07, 0.4 s, t=174s
+[fold 14 perp SStep N=51] tolerance reached, 7 it, |grad| 3.68e-07, 0.4 s, t=175s
+[fold 14 perp Scissor N=48] tolerance reached, 7 it, |grad| 2.04e-07, 0.3 s, t=175s
+[fold 14 perp Sit N=47] tolerance reached, 18 it, |grad| 7.11e-07, 0.7 s, t=176s
+[fold 14 perp Toes N=51] tolerance reached, 8 it, |grad| 2.45e-07, 0.4 s, t=176s
+[fold 14 perp Towards N=50] tolerance reached, 8 it, |grad| 4.33e-07, 0.4 s, t=177s
+[fold 14 perp] accuracy 0.667  macro F1 0.623  6 s
+[fold 14 mean_euclid] accuracy 0.583  macro F1 0.549  0 s
+[fold 14 mean_mahal] accuracy 0.552  macro F1 0.506  0 s
+[fold 14 cov_only Away N=50] tolerance reached, 9 it, |grad| 6.79e-07, 0.8 s, t=178s
+[fold 14 cov_only Bend N=50] tolerance reached, 9 it, |grad| 5.45e-07, 0.8 s, t=179s
+[fold 14 cov_only Crawl N=52] tolerance reached, 18 it, |grad| 4.60e-07, 1.5 s, t=181s
+[fold 14 cov_only Kneel N=52] tolerance reached, 10 it, |grad| 3.97e-07, 0.9 s, t=182s
+[fold 14 cov_only Limp N=51] tolerance reached, 8 it, |grad| 2.57e-07, 0.6 s, t=182s
+[fold 14 cov_only Pick N=47] tolerance reached, 9 it, |grad| 7.84e-07, 0.6 s, t=183s
+[fold 14 cov_only SStep N=51] tolerance reached, 7 it, |grad| 2.86e-07, 0.5 s, t=183s
+[fold 14 cov_only Scissor N=48] tolerance reached, 6 it, |grad| 7.76e-07, 0.5 s, t=184s
+[fold 14 cov_only Sit N=47] tolerance reached, 18 it, |grad| 8.02e-07, 1.2 s, t=185s
+[fold 14 cov_only Toes N=51] tolerance reached, 7 it, |grad| 8.77e-07, 0.5 s, t=186s
+[fold 14 cov_only Towards N=50] tolerance reached, 8 it, |grad| 4.45e-07, 0.7 s, t=186s
+[fold 14 cov_only] accuracy 0.667  macro F1 0.621  9 s
+[fold 29 d0 Away N=38] tolerance reached, 12 it, |grad| 4.36e-07, 0.6 s, t=187s
+[fold 29 d0 Bend N=39] tolerance reached, 9 it, |grad| 7.80e-07, 0.5 s, t=188s
+[fold 29 d0 Crawl N=40] tolerance reached, 28 it, |grad| 8.99e-07, 1.9 s, t=190s
+[fold 29 d0 Kneel N=42] tolerance reached, 10 it, |grad| 7.43e-07, 0.7 s, t=191s
+[fold 29 d0 Limp N=39] tolerance reached, 8 it, |grad| 3.36e-07, 0.5 s, t=191s
+[fold 29 d0 Pick N=36] tolerance reached, 9 it, |grad| 8.68e-07, 0.5 s, t=191s
+[fold 29 d0 SStep N=39] tolerance reached, 11 it, |grad| 4.53e-07, 0.6 s, t=192s
+[fold 29 d0 Scissor N=37] tolerance reached, 8 it, |grad| 2.85e-07, 0.4 s, t=193s
+[fold 29 d0 Sit N=37] tolerance reached, 30 it, |grad| 6.88e-07, 1.5 s, t=194s
+[fold 29 d0 Toes N=38] tolerance reached, 8 it, |grad| 7.06e-07, 0.5 s, t=195s
+[fold 29 d0 Towards N=39] tolerance reached, 8 it, |grad| 5.51e-07, 0.5 s, t=195s
+[fold 29 d0] accuracy 0.529  macro F1 0.533  11 s
+[fold 29 c Away N=38] tolerance reached, 28 it, |grad| 6.64e-07, 1.7 s, t=199s
+[fold 29 c Bend N=39] tolerance reached, 10 it, |grad| 3.76e-07, 0.6 s, t=200s
+[fold 29 c Crawl N=40] tolerance reached, 24 it, |grad| 2.51e-07, 1.5 s, t=201s
+[fold 29 c Kneel N=42] tolerance reached, 11 it, |grad| 4.09e-07, 0.4 s, t=202s
+[fold 29 c Limp N=39] tolerance reached, 12 it, |grad| 6.49e-07, 0.4 s, t=202s
+[fold 29 c Pick N=36] tolerance reached, 10 it, |grad| 3.87e-07, 0.4 s, t=202s
+[fold 29 c SStep N=39] tolerance reached, 22 it, |grad| 9.03e-07, 0.8 s, t=203s
+[fold 29 c Scissor N=37] tolerance reached, 14 it, |grad| 4.11e-07, 0.5 s, t=204s
+[fold 29 c Sit N=37] tolerance reached, 46 it, |grad| 7.84e-07, 1.5 s, t=205s
+[fold 29 c Toes N=38] tolerance reached, 16 it, |grad| 4.46e-07, 0.6 s, t=206s
+[fold 29 c Towards N=39] tolerance reached, 9 it, |grad| 3.54e-07, 0.3 s, t=206s
+[fold 29 c] accuracy 0.525  macro F1 0.526  10 s
+[fold 29 perp Away N=38] tolerance reached, 10 it, |grad| 3.58e-07, 0.4 s, t=208s
+[fold 29 perp Bend N=39] tolerance reached, 9 it, |grad| 6.35e-07, 0.3 s, t=209s
+[fold 29 perp Crawl N=40] tolerance reached, 23 it, |grad| 9.63e-07, 1.0 s, t=209s
+[fold 29 perp Kneel N=42] tolerance reached, 10 it, |grad| 5.93e-07, 0.4 s, t=210s
+[fold 29 perp Limp N=39] tolerance reached, 7 it, |grad| 3.23e-07, 0.3 s, t=210s
+[fold 29 perp Pick N=36] tolerance reached, 9 it, |grad| 6.91e-07, 0.3 s, t=210s
+[fold 29 perp SStep N=39] tolerance reached, 9 it, |grad| 3.29e-07, 0.3 s, t=211s
+[fold 29 perp Scissor N=37] tolerance reached, 7 it, |grad| 3.14e-07, 0.3 s, t=211s
+[fold 29 perp Sit N=37] tolerance reached, 22 it, |grad| 9.25e-07, 0.7 s, t=212s
+[fold 29 perp Toes N=38] tolerance reached, 8 it, |grad| 3.77e-07, 0.3 s, t=212s
+[fold 29 perp Towards N=39] tolerance reached, 8 it, |grad| 5.06e-07, 0.3 s, t=212s
+[fold 29 perp] accuracy 0.525  macro F1 0.527  6 s
+[fold 29 mean_euclid] accuracy 0.561  macro F1 0.558  0 s
+[fold 29 mean_mahal] accuracy 0.502  macro F1 0.501  0 s
+[fold 29 cov_only Away N=38] tolerance reached, 9 it, |grad| 3.95e-07, 0.5 s, t=214s
+[fold 29 cov_only Bend N=39] tolerance reached, 9 it, |grad| 7.03e-07, 0.5 s, t=215s
+[fold 29 cov_only Crawl N=40] tolerance reached, 24 it, |grad| 8.94e-07, 1.6 s, t=216s
+[fold 29 cov_only Kneel N=42] tolerance reached, 10 it, |grad| 6.26e-07, 0.6 s, t=217s
+[fold 29 cov_only Limp N=39] tolerance reached, 6 it, |grad| 4.16e-07, 0.4 s, t=217s
+[fold 29 cov_only Pick N=36] tolerance reached, 9 it, |grad| 8.21e-07, 0.5 s, t=218s
+[fold 29 cov_only SStep N=39] tolerance reached, 8 it, |grad| 3.56e-07, 0.5 s, t=218s
+[fold 29 cov_only Scissor N=37] tolerance reached, 5 it, |grad| 9.08e-07, 0.3 s, t=219s
+[fold 29 cov_only Sit N=37] tolerance reached, 22 it, |grad| 6.64e-07, 1.1 s, t=220s
+[fold 29 cov_only Toes N=38] tolerance reached, 8 it, |grad| 4.84e-07, 0.5 s, t=220s
+[fold 29 cov_only Towards N=39] tolerance reached, 8 it, |grad| 5.38e-07, 0.5 s, t=221s
+[fold 29 cov_only] accuracy 0.511  macro F1 0.515  8 s
+[fold 30 d0 Away N=38] tolerance reached, 12 it, |grad| 6.22e-07, 0.7 s, t=223s
+[fold 30 d0 Bend N=39] tolerance reached, 9 it, |grad| 4.98e-07, 0.5 s, t=223s
+[fold 30 d0 Crawl N=40] tolerance reached, 27 it, |grad| 7.45e-07, 1.4 s, t=225s
+[fold 30 d0 Kneel N=42] tolerance reached, 10 it, |grad| 3.82e-07, 0.7 s, t=225s
+[fold 30 d0 Limp N=39] tolerance reached, 10 it, |grad| 3.82e-07, 0.6 s, t=226s
+[fold 30 d0 Pick N=39] tolerance reached, 10 it, |grad| 2.94e-07, 0.6 s, t=227s
+[fold 30 d0 SStep N=40] tolerance reached, 13 it, |grad| 7.93e-07, 0.8 s, t=227s
+[fold 30 d0 Scissor N=39] tolerance reached, 9 it, |grad| 9.07e-07, 0.5 s, t=228s
+[fold 30 d0 Sit N=40] tolerance reached, 23 it, |grad| 9.95e-07, 1.3 s, t=229s
+[fold 30 d0 Toes N=38] tolerance reached, 9 it, |grad| 7.15e-07, 0.5 s, t=230s
+[fold 30 d0 Towards N=39] tolerance reached, 8 it, |grad| 7.18e-07, 0.5 s, t=230s
+[fold 30 d0] accuracy 0.759  macro F1 0.741  9 s
+[fold 30 c Away N=38] tolerance reached, 36 it, |grad| 8.16e-07, 1.2 s, t=233s
+[fold 30 c Bend N=39] tolerance reached, 10 it, |grad| 5.99e-07, 0.4 s, t=233s
+[fold 30 c Crawl N=40] tolerance reached, 14 it, |grad| 9.80e-07, 0.6 s, t=234s
+[fold 30 c Kneel N=42] tolerance reached, 12 it, |grad| 5.47e-07, 0.4 s, t=234s
+[fold 30 c Limp N=39] tolerance reached, 16 it, |grad| 7.18e-07, 0.5 s, t=234s
+[fold 30 c Pick N=39] tolerance reached, 10 it, |grad| 5.17e-07, 0.4 s, t=235s
+[fold 30 c SStep N=40] tolerance reached, 31 it, |grad| 8.20e-07, 1.0 s, t=236s
+[fold 30 c Scissor N=39] tolerance reached, 19 it, |grad| 9.82e-07, 0.7 s, t=237s
+[fold 30 c Sit N=40] tolerance reached, 32 it, |grad| 9.12e-07, 1.0 s, t=238s
+[fold 30 c Toes N=38] tolerance reached, 23 it, |grad| 5.73e-07, 0.7 s, t=238s
+[fold 30 c Towards N=39] tolerance reached, 13 it, |grad| 6.50e-07, 0.4 s, t=239s
+[fold 30 c] accuracy 0.764  macro F1 0.746  9 s
+[fold 30 perp Away N=38] tolerance reached, 10 it, |grad| 6.69e-07, 0.4 s, t=241s
+[fold 30 perp Bend N=39] tolerance reached, 9 it, |grad| 4.49e-07, 0.3 s, t=241s
+[fold 30 perp Crawl N=40] tolerance reached, 21 it, |grad| 7.15e-07, 0.7 s, t=242s
+[fold 30 perp Kneel N=42] tolerance reached, 9 it, |grad| 8.48e-07, 0.3 s, t=242s
+[fold 30 perp Limp N=39] tolerance reached, 10 it, |grad| 3.62e-07, 0.4 s, t=242s
+[fold 30 perp Pick N=39] tolerance reached, 9 it, |grad| 9.46e-07, 0.3 s, t=243s
+[fold 30 perp SStep N=40] tolerance reached, 11 it, |grad| 4.24e-07, 0.4 s, t=243s
+[fold 30 perp Scissor N=39] tolerance reached, 8 it, |grad| 3.92e-07, 0.3 s, t=243s
+[fold 30 perp Sit N=40] tolerance reached, 19 it, |grad| 8.26e-07, 0.6 s, t=244s
+[fold 30 perp Toes N=38] tolerance reached, 8 it, |grad| 8.81e-07, 0.3 s, t=244s
+[fold 30 perp Towards N=39] tolerance reached, 8 it, |grad| 5.54e-07, 0.3 s, t=245s
+[fold 30 perp] accuracy 0.759  macro F1 0.741  6 s
+[fold 30 mean_euclid] accuracy 0.538  macro F1 0.504  0 s
+[fold 30 mean_mahal] accuracy 0.618  macro F1 0.585  0 s
+[fold 30 cov_only Away N=38] tolerance reached, 9 it, |grad| 5.82e-07, 0.5 s, t=246s
+[fold 30 cov_only Bend N=39] tolerance reached, 9 it, |grad| 4.44e-07, 0.5 s, t=247s
+[fold 30 cov_only Crawl N=40] tolerance reached, 17 it, |grad| 9.98e-07, 1.0 s, t=248s
+[fold 30 cov_only Kneel N=42] tolerance reached, 9 it, |grad| 9.82e-07, 0.6 s, t=248s
+[fold 30 cov_only Limp N=39] tolerance reached, 10 it, |grad| 3.01e-07, 0.5 s, t=249s
+[fold 30 cov_only Pick N=39] tolerance reached, 10 it, |grad| 2.86e-07, 0.6 s, t=250s
+[fold 30 cov_only SStep N=40] tolerance reached, 9 it, |grad| 3.94e-07, 0.5 s, t=250s
+[fold 30 cov_only Scissor N=39] tolerance reached, 7 it, |grad| 6.41e-07, 0.4 s, t=251s
+[fold 30 cov_only Sit N=40] tolerance reached, 19 it, |grad| 6.14e-07, 1.0 s, t=252s
+[fold 30 cov_only Toes N=38] tolerance reached, 8 it, |grad| 2.32e-07, 0.5 s, t=252s
+[fold 30 cov_only Towards N=39] tolerance reached, 8 it, |grad| 5.38e-07, 0.4 s, t=252s
+[fold 30 cov_only] accuracy 0.759  macro F1 0.742  8 s
+d0           10:0.414 14:0.667 29:0.529 30:0.759  mean 0.592 +- 0.132  pooled 0.605  macro F1 0.603
+c            10:0.414 14:0.667 29:0.525 30:0.764  mean 0.592 +- 0.134  pooled 0.605  macro F1 0.603
+perp         10:0.422 14:0.667 29:0.525 30:0.759  mean 0.593 +- 0.129  pooled 0.605  macro F1 0.603
+mean_euclid  10:0.509 14:0.583 29:0.561 30:0.538  mean 0.548 +- 0.028  pooled 0.547  macro F1 0.538
+mean_mahal   10:0.526 14:0.552 29:0.502 30:0.618  mean 0.550 +- 0.043  pooled 0.552  macro F1 0.551
+cov_only     10:0.431 14:0.667 29:0.511 30:0.759  mean 0.592 +- 0.128  pooled 0.602  macro F1 0.600
+d0_vs_c: 2/2 p = 1; per participant [0.0, 0.0, 0.005, -0.005]
+d0_vs_perp: 1/1 p = 1; per participant [-0.009, 0.0, 0.005, 0.0]
+d0_vs_mean_euclid: 95/58 p = 0.0035; per participant [-0.095, 0.083, -0.032, 0.222]
+d0_vs_mean_mahal: 97/63 p = 0.0089; per participant [-0.112, 0.115, 0.027, 0.142]
+d0_vs_cov_only: 7/5 p = 0.77; per participant [-0.017, 0.0, 0.018, 0.0]
+c_vs_perp: 2/2 p = 1; per participant [-0.009, 0.0, 0.0, 0.005]
+c_vs_mean_euclid: 94/57 p = 0.0033; per participant [-0.095, 0.083, -0.036, 0.226]
+c_vs_mean_mahal: 97/63 p = 0.0089; per participant [-0.112, 0.115, 0.023, 0.146]
+c_vs_cov_only: 8/6 p = 0.79; per participant [-0.017, 0.0, 0.014, 0.005]
+perp_vs_mean_euclid: 95/58 p = 0.0035; per participant [-0.086, 0.083, -0.036, 0.222]
+perp_vs_mean_mahal: 98/64 p = 0.0093; per participant [-0.103, 0.115, 0.023, 0.142]
+perp_vs_cov_only: 6/4 p = 0.75; per participant [-0.009, 0.0, 0.014, 0.0]
+mean_euclid_vs_mean_mahal: 82/85 p = 0.88; per participant [-0.017, 0.031, 0.059, -0.08]
+mean_euclid_vs_cov_only: 62/97 p = 0.0068; per participant [0.078, -0.083, 0.05, -0.222]
+mean_mahal_vs_cov_only: 66/98 p = 0.015; per participant [0.095, -0.115, -0.009, -0.142]
+finished in 254 s

@@ -265,7 +265,9 @@ rows cut at each end). The tile saturates (4095) in bands 89-133 of 18/20 cubes:
 be dropped (SATURATED_BANDS = (88, 134), checked: the loader refuses a saturated kept band). Run
 `--calibrate --drop-bands 88 134` (p = 105, 955 kernels, log10 cond 4.6-5.5) stopped by the user
 during fold 1: fold 0 d_0 .553, delta_c .577, delta_perp .562; fold 1 d_0 .542
-(`output/run_rice_calibrated/`, partial results.json, no predictions.npz). Not comparable yet:
+(`output/run_rice_calibrated/`). Correction 2026-12-11: the run in fact finished (log 'finished in
+530 s', complete results.json and predictions.npz dated 2026-12-09 13:09): fold 1 c .575, perp .538;
+pooled d_0 .548, delta_c .576, delta_perp .550. Not comparable yet:
 kernel set and bands differ from the raw runs; the raw control `--drop-bands 88 134` never ran.
 
 d_F on this data: not feasible as is. `dist2_dF` at p = 128 (BFGS over 8128 skew parameters, tol
@@ -452,3 +454,57 @@ console capture (the script logs only through stdout redirection).
 
 Open: baselines on the other pairs and 4 cultivars; why mean_mahal wins (LDA on leaf means, acquisition confound?); Kvium vs Sheriff folds 1-4; 4-cultivar folds 1-4;
 p = 102 cost.
+
+## CI4R-MULTI3 micro-Doppler (Gurbuz lab, 77 GHz) -- 2026-12-10
+
+Found through spdnet-datasets (`src/spdnet_datasets/radar_microdoppler/ci4r.py`, also dopnet.py,
+mvdoppler.py not yet read). Source https://github.com/ci4r/CI4R-Activity-Recognition-datasets, no
+licence stated. `python -m scripts.download_ci4r --sensor 77GHz`: 653 PNG spectrograms from the public
+GCS bucket `cross-frequency_dataset` into `data/ci4r/11_class_activity_data/77GHz/<class>/`, 150 MB,
+every MD5 equal to the bucket listing, manifest `output/download_ci4r_77GHz.json` (size, MD5, SHA-256).
+Only rendered images exist (jet colour map, no axes, no physical scale), 804 x 1475 (Doppler x time).
+
+Loader `gaussian_classification/ci4r.py` (+ `test/test_ci4r.py`): jet inverted by nearest entry of
+matplotlib's 256-entry table (entries 28-32 share one uint8 colour: error <= 2/255 there), rows flipped,
+central `band` of the Doppler rows averaged into p bins, N(mu, Sigma) of the T = 1475 time columns,
+1/T covariance (columns strongly correlated: effective n << T). Exact duplicates (MD5) dropped (7
+"(copy)" files); recordings with a constant bin excluded (1: Crawl/04110014_1574698309, participant 14).
+Participant = characters 7-8 of the file name, 00 merged into 14 (spdnet-datasets convention,
+undocumented by the source). Checked by us: code 00 = 9 Towards recordings of 2019-11-25, code 14 =
+same date and no Towards, so the merge is plausible; 4 participants (10: 116, 14: 96, 29: 221, 30: 212
+recordings after exclusions), each with all 11 classes; 29 and 30 recorded on two dates each.
+
+Run (`python -m scripts.run_ci4r_classification --out output/run_ci4r_p64`): band 0.5, p = 64, 645
+recordings, log10 cond 4.1-8.0 (median 5.4); leave one participant out; d0 / c / perp / cov_only centers
+riemannian_frechet_mean, start arithmetic mean, max_iter 500, tol 1e-6, all 176 centers converged
+(|grad| <= 1e-6, 5-25 it, ~1 s each); mean_mahal log10 cond W 5.8; fisher-rao 91a11ee (only untracked
+egg-info, empty diff); 254 s. Numerical observation, this split only, chance 0.09:
+
+| method | participant 10 / 14 / 29 / 30 | mean +- std | pooled | macro F1 |
+|---|---|---|---|---|
+| d_0 | .414 .667 .529 .759 | 0.592 +- 0.132 | 0.605 | 0.603 |
+| delta_c | .414 .667 .525 .764 | 0.592 +- 0.134 | 0.605 | 0.603 |
+| delta_perp | .422 .667 .525 .759 | 0.593 +- 0.129 | 0.605 | 0.603 |
+| mean_euclid | .509 .583 .561 .538 | 0.548 +- 0.028 | 0.547 | 0.538 |
+| mean_mahal | .526 .552 .502 .618 | 0.550 +- 0.043 | 0.552 | 0.551 |
+| cov_only | .431 .667 .511 .759 | 0.592 +- 0.128 | 0.602 | 0.600 |
+
+d_0, delta_c, delta_perp and cov_only are practically the same classifier here (McNemar 2/2, 1/1,
+2/2; vs cov_only 7/5): the covariance term dominates, the mean adds nothing. Gaussian methods vs
+mean-only: pooled McNemar d_0 vs mean_euclid 95/58 (p = 0.004, optimistic), but per participant the
+sign changes (d_0 - mean_euclid: -9.5, +8.3, -3.2, +22.2 points): no grouped evidence of an advantage
+with 4 participants. Recall: Away ~1.0 for all; Bend and Toes ~0.22 for the Gaussian methods; mean
+methods better on Bend / Crawl, Gaussian ones on Kneel / Pick / Towards. Unlike HyperLeaf, mean_mahal
+does not dominate.
+
+Open: band and p sensitivity; xethru / 24 GHz sensors (xethru needs a regularized estimator per
+spdnet-datasets); Dop-NET and MVDoppler; why the mean term is negligible (ratio of the two terms of d_0).
+
+## Results summary (2026-12-11)
+
+`python -m scripts.make_results_summary` writes `output/results_summary.txt` (French): per dataset a
+description of data and preprocessing, then per complete run the samples per class, train / test
+sizes per fold, and per method accuracy, balanced accuracy, macro F1 and per-class recall as mean +-
+std over folds (ddof = 0 everywhere; some earlier tables, e.g. wheat run 1, used ddof = 1, hence
+slightly different stds), recomputed from predictions.npz; HAR read from ../fisher-rao/output.
+Incomplete runs listed with fold 0 only.
