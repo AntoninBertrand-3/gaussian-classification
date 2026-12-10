@@ -1,0 +1,10 @@
+loaded 750 leaves in 15 s; {'n_leaves': 750, 'class_counts': [350, 400], 'excluded_short': [], 'n_pixels': {'min': 977, 'median': 2246.5, 'max': 5227}, 'saturated_pixel_share': {'median': 0.011862305412649266, 'max': 0.4009809932556714}, 'log10_condition': {'min': 5.446584227212401, 'median': 6.397557193822482, 'max': 6.8425492517359245}}
+[fold 0 d0 Kvium N=280] tolerance reached, 128 it, |grad| 8.56e-07, 41.9 s, t=57s
+[fold 0 d0 Sheriff N=320] tolerance reached, 131 it, |grad| 9.10e-07, 53.8 s, t=111s
+[fold 0 d0] accuracy 0.627  macro F1 0.626  fit 96 s
+[fold 0 c Kvium N=280] tolerance reached, 115 it, |grad| 9.96e-07, 26.0 s, t=137s
+[fold 0 c Sheriff N=320] tolerance reached, 259 it, |grad| 9.55e-07, 85.0 s, t=222s
+[fold 0 c] accuracy 0.733  macro F1 0.733  fit 111 s
+[fold 0 perp Kvium N=280] tolerance reached, 135 it, |grad| 7.52e-07, 22.9 s, t=245s
+[fold 0 perp Sheriff N=320] tolerance reached, 162 it, |grad| 9.26e-07, 31.2 s, t=276s
+[fold 0 perp] accuracy 0.627  macro F1 0.626  fit 54 s

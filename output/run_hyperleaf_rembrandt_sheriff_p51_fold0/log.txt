@@ -1,0 +1,15 @@
+loaded 830 leaves in 18 s; {'n_leaves': 830, 'class_counts': [430, 400], 'excluded_short': [], 'n_pixels': {'min': 1248, 'median': 2558.0, 'max': 6990}, 'saturated_pixel_share': {'median': 0.015047196208752833, 'max': 0.5056716417910447}, 'log10_condition': {'min': 5.826951686154917, 'median': 6.408995643458464, 'max': 6.788966477097846}}
+[fold 0 d0 Rembrandt N=344] tolerance reached, 123 it, |grad| 9.00e-07, 51.2 s, t=69s
+[fold 0 d0 Sheriff N=320] tolerance reached, 133 it, |grad| 8.65e-07, 65.5 s, t=135s
+[fold 0 d0] accuracy 0.807  macro F1 0.807  fit 117 s
+[fold 0 c Rembrandt N=344] tolerance reached, 174 it, |grad| 9.65e-07, 55.1 s, t=190s
+[fold 0 c Sheriff N=320] max_iter = 300 reached, 300 it, |grad| 3.37e-05, 80.8 s, t=271s
+[fold 0 c] accuracy 0.819  macro F1 0.819  fit 136 s
+[fold 0 perp Rembrandt N=344] tolerance reached, 168 it, |grad| 8.39e-07, 35.4 s, t=306s
+[fold 0 perp Sheriff N=320] tolerance reached, 171 it, |grad| 8.49e-07, 35.3 s, t=341s
+[fold 0 perp] accuracy 0.795  macro F1 0.795  fit 71 s
+d0: accuracy 0.807 +- 0.000, pooled 0.807, recall [0.791, 0.825]
+c: accuracy 0.819 +- 0.000, pooled 0.819, recall [0.814, 0.825]
+perp: accuracy 0.795 +- 0.000, pooled 0.795, recall [0.779, 0.812]
+McNemar {'d0_vs_c': {'only_first_correct': 1, 'only_second_correct': 3, 'exact_pvalue': 0.625}, 'd0_vs_perp': {'only_first_correct': 3, 'only_second_correct': 1, 'exact_pvalue': 0.625}, 'c_vs_perp': {'only_first_correct': 5, 'only_second_correct': 1, 'exact_pvalue': 0.21875}}
+finished in 342 s

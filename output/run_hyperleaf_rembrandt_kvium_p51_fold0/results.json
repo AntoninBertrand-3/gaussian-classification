@@ -1,0 +1,306 @@
+{
+ "experiment": "HyperLeaf2024 cultivar classification, nearest Frechet center, stratified CV",
+ "data": {
+  "source": "data\\hyperleaf",
+  "competition": "https://www.kaggle.com/competitions/hyperleaf2024",
+  "download_record": "output\\download_hyperleaf.json",
+  "cultivars": [
+   "Rembrandt",
+   "Kvium"
+  ],
+  "subset": "labelled training leaves (train.csv) of these cultivars",
+  "n_leaves": 780,
+  "class_counts": [
+   430,
+   350
+  ],
+  "excluded_short": [],
+  "n_pixels": {
+   "min": 977,
+   "median": 2651.0,
+   "max": 6990
+  },
+  "saturated_pixel_share": {
+   "median": 0.008414379957283169,
+   "max": 0.5056716417910447
+  },
+  "log10_condition": {
+   "min": 5.446584227212401,
+   "median": 6.379636129912975,
+   "max": 6.8425492517359245
+  }
+ },
+ "preprocessing": {
+  "bands": "204 bands averaged in consecutive groups of 4: p = 51",
+  "radiometry": "values of the competition TIFFs as distributed (uint16), no further calibration",
+  "pixels": "leaf = pixels nonzero in at least one band; pixels equal to 65535 in any band removed; leaves with < 2p pixels excluded",
+  "estimator": "sample mean and covariance, denominator n (ddof = 0)"
+ },
+ "split": {
+  "kind": "stratified 5-fold (gaussian_classification.classification.stratified_folds), seed 0",
+  "caveat": "no plot/field identifier: leaves of one plot may fall in train and test",
+  "folds_run": [
+   0
+  ]
+ },
+ "optimizer": {
+  "function": "fisher_rao.mean.riemannian_frechet_mean",
+  "start": "arithmetic mean",
+  "max_iter": 300,
+  "tol": 1e-06
+ },
+ "methods": {
+  "d0": "d_0^2 (fisher_rao.distance.dist2_d0), approximation of the Fisher-Rao distance",
+  "c": "delta_c^2 (dist2_delta_c), directed triangle divergence, Collas et al. Cor. 1, center first",
+  "perp": "delta_perp^2 (dist2_delta_perp), directed triangle divergence, Collas et al. Cor. 2, center first"
+ },
+ "decision": "argmin_k dist2(center_k, P), center first",
+ "fisher_rao": {
+  "commit": "91a11ee3e935704d5c386f13428381fee57583f5",
+  "clean": false,
+  "diff_file": "output\\run_hyperleaf_rembrandt_kvium_p51_fold0\\fisher_rao.diff",
+  "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "untracked": [
+   "fisher_rao.egg-info/PKG-INFO",
+   "fisher_rao.egg-info/SOURCES.txt",
+   "fisher_rao.egg-info/dependency_links.txt",
+   "fisher_rao.egg-info/requires.txt",
+   "fisher_rao.egg-info/top_level.txt"
+  ]
+ },
+ "environment": {
+  "python": "3.11.4",
+  "numpy": "2.3.1"
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "n_train": 624,
+   "n_test": 156,
+   "methods": {
+    "d0": {
+     "metrics": {
+      "accuracy": 0.5576923076923077,
+      "recall": [
+       0.45348837209302323,
+       0.6857142857142857
+      ],
+      "macro_f1": 0.5562152133580704,
+      "confusion": [
+       [
+        39,
+        47
+       ],
+       [
+        22,
+        48
+       ]
+      ]
+     },
+     "centers": [
+      {
+       "objective": 33.78135226510088,
+       "grad_norm": 8.99576214644515e-07,
+       "converged": true,
+       "n_iter": 123,
+       "n_evals": 210,
+       "message": "tolerance reached",
+       "runtime": 56.21786989999964
+      },
+      {
+       "objective": 32.97426988691079,
+       "grad_norm": 9.57617668144425e-07,
+       "converged": true,
+       "n_iter": 123,
+       "n_evals": 207,
+       "message": "tolerance reached",
+       "runtime": 65.33829970000079
+      }
+     ],
+     "fit_time": 121.56759740000052,
+     "predict_time": 0.3249376999992819
+    },
+    "c": {
+     "metrics": {
+      "accuracy": 0.5576923076923077,
+      "recall": [
+       0.45348837209302323,
+       0.6857142857142857
+      ],
+      "macro_f1": 0.5562152133580704,
+      "confusion": [
+       [
+        39,
+        47
+       ],
+       [
+        22,
+        48
+       ]
+      ]
+     },
+     "centers": [
+      {
+       "objective": 34.74317124747895,
+       "grad_norm": 9.649893137606557e-07,
+       "converged": true,
+       "n_iter": 174,
+       "n_evals": 347,
+       "message": "tolerance reached",
+       "runtime": 13674.010536200003
+      },
+      {
+       "objective": 33.38790651900772,
+       "grad_norm": 8.881476875576239e-07,
+       "converged": true,
+       "n_iter": 115,
+       "n_evals": 223,
+       "message": "tolerance reached",
+       "runtime": 42.73472690000199
+      }
+     ],
+     "fit_time": 13716.7741174,
+     "predict_time": 0.21630789999471745
+    },
+    "perp": {
+     "metrics": {
+      "accuracy": 0.5512820512820513,
+      "recall": [
+       0.4418604651162791,
+       0.6857142857142857
+      ],
+      "macro_f1": 0.5494305991087638,
+      "confusion": [
+       [
+        38,
+        48
+       ],
+       [
+        22,
+        48
+       ]
+      ]
+     },
+     "centers": [
+      {
+       "objective": 28.255031619187946,
+       "grad_norm": 8.39374379817511e-07,
+       "converged": true,
+       "n_iter": 168,
+       "n_evals": 235,
+       "message": "tolerance reached",
+       "runtime": 29.741300800000317
+      },
+      {
+       "objective": 27.553056729830196,
+       "grad_norm": 8.209316826744707e-07,
+       "converged": true,
+       "n_iter": 135,
+       "n_evals": 177,
+       "message": "tolerance reached",
+       "runtime": 17.882926400001452
+      }
+     ],
+     "fit_time": 47.631103200001235,
+     "predict_time": 0.08267540000088047
+    }
+   }
+  }
+ ],
+ "summary": {
+  "d0": {
+   "accuracy_per_fold": [
+    0.5576923076923077
+   ],
+   "accuracy_mean": 0.5576923076923077,
+   "accuracy_std": 0.0,
+   "pooled": {
+    "accuracy": 0.5576923076923077,
+    "recall": [
+     0.45348837209302323,
+     0.6857142857142857
+    ],
+    "macro_f1": 0.5562152133580704,
+    "confusion": [
+     [
+      39,
+      47
+     ],
+     [
+      22,
+      48
+     ]
+    ]
+   }
+  },
+  "c": {
+   "accuracy_per_fold": [
+    0.5576923076923077
+   ],
+   "accuracy_mean": 0.5576923076923077,
+   "accuracy_std": 0.0,
+   "pooled": {
+    "accuracy": 0.5576923076923077,
+    "recall": [
+     0.45348837209302323,
+     0.6857142857142857
+    ],
+    "macro_f1": 0.5562152133580704,
+    "confusion": [
+     [
+      39,
+      47
+     ],
+     [
+      22,
+      48
+     ]
+    ]
+   }
+  },
+  "perp": {
+   "accuracy_per_fold": [
+    0.5512820512820513
+   ],
+   "accuracy_mean": 0.5512820512820513,
+   "accuracy_std": 0.0,
+   "pooled": {
+    "accuracy": 0.5512820512820513,
+    "recall": [
+     0.4418604651162791,
+     0.6857142857142857
+    ],
+    "macro_f1": 0.5494305991087638,
+    "confusion": [
+     [
+      38,
+      48
+     ],
+     [
+      22,
+      48
+     ]
+    ]
+   }
+  }
+ },
+ "mcnemar": {
+  "note": "exact McNemar on out-of-fold predictions; optimistic, leaves may be correlated within plots",
+  "d0_vs_c": {
+   "only_first_correct": 0,
+   "only_second_correct": 0,
+   "exact_pvalue": 1.0
+  },
+  "d0_vs_perp": {
+   "only_first_correct": 1,
+   "only_second_correct": 0,
+   "exact_pvalue": 1.0
+  },
+  "c_vs_perp": {
+   "only_first_correct": 1,
+   "only_second_correct": 0,
+   "exact_pvalue": 1.0
+  }
+ },
+ "runtime": 13906.834455299999
+}

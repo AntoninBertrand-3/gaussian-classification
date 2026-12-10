@@ -1,0 +1,22 @@
+{
+ "n_leaves": 810,
+ "class_counts": [
+  410,
+  400
+ ],
+ "excluded_short": [],
+ "n_pixels": {
+  "min": 158,
+  "median": 2459.5,
+  "max": 5396
+ },
+ "saturated_pixel_share": {
+  "median": 0.01436668751798098,
+  "max": 0.9493781365917522
+ },
+ "log10_condition": {
+  "min": 5.749814402882211,
+  "median": 6.393130998131776,
+  "max": 7.630114071045068
+ }
+}

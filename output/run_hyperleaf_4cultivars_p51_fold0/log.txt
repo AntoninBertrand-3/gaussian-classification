@@ -1,0 +1,23 @@
+loaded 1590 leaves in 34 s; {'n_leaves': 1590, 'class_counts': [410, 350, 430, 400], 'excluded_short': [], 'n_pixels': {'min': 158, 'median': 2556.0, 'max': 6990}, 'saturated_pixel_share': {'median': 0.0112182395644283, 'max': 0.9493781365917522}, 'log10_condition': {'min': 5.446584227212401, 'median': 6.385672234258937, 'max': 7.630114071045068}}
+[fold 0 d0 Heerup N=328] line search failed after 30 halvings, 117 it, |grad| 1.93e-06, 68.6 s, t=103s
+[fold 0 d0 Kvium N=280] tolerance reached, 128 it, |grad| 7.93e-07, 42.9 s, t=145s
+[fold 0 d0 Rembrandt N=344] tolerance reached, 120 it, |grad| 8.98e-07, 61.5 s, t=207s
+[fold 0 d0 Sheriff N=320] tolerance reached, 131 it, |grad| 8.14e-07, 61.0 s, t=268s
+[fold 0 d0] accuracy 0.381  macro F1 0.359  fit 234 s
+[fold 0 c Heerup N=328] tolerance reached, 122 it, |grad| 9.20e-07, 32.3 s, t=301s
+[fold 0 c Kvium N=280] tolerance reached, 119 it, |grad| 9.67e-07, 25.9 s, t=327s
+[fold 0 c Rembrandt N=344] tolerance reached, 166 it, |grad| 9.87e-07, 46.8 s, t=374s
+[fold 0 c Sheriff N=320] tolerance reached, 286 it, |grad| 9.74e-07, 92.2 s, t=466s
+[fold 0 c] accuracy 0.450  macro F1 0.444  fit 197 s
+[fold 0 perp Heerup N=328] tolerance reached, 153 it, |grad| 8.64e-07, 28.1 s, t=494s
+[fold 0 perp Kvium N=280] tolerance reached, 140 it, |grad| 7.82e-07, 21.2 s, t=516s
+[fold 0 perp Rembrandt N=344] tolerance reached, 166 it, |grad| 1.00e-06, 38.6 s, t=554s
+[fold 0 perp Sheriff N=320] tolerance reached, 163 it, |grad| 9.30e-07, 34.2 s, t=588s
+[fold 0 perp] accuracy 0.377  macro F1 0.351  fit 122 s
+d0: accuracy 0.381 +- 0.000, pooled 0.381, recall [0.11, 0.643, 0.407, 0.4]
+c: accuracy 0.450 +- 0.000, pooled 0.450, recall [0.268, 0.614, 0.395, 0.55]
+perp: accuracy 0.377 +- 0.000, pooled 0.377, recall [0.085, 0.643, 0.43, 0.388]
+McNemar {'d0_vs_c': {'only_first_correct': 6, 'only_second_correct': 28, 'exact_pvalue': 0.00019512558355927467}, 'd0_vs_perp': {'only_first_correct': 6, 'only_second_correct': 5, 'exact_pvalue': 1.0}, 'c_vs_perp': {'only_first_correct': 32, 'only_second_correct': 9, 'exact_pvalue': 0.000430857042374555}}
+finished in 589 s
+
+[exited with code 0]

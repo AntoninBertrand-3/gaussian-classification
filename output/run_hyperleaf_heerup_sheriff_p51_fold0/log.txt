@@ -1,0 +1,15 @@
+loaded 810 leaves in 21 s; {'n_leaves': 810, 'class_counts': [410, 400], 'excluded_short': [], 'n_pixels': {'min': 158, 'median': 2459.5, 'max': 5396}, 'saturated_pixel_share': {'median': 0.01436668751798098, 'max': 0.9493781365917522}, 'log10_condition': {'min': 5.749814402882211, 'median': 6.393130998131776, 'max': 7.630114071045068}}
+[fold 0 d0 Heerup N=328] line search failed after 30 halvings, 117 it, |grad| 1.93e-06, 76.7 s, t=98s
+[fold 0 d0 Sheriff N=320] tolerance reached, 131 it, |grad| 9.73e-07, 55.2 s, t=153s
+[fold 0 d0] accuracy 0.753  macro F1 0.753  fit 132 s
+[fold 0 c Heerup N=328] tolerance reached, 122 it, |grad| 9.20e-07, 31.8 s, t=185s
+[fold 0 c Sheriff N=320] tolerance reached, 268 it, |grad| 2.55e-08, 69.1 s, t=254s
+[fold 0 c] accuracy 0.790  macro F1 0.790  fit 101 s
+[fold 0 perp Heerup N=328] tolerance reached, 153 it, |grad| 8.64e-07, 29.3 s, t=283s
+[fold 0 perp Sheriff N=320] tolerance reached, 163 it, |grad| 9.02e-07, 31.2 s, t=315s
+[fold 0 perp] accuracy 0.759  macro F1 0.759  fit 61 s
+d0: accuracy 0.753 +- 0.000, pooled 0.753, recall [0.732, 0.775]
+c: accuracy 0.790 +- 0.000, pooled 0.790, recall [0.78, 0.8]
+perp: accuracy 0.759 +- 0.000, pooled 0.759, recall [0.732, 0.788]
+McNemar {'d0_vs_c': {'only_first_correct': 1, 'only_second_correct': 7, 'exact_pvalue': 0.0703125}, 'd0_vs_perp': {'only_first_correct': 0, 'only_second_correct': 1, 'exact_pvalue': 1.0}, 'c_vs_perp': {'only_first_correct': 7, 'only_second_correct': 2, 'exact_pvalue': 0.1796875}}
+finished in 315 s

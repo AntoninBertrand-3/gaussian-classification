@@ -1,0 +1,5 @@
+loaded 780 leaves in 21 s; {'n_leaves': 780, 'class_counts': [430, 350], 'excluded_short': [], 'n_pixels': {'min': 977, 'median': 2651.0, 'max': 6990}, 'saturated_pixel_share': {'median': 0.008414379957283169, 'max': 0.5056716417910447}, 'log10_condition': {'min': 5.446584227212401, 'median': 6.379636129912975, 'max': 6.8425492517359245}}
+[fold 0 d0 Rembrandt N=344] tolerance reached, 123 it, |grad| 9.00e-07, 76.7 s, t=97s
+[fold 0 d0 Kvium N=280] tolerance reached, 123 it, |grad| 9.58e-07, 72.0 s, t=169s
+[fold 0 d0] accuracy 0.558  macro F1 0.556  fit 149 s
+[fold 0 c Rembrandt N=344] tolerance reached, 174 it, |grad| 9.65e-07, 81.0 s, t=251s

@@ -372,5 +372,83 @@ pooled accuracy (mean +- std over folds), McNemar counts only-first / only-secon
 Same order delta_c > d_0 > delta_perp at every p; best accuracies at p = 34; p = 17 loses 1-3 points
 and narrows the gaps (c - d_0 per fold at p = 17: +4.2, +3.6, -1.8, +4.2, +1.2).
 
-Open: mean-only / covariance-only baselines on the same folds; Kvium and Sheriff (download running);
+Kvium (350) and Sheriff (400) downloaded 2026-12-10 (`--cultivars Heerup Kvium Rembrandt Sheriff`):
+all 1590 labelled leaves on disk, every cube 6 927 522 bytes, manifest rewritten for the four
+cultivars (11.01 GB, file list = train.csv). Two interruptions: process stopped by Claude Code for
+low system memory (one truncated cube deleted), then an HTTP read stalled on a 0-byte file for
+9 min (process killed, file deleted); the script has no request timeout.
+
+Kvium vs Sheriff, p = 51, seed 0 (2026-12-10, `--cultivars Kvium Sheriff --bin-width 4 --out
+output/run_hyperleaf_kvium_sheriff_p51`): 750 leaves (350 / 400, none excluded; saturated pixel share
+median 1.2 %, max 40 %; log10 cond 5.4-6.8). **Stopped by the user after fold 0** (partial
+results.json, no predictions.npz). Fold 0, ~150 test leaves: d_0 0.627, delta_c 0.733, delta_perp 0.627.
+
+Pairwise, fold 0 only (2026-12-10): `--folds` option added to the run script (summary and McNemar
+then cover the tested leaves only). p = 51, seed 0, stratified 5-fold of each pair, fold 0
+(150-166 test leaves), outputs `output/run_hyperleaf_<a>_<b>_p51_fold0/`. Numerical observation, one
+fold, no usable uncertainty:
+
+| pair | d_0 | delta_c | delta_perp | McNemar d_0 / c |
+|---|---|---|---|---|
+| Heerup / Kvium | 0.559 | 0.586 | 0.572 | 3 / 7 |
+| Heerup / Sheriff | 0.753 | 0.790 | 0.759 | 1 / 7 |
+| Rembrandt / Kvium | 0.558 | 0.558 | 0.551 | 0 / 0 |
+| Rembrandt / Sheriff | 0.807 | 0.819 | 0.795 | 1 / 3 |
+
+Kvium is hard to separate from Heerup and Rembrandt (~0.56), Sheriff is not (0.75-0.82). Warnings:
+Rembrandt / Sheriff delta_c Sheriff center hit max_iter 300 at |grad| 3.4e-5 (not stationary to tol);
+Rembrandt / Kvium `log.txt` stops at 17:14 mid-run while results.json / predictions.npz are complete
+(21:12): convergence trace of 3 centers missing (cause unverified, probably laptop sleep).
+
+Rembrandt vs Sheriff, 5 folds (2026-12-10, `--cultivars Rembrandt Sheriff --bin-width 4 --max-iter
+500 --out output/run_hyperleaf_rembrandt_sheriff_p51`): 830 leaves, p = 51, seed 0, 1654 s. max_iter
+raised 300 -> 500 because the delta_c Sheriff center needs 298-480 iterations (all reach |grad| <= 1e-6
+now); fold 0 predictions identical to the fold-0-only run (only the delta_c Sheriff distances move).
+2 d_0 Rembrandt centers stopped by line-search failure (|grad| 1.2-1.3e-6). Numerical observation:
+
+| method | acc. per fold | mean +- std | macro F1 | recall Rembrandt / Sheriff |
+|---|---|---|---|---|
+| d_0 | .807 .669 .729 .627 .747 | 0.716 +- 0.063 | 0.716 | 0.693 / 0.740 |
+| delta_c | .819 .717 .735 .717 .753 | 0.748 +- 0.038 | 0.748 | 0.726 / 0.772 |
+| delta_perp | .795 .675 .735 .596 .705 | 0.701 +- 0.066 | 0.701 | 0.693 / 0.710 |
+
+McNemar (optimistic): d_0 vs c 11/38 (p = 1e-4), d_0 vs perp 20/8 (p = 0.04), c vs perp 57/18
+(p = 7e-6). delta_c >= d_0 on 5/5 folds (+0.6 to +9.0 points); fold 0 (0.81) was the easiest fold.
+
+Mean-only / covariance-only baselines (2026-12-10), new script `scripts/run_hyperleaf_baselines.py`
+(definitions of the wheat / rice baselines: mean_euclid, mean_mahal with pooled within-class
+covariance W of the leaf means on the training fold, N - K, no regularization; cov_only = SPD Karcher
+mean = d_0 center of N(0, Sigma_i), max_iter 500, prediction d_SPD). Same descriptors and folds as the
+reference run (ids, labels checked, folds read from its predictions.npz); fisher-rao 91a11ee, empty
+diff. All cov_only centers converged (|grad| <= 1e-6, ~25 it). Numerical observation, pooled accuracy:
+
+| pair (reference) | mean_euclid | mean_mahal | cov_only | d_0 | delta_c | delta_perp |
+|---|---|---|---|---|---|---|
+| Rembrandt / Sheriff (`run_hyperleaf_rembrandt_sheriff_p51`) | 0.682 | **0.990** | 0.707 | 0.716 | 0.748 | 0.701 |
+| Heerup / Rembrandt (`run_hyperleaf_p51`) | 0.549 | **0.840** | 0.567 | 0.606 | 0.635 | 0.582 |
+
+Rembrandt / Sheriff mean_mahal per fold .988-.994 (log10 cond W 7.4); McNemar mean_mahal vs delta_c
+203/2. Heerup / Rembrandt mean_mahal per fold .786-.887. cov_only vs delta_c 33/67 (p = 9e-4) on
+R / S; cov_only ~ d_0 ~ delta_perp. So the Gaussian methods, which measure mean differences in the
+leaf's own pixel covariance, are far below a supervised linear discriminant on the leaf means
+(between-leaf scatter W). Heuristic reading, unverified: the cultivar signal lies in directions of
+small leaf-to-leaf variance that the pixel covariance does not single out; a cultivar / acquisition
+confound (plots imaged separately) cannot be excluded without plot or date metadata.
+
+4 cultivars, fold 0 only (2026-12-10, `--cultivars Heerup Kvium Rembrandt Sheriff --bin-width 4
+--folds 0 --out output/run_hyperleaf_4cultivars_p51_fold0`): 1590 leaves (410 / 350 / 430 / 400, none
+excluded), p = 51, seed 0, 318 test leaves, 589 s. All 12 centers to |grad| <= 1e-6 except d_0 Heerup
+(line-search failure at 1.9e-6). Numerical observation, one fold (chance 0.25):
+
+| method | accuracy | macro F1 | recall Heerup / Kvium / Rembrandt / Sheriff |
+|---|---|---|---|
+| d_0 | 0.381 | 0.359 | 0.110 / 0.643 / 0.407 / 0.400 |
+| delta_c | 0.450 | 0.444 | 0.268 / 0.614 / 0.395 / 0.550 |
+| delta_perp | 0.377 | 0.351 | 0.085 / 0.643 / 0.430 / 0.388 |
+
+McNemar (optimistic): d_0 vs c 6/28 (p = 2e-4), d_0 vs perp 6/5, c vs perp 32/9 (p = 4e-4). Many leaves
+are predicted Kvium (145/318 for d_0); Heerup is mostly absorbed by Kvium. log.txt copied from the
+console capture (the script logs only through stdout redirection).
+
+Open: baselines on the other pairs and 4 cultivars; why mean_mahal wins (LDA on leaf means, acquisition confound?); Kvium vs Sheriff folds 1-4; 4-cultivar folds 1-4;
 p = 102 cost.

@@ -1,0 +1,41 @@
+loaded 830 leaves, p = 51, in 17 s; folds [0, 1, 2, 3, 4]
+[fold 0 cov_only Rembrandt N=344] tolerance reached, 26 it, |grad| 5.39e-07, 10.5 s
+[fold 0 cov_only Sheriff N=320] tolerance reached, 25 it, |grad| 2.57e-07, 9.1 s
+fold 0: mean_euclid 0.771, mean_mahal 1.000, cov_only 0.825
+[fold 1 cov_only Rembrandt N=344] tolerance reached, 23 it, |grad| 7.78e-07, 9.0 s
+[fold 1 cov_only Sheriff N=320] tolerance reached, 26 it, |grad| 2.60e-07, 8.5 s
+fold 1: mean_euclid 0.590, mean_mahal 0.994, cov_only 0.681
+[fold 2 cov_only Rembrandt N=344] tolerance reached, 24 it, |grad| 6.59e-07, 9.3 s
+[fold 2 cov_only Sheriff N=320] tolerance reached, 22 it, |grad| 8.71e-07, 7.8 s
+fold 2: mean_euclid 0.669, mean_mahal 0.976, cov_only 0.747
+[fold 3 cov_only Rembrandt N=344] tolerance reached, 24 it, |grad| 3.07e-07, 9.0 s
+[fold 3 cov_only Sheriff N=320] tolerance reached, 23 it, |grad| 2.04e-07, 8.3 s
+fold 3: mean_euclid 0.675, mean_mahal 0.994, cov_only 0.602
+[fold 4 cov_only Rembrandt N=344] tolerance reached, 24 it, |grad| 1.29e-07, 9.6 s
+[fold 4 cov_only Sheriff N=320] tolerance reached, 26 it, |grad| 8.71e-07, 9.9 s
+fold 4: mean_euclid 0.705, mean_mahal 0.988, cov_only 0.681
+
+p = 51
+method       accuracy (mean +- std)  pooled  macro F1  recall
+mean_euclid  0.682 +- 0.058   0.682   0.682   [0.679, 0.685]
+mean_mahal   0.990 +- 0.008   0.990   0.990   [0.986, 0.995]
+cov_only     0.707 +- 0.075   0.707   0.707   [0.705, 0.71]
+d0           0.716 +- 0.063   0.716   0.716   [0.693, 0.74]
+c            0.748 +- 0.038   0.748   0.748   [0.726, 0.772]
+perp         0.701 +- 0.066   0.701   0.701   [0.693, 0.71]
+mean_euclid_vs_mean_mahal: 3/259 p = 8.1e-73
+mean_euclid_vs_cov_only: 80/101 p = 0.14
+mean_euclid_vs_d0: 58/86 p = 0.024
+mean_euclid_vs_c: 49/104 p = 1e-05
+mean_euclid_vs_perp: 70/86 p = 0.23
+mean_mahal_vs_cov_only: 238/3 p = 1.3e-66
+mean_mahal_vs_d0: 231/3 p = 1.5e-64
+mean_mahal_vs_c: 203/2 p = 8.2e-58
+mean_mahal_vs_perp: 243/3 p = 4.4e-68
+cov_only_vs_d0: 26/33 p = 0.43
+cov_only_vs_c: 33/67 p = 0.00087
+cov_only_vs_perp: 21/16 p = 0.51
+d0_vs_c: 11/38 p = 0.00014
+d0_vs_perp: 20/8 p = 0.036
+c_vs_perp: 57/18 p = 7.2e-06
+finished in 109 s

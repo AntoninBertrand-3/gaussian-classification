@@ -56,6 +56,8 @@ def main() -> None:
     parser.add_argument("--keep-saturated", action="store_true")
     parser.add_argument("--n-folds", type=int, default=5)
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--folds", type=int, nargs="+",
+                        help="run only these folds (default all); summary and McNemar then cover their test leaves only")
     parser.add_argument("--max-iter", type=int, default=300)
     parser.add_argument("--tol", type=float, default=1e-6)
     parser.add_argument("--methods", nargs="+", default=list(METHODS), choices=list(METHODS))
@@ -111,7 +113,9 @@ def main() -> None:
     d2_all = {k: np.full((len(labels), K), np.nan) for k in args.methods}
     saved_centers = {}
 
-    for fold in range(args.n_folds):
+    run_folds = args.folds if args.folds is not None else list(range(args.n_folds))
+    results["split"]["folds_run"] = run_folds
+    for fold in run_folds:
         test = folds == fold
         train = ~test
         fold_result = dict(fold=fold, n_train=int(train.sum()), n_test=int(test.sum()), methods={})
@@ -144,16 +148,17 @@ def main() -> None:
                                                          indent=1), encoding="utf-8")
         results["folds"].append(fold_result)
 
+    tested = np.isin(folds, run_folds)
     for k in args.methods:
         accs = [f["methods"][k]["metrics"]["accuracy"] for f in results["folds"]]
         results["summary"][k] = dict(accuracy_per_fold=accs, accuracy_mean=float(np.mean(accs)),
                                      accuracy_std=float(np.std(accs)),
-                                     pooled=classification_metrics(labels, predictions[k], K))
+                                     pooled=classification_metrics(labels[tested], predictions[k][tested], K))
     mcnemar = {}
     for i, a in enumerate(args.methods):
         for b in args.methods[i + 1:]:
-            only_a = int(np.sum((predictions[a] == labels) & (predictions[b] != labels)))
-            only_b = int(np.sum((predictions[b] == labels) & (predictions[a] != labels)))
+            right_a, right_b = predictions[a][tested] == labels[tested], predictions[b][tested] == labels[tested]
+            only_a, only_b = int(np.sum(right_a & ~right_b)), int(np.sum(right_b & ~right_a))
             pvalue = binomtest(only_a, only_a + only_b).pvalue if only_a + only_b else 1.0
             mcnemar[f"{a}_vs_{b}"] = dict(only_first_correct=only_a, only_second_correct=only_b,
                                           exact_pvalue=float(pvalue))
