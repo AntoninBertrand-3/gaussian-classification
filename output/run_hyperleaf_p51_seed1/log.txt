@@ -1,0 +1,51 @@
+loaded 840 leaves in 25 s; {'n_leaves': 840, 'class_counts': [410, 430], 'excluded_short': [], 'n_pixels': {'min': 158, 'median': 2916.5, 'max': 6990}, 'saturated_pixel_share': {'median': 0.010495540474449006, 'max': 0.9493781365917522}, 'log10_condition': {'min': 5.749814402882211, 'median': 6.377324131413236, 'max': 7.630114071045068}}
+[fold 0 d0 Heerup N=328] tolerance reached, 117 it, |grad| 8.70e-07, 50.9 s, t=76s
+[fold 0 d0 Rembrandt N=344] tolerance reached, 116 it, |grad| 9.44e-07, 51.3 s, t=128s
+[fold 0 d0] accuracy 0.685  macro F1 0.685  fit 102 s
+[fold 0 c Heerup N=328] tolerance reached, 128 it, |grad| 9.22e-07, 37.7 s, t=165s
+[fold 0 c Rembrandt N=344] tolerance reached, 157 it, |grad| 9.62e-07, 50.2 s, t=216s
+[fold 0 c] accuracy 0.702  macro F1 0.702  fit 88 s
+[fold 0 perp Heerup N=328] tolerance reached, 151 it, |grad| 9.58e-07, 32.2 s, t=248s
+[fold 0 perp Rembrandt N=344] tolerance reached, 159 it, |grad| 8.85e-07, 36.4 s, t=284s
+[fold 0 perp] accuracy 0.655  macro F1 0.655  fit 69 s
+[fold 1 d0 Heerup N=328] line search failed after 30 halvings, 113 it, |grad| 2.58e-06, 64.9 s, t=349s
+[fold 1 d0 Rembrandt N=344] tolerance reached, 125 it, |grad| 7.47e-07, 67.3 s, t=417s
+[fold 1 d0] accuracy 0.560  macro F1 0.559  fit 132 s
+[fold 1 c Heerup N=328] tolerance reached, 116 it, |grad| 8.77e-07, 34.0 s, t=451s
+[fold 1 c Rembrandt N=344] tolerance reached, 179 it, |grad| 9.34e-07, 56.6 s, t=507s
+[fold 1 c] accuracy 0.601  macro F1 0.601  fit 91 s
+[fold 1 perp Heerup N=328] tolerance reached, 148 it, |grad| 9.30e-07, 28.9 s, t=536s
+[fold 1 perp Rembrandt N=344] tolerance reached, 172 it, |grad| 7.96e-07, 37.6 s, t=574s
+[fold 1 perp] accuracy 0.565  macro F1 0.565  fit 66 s
+[fold 2 d0 Heerup N=328] line search failed after 30 halvings, 111 it, |grad| 2.48e-06, 52.7 s, t=627s
+[fold 2 d0 Rembrandt N=344] tolerance reached, 117 it, |grad| 9.70e-07, 52.9 s, t=680s
+[fold 2 d0] accuracy 0.690  macro F1 0.690  fit 106 s
+[fold 2 c Heerup N=328] tolerance reached, 133 it, |grad| 8.78e-07, 37.1 s, t=717s
+[fold 2 c Rembrandt N=344] tolerance reached, 175 it, |grad| 9.84e-07, 52.4 s, t=769s
+[fold 2 c] accuracy 0.696  macro F1 0.696  fit 90 s
+[fold 2 perp Heerup N=328] tolerance reached, 158 it, |grad| 6.71e-07, 30.7 s, t=800s
+[fold 2 perp Rembrandt N=344] tolerance reached, 159 it, |grad| 8.21e-07, 34.2 s, t=834s
+[fold 2 perp] accuracy 0.649  macro F1 0.649  fit 65 s
+[fold 3 d0 Heerup N=328] line search failed after 30 halvings, 109 it, |grad| 2.74e-06, 58.1 s, t=893s
+[fold 3 d0 Rembrandt N=344] tolerance reached, 124 it, |grad| 8.37e-07, 54.6 s, t=947s
+[fold 3 d0] accuracy 0.577  macro F1 0.576  fit 113 s
+[fold 3 c Heerup N=328] tolerance reached, 112 it, |grad| 8.56e-07, 29.6 s, t=977s
+[fold 3 c Rembrandt N=344] tolerance reached, 168 it, |grad| 9.38e-07, 49.3 s, t=1026s
+[fold 3 c] accuracy 0.607  macro F1 0.607  fit 79 s
+[fold 3 perp Heerup N=328] tolerance reached, 144 it, |grad| 8.29e-07, 27.4 s, t=1054s
+[fold 3 perp Rembrandt N=344] tolerance reached, 167 it, |grad| 9.58e-07, 34.9 s, t=1089s
+[fold 3 perp] accuracy 0.554  macro F1 0.552  fit 62 s
+[fold 4 d0 Heerup N=328] tolerance reached, 115 it, |grad| 6.78e-07, 46.3 s, t=1135s
+[fold 4 d0 Rembrandt N=344] tolerance reached, 124 it, |grad| 8.21e-07, 53.9 s, t=1189s
+[fold 4 d0] accuracy 0.536  macro F1 0.535  fit 100 s
+[fold 4 c Heerup N=328] tolerance reached, 113 it, |grad| 8.48e-07, 29.7 s, t=1219s
+[fold 4 c Rembrandt N=344] tolerance reached, 177 it, |grad| 9.96e-07, 52.3 s, t=1271s
+[fold 4 c] accuracy 0.613  macro F1 0.613  fit 82 s
+[fold 4 perp Heerup N=328] tolerance reached, 143 it, |grad| 7.93e-07, 26.9 s, t=1298s
+[fold 4 perp Rembrandt N=344] tolerance reached, 170 it, |grad| 7.93e-07, 35.2 s, t=1333s
+[fold 4 perp] accuracy 0.524  macro F1 0.524  fit 62 s
+d0: accuracy 0.610 +- 0.065, pooled 0.610, recall [0.598, 0.621]
+c: accuracy 0.644 +- 0.045, pooled 0.644, recall [0.668, 0.621]
+perp: accuracy 0.589 +- 0.053, pooled 0.589, recall [0.578, 0.6]
+McNemar {'d0_vs_c': {'only_first_correct': 6, 'only_second_correct': 35, 'exact_pvalue': 4.873598300036974e-06}, 'd0_vs_perp': {'only_first_correct': 24, 'only_second_correct': 7, 'exact_pvalue': 0.003326892852783203}, 'c_vs_perp': {'only_first_correct': 52, 'only_second_correct': 6, 'exact_pvalue': 3.1581898207733166e-10}}
+finished in 1333 s

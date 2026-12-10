@@ -310,3 +310,67 @@ reversal is data-dependent.
 Open: calibrated comparison at p = 32/64/128 with the matching raw control (all six methods);
 d_F cost at p = 32.
 
+## HyperLeaf2024 (Kaggle, Laprade et al., CVPRW 2024) -- 2026-12-10
+
+Data: labelled training leaves (train.csv) of Heerup (410) and Rembrandt (430), downloaded by
+`python -m scripts.download_hyperleaf` into `data/hyperleaf/images/` (840 TIFFs, 5.82 GB, SHA-256
+in `output/download_hyperleaf.json`; first attempt interrupted at 726 files by Kaggle 429 rate
+limits, resumed 2026-12-10). Cubes uint16 (204 bands, 48 x 352), background 0 in every band.
+Loader `gaussian_classification/hyperleaf.py` (+ `test/test_hyperleaf.py`): leaf = nonzero pixels,
+pixels equal to 65535 in any band removed (median 1 % of a leaf, max 95 %), bands averaged by
+`bin_width`, 1/n covariance, leaves with < 2p pixels excluded. No plot/field id: no grouped split.
+
+Run 1 (`python -m scripts.run_hyperleaf_classification --bin-width 4 --out output/run_hyperleaf_p51`):
+p = 51, 840 leaves (none excluded), log10 cond 5.7-7.6 (median 6.4); stratified 5-fold seed 0;
+centers riemannian_frechet_mean, start arithmetic mean, max_iter 300, tol 1e-6; fisher-rao 91a11ee
+(only untracked egg-info, empty diff). All 30 centers stationary to |grad| <= 1.9e-6 (3 d_0 centers
+stopped by line-search failure at 1.2-1.9e-6). Wall time 8565 s, inflated by a concurrent p = 102
+run (see below) and possibly sleep: runtimes not reliable. Numerical observation, this split only:
+
+| method | acc. per fold | mean +- std | macro F1 | recall Heerup / Rembrandt |
+|---|---|---|---|---|
+| d_0 | .601 .583 .637 .631 .577 | 0.606 +- 0.024 | 0.605 | 0.578 / 0.633 |
+| delta_c | .673 .631 .637 .643 .589 | 0.635 +- 0.027 | 0.635 | 0.654 / 0.616 |
+| delta_perp | .595 .565 .601 .595 .554 | 0.582 +- 0.019 | 0.581 | 0.554 / 0.609 |
+
+Exact McNemar on the 840 out-of-fold predictions: d_0 vs delta_c 13/37 (p = 9e-4), d_0 vs
+delta_perp 25/5 (p = 3e-4), delta_c vs delta_perp 55/11 (p = 4e-8); optimistic (leaves of one plot
+may be correlated). Order delta_c >= d_0 >= delta_perp on every fold (c - d_0: +7.1, +4.8, 0, +1.2,
++1.2 points). Accuracy by fertilizer level 0 / 0.5 / 1: d_0 .683/.533/.582, c .709/.583/.609,
+perp .652/.483/.564.
+
+p = 102 (`--bin-width 2`, `output/run_hyperleaf_p102/`): 833 leaves (7 Heerup with < 204 unsaturated
+pixels excluded, so different folds); stopped by the user after ~2 h 10 without one center finished.
+
+Second split seed (2026-12-10), `--seed 1 --out output/run_hyperleaf_p51_seed1`, same descriptors
+(ids checked), fisher-rao 91a11ee (empty diff), 1333 s alone on the laptop. 30 centers stationary to
+|grad| <= 2.7e-6 (3 d_0 centers stopped by line-search failure). Numerical observation:
+
+| method | acc. per fold seed 1 | mean +- std | macro F1 | recall H / R | correct s0 / s1 | same prediction s0 vs s1 |
+|---|---|---|---|---|---|---|
+| d_0 | .685 .560 .690 .577 .536 | 0.610 +- 0.065 | 0.609 | 0.598 / 0.621 | 509 / 512 | 93.9 % |
+| delta_c | .702 .601 .696 .607 .613 | 0.644 +- 0.045 | 0.644 | 0.668 / 0.621 | 533 / 541 | 93.8 % |
+| delta_perp | .655 .565 .649 .554 .524 | 0.589 +- 0.053 | 0.589 | 0.578 / 0.600 | 489 / 495 | 94.5 % |
+
+McNemar seed 1: d_0 vs delta_c 6/35 (p = 5e-6), d_0 vs delta_perp 24/7 (p = 3e-3), delta_c vs
+delta_perp 52/6 (p = 3e-10). delta_c > d_0 on 5/5 folds (+0.6 to +7.7 points), delta_c > delta_perp
+on 5/5, d_0 > delta_perp on 4/5. Unlike wheat, the delta_c - d_0 gap holds across both seeds
+(+2.9 and +3.4 points pooled); still one dataset, two cultivars, ungrouped split.
+
+Dimension (2026-12-10), seed 0, same 840 leaves and folds as run 1 (ids and folds checked),
+`--bin-width 6` (p = 34, `output/run_hyperleaf_p34/`, 613 s) and `--bin-width 12` (p = 17,
+`output/run_hyperleaf_p17/`, 108 s); fisher-rao 91a11ee, empty diff. All centers stationary
+(|grad| <= 2.7e-6; 2 d_0 centers at p = 34 stopped by line-search failure). Numerical observation,
+pooled accuracy (mean +- std over folds), McNemar counts only-first / only-second correct:
+
+| p | log10 cond median | d_0 | delta_c | delta_perp | d_0 vs c | d_0 vs perp | c vs perp |
+|---|---|---|---|---|---|---|---|
+| 51 | 6.4 | 0.606 +- 0.024 | 0.635 +- 0.027 | 0.582 +- 0.019 | 13/37 | 25/5 | 55/11 |
+| 34 | 6.3 | 0.612 +- 0.041 | 0.650 +- 0.041 | 0.590 +- 0.030 | 9/41 | 22/4 | 61/11 |
+| 17 | 5.8 | 0.594 +- 0.042 | 0.617 +- 0.039 | 0.582 +- 0.029 | 18/37 | 12/2 | 47/18 |
+
+Same order delta_c > d_0 > delta_perp at every p; best accuracies at p = 34; p = 17 loses 1-3 points
+and narrows the gaps (c - d_0 per fold at p = 17: +4.2, +3.6, -1.8, +4.2, +1.2).
+
+Open: mean-only / covariance-only baselines on the same folds; Kvium and Sheriff (download running);
+p = 102 cost.
