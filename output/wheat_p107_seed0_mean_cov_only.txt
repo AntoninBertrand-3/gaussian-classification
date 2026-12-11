@@ -1,8 +1,8 @@
 Blé (wheat disease HS), p = 107, graine 0 : moyenne seule et covariance seule
 Source : output/run_wheat_baselines/ (predictions.npz) ; 575 patchs, 3 classes, 5 plis stratifiés, graine 0, 115 test par pli.
-Balanced accuracy = moyenne des rappels par classe. Par pli : moyenne +- écart-type (ddof = 1) sur 5 plis.
+Valeurs : moyenne +- écart-type (ddof = 1) sur les 5 plis. Balanced accuracy = moyenne des rappels par classe.
 
-méthode                        accuracy (hors pli)  balanced acc. (hors pli)  accuracy par pli   balanced acc. par pli
-moyenne seule, euclidienne     0.5270               0.5284                    0.5270 +- 0.0351   0.5285 +- 0.0337
-moyenne seule, Mahalanobis     0.5861               0.5866                    0.5861 +- 0.0601   0.5868 +- 0.0608
-covariance seule (d_0, mu=0)   0.5861               0.5858                    0.5861 +- 0.0272   0.5860 +- 0.0275
+méthode                        accuracy           balanced accuracy
+moyenne seule, euclidienne     0.5270 +- 0.0351   0.5285 +- 0.0337
+moyenne seule, Mahalanobis     0.5861 +- 0.0601   0.5868 +- 0.0608
+covariance seule (d_0, mu=0)   0.5861 +- 0.0272   0.5860 +- 0.0275
