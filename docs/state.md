@@ -508,3 +508,48 @@ sizes per fold, and per method accuracy, balanced accuracy, macro F1 and per-cla
 std over folds (ddof = 0 everywhere; some earlier tables, e.g. wheat run 1, used ddof = 1, hence
 slightly different stds), recomputed from predictions.npz; HAR read from ../fisher-rao/output.
 Incomplete runs listed with fold 0 only.
+
+## Rice p = 16 and Fisher-Rao d_F (2026-12-11)
+
+Raw counts, all 256 bands averaged by 16 (p = 16), 960 kernels (none excluded), bundle split.
+`run_rice_classification --bin-width 16 --max-iter 300 --out output/run_rice_p16` (29 s, all 60
+centers converged), `run_rice_baselines --bin-width 16 --reference output/run_rice_p16` (11 s), then
+new `scripts/run_rice_dF.py` (`--bin-width 16 --reference output/run_rice_p16 --baselines
+output/run_rice_baselines_p16 --out output/run_rice_dF_p16`, 3069 s): d_F (dist2_dF, BFGS from K = 0,
+local minimum) with (i) the d_0 centers of the reference run and (ii) Fisher-Rao Karcher centers
+(geometric_mean_mvn, backtracking, tol 1e-6, max_iter 300): 20/20 centers with Karcher residual
+<= 9.8e-7 (13-45 accepted steps, 28-112 s each); d_F prediction ~0.085 s per distance.
+fisher-rao 91a11ee, empty diff. Numerical observation, this split only (pooled accuracy; per bundle):
+
+| method | bundle 1 | bundle 2 | pooled | macro F1 |
+|---|---|---|---|---|
+| d_F, Karcher centers | .402 | .440 | 0.421 | 0.411 |
+| d_F, d_0 centers | .398 | .444 | 0.421 | 0.410 |
+| d_0 | .400 | .442 | 0.421 | 0.411 |
+| delta_c | .435 | .487 | 0.461 | 0.454 |
+| delta_perp | .402 | .454 | 0.428 | 0.421 |
+| mean_euclid | .219 | .194 | 0.206 | 0.187 |
+| mean_mahal | .625 | .573 | 0.599 | 0.570 |
+| cov_only | .452 | .475 | 0.464 | 0.452 |
+
+Per-cube paired bootstrap (20 cubes): d_F - d_0 -0.0 [-0.5, +0.5] points, 16 / 960 predictions
+changed; d_F (d_0 centers) vs d_F (Karcher centers) 17 changed; d_F - delta_c -4.1 [-6.7, -1.6]
+(better on 5 cubes, worse on 13); d_F - delta_perp -0.7 [-1.8, +0.6]; d_F - cov_only -4.3 [-13.9,
++4.1]; d_F - mean_mahal -17.8 [-24.7, -11.0]. So on rice at p = 16, d_0 is a faithful proxy of d_F
+for classification (same accuracy, 1.7 % of predictions differ), and delta_c beats both (signal on
+one dataset, one dimension, crude 20-cube bootstrap, under the batch confound). Going from p = 32 to
+16 loses 2-7 points for every method; order unchanged.
+
+HyperLeaf Heerup / Rembrandt p = 12 (`--bin-width 17 --max-iter 500 --out output/run_hyperleaf_p12`,
+2026-12-11, 43 s): 840 leaves, log10 cond 4.5-6.0 (median 5.1), same seed-0 folds; all centers
+converged. d_0 0.596 +- 0.036 (.577 .583 .661 .607 .554), delta_c 0.619 +- 0.030 (.595 .625 .637 .661
+.577), delta_perp 0.586 +- 0.025; McNemar d_0 vs c 12/31 (p = 0.005), c vs perp 41/13. The chained
+baselines and d_F runs were stopped by Claude Code for low system memory while the baselines were
+loading (empty log, no output): not run yet (`run_hyperleaf_p12_baselines/` holds only that log).
+Update (2026-12-11): baselines rerun since (`output/run_hyperleaf_p12_baselines/`): mean_euclid
+0.531 +- 0.040, mean_mahal 0.714 +- 0.022, cov_only 0.600 +- 0.025 (ddof = 0). d_F
+(`scripts/run_hyperleaf_dF.py`, `output/run_hyperleaf_dF_p12/`): fold 0 only, d_F with d_0 centers
+0.577 (d_0 on that fold: 0.577); Karcher-center d_F not run. Both added to `output/results_summary.txt`.
+
+Wheat seed-1 outputs (`output/run_wheat_classification_seed1/`) deleted at the user's request
+(2026-12-11, recoverable from commit 2bc3585); the seed-1 numbers above stay as a record.

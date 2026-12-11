@@ -11,7 +11,8 @@ Principe commun
   Méthodes :
     d_0                 approximation de la distance de Fisher-Rao (ce n'est PAS d_F)
     delta_c, delta_perp divergences triangulaires dirigées de Collas et al. (ICASSP 2022), Cor. 1 et 2
-    d_F                 distance de Fisher-Rao (HAR seulement, trop coûteuse ailleurs)
+    d_F                 distance de Fisher-Rao, centres = moyenne de Karcher (HAR, riz p = 16 ;
+                        HyperLeaf p = 12 pli 0 seul) ; "d_F, centres d_0" = d_F aux centres de d_0
     moy. seule, eucl.   centre = moyenne des mu, distance euclidienne
     moy. seule, Mahal.  mêmes centres, Mahalanobis avec la covariance intra-classe poolée des mu
                         (entraînement, dénominateur N - K) : en pratique une LDA sur les mu
@@ -36,7 +37,7 @@ Prétraitements : 125 premières bandes, puis retrait des 8 premières et des 10
   spdnet-datasets) -> p = 107 ; observations = pixels non nuls ; exclus : 23 patchs entièrement nuls et
   2 patchs avec moins de 2p pixels -> 575 patchs. Comptes bruts uint16, pas de calibration.
 Gaussienne : moyenne et covariance empiriques en 1/n (log10 du conditionnement : médiane 7.2).
-Découpage : 5 plis stratifiés (graines 0 et 1), non groupé (pas d'identifiant de parcelle).
+Découpage : 5 plis stratifiés (graine 0), non groupé (pas d'identifiant de parcelle).
 Centres d_0 / delta_c / delta_perp plafonnés à 50 itérations (non convergés).
 
 Graine 0 : méthodes gaussiennes et baselines
@@ -65,26 +66,6 @@ Graine 0 : méthodes gaussiennes et baselines
     moy. seule, Mahal.   0.661 0.609 0.591 0.496 0.574
     cov. seule (d_SPD)   0.591 0.626 0.591 0.557 0.565
 
-Graine 1 : méthodes gaussiennes
--------------------------------
-575 échantillons, 3 classes, 5 plis (stratifiés, graine 1) ; test par pli : 115 +- 0 (min 115, max 115) ; entraînement par pli : 460 +- 0
-
-  Rappel par classe (moyenne +- écart-type sur les plis) :
-  classe          n total   n test/pli                d_0            delta_c         delta_perp
-  Health              191   38.2 +- 0.4     0.335 +- 0.035     0.324 +- 0.032     0.350 +- 0.036
-  Other               184   36.8 +- 0.4     0.772 +- 0.044     0.772 +- 0.036     0.755 +- 0.030
-  Rust                200   40.0 +- 0.0     0.790 +- 0.054     0.800 +- 0.065     0.745 +- 0.084
-
-  méthode                      accuracy    balanced acc.         macro F1  acc. poolée
-  d_0                    0.633 +- 0.027   0.632 +- 0.026   0.621 +- 0.027        0.633
-  delta_c                0.633 +- 0.031   0.632 +- 0.030   0.620 +- 0.029        0.633
-  delta_perp             0.617 +- 0.023   0.617 +- 0.021   0.611 +- 0.019        0.617
-
-  Accuracy par pli (0, 1, 2, 3, 4) :
-    d_0                  0.609 0.670 0.661 0.617 0.609
-    delta_c              0.635 0.678 0.643 0.626 0.583
-    delta_perp           0.600 0.643 0.626 0.635 0.583
-
 
 ==============================================================================================================
 RIZ -- VARIÉTÉS (images hyperspectrales de grains, Zenodo 3241923, Fabiyi et al. 2020)
@@ -101,11 +82,49 @@ Prétraitements : segmentation des grains (image moyenne, seuil d'Otsu, composan
   (mire saturée), 210 bandes moyennées par 2 -> p = 105.
 Gaussienne : moyenne et covariance empiriques en 1/n.
 Centres : max 50 itérations à p = 128 et 64 (plusieurs centres d_0 non convergés ; à p = 64, 300
-  itérations ne changent aucune prédiction), 300 à p = 32, cov. seule 300 (tous convergés).
+  itérations ne changent aucune prédiction), 300 à p = 32 et 16 (tous convergés à p = 16, |grad| <= 1e-6),
+  cov. seule 300 (tous convergés). d_F à p = 16 : centres de Karcher (geometric_mean_mvn, max 300 it.).
 Découpage : groupé par lot (pli 1 = teste le lot 1, entraîne sur le lot 2, et inversement) : train et test
   ne partagent jamais une image. 2 plis seulement : l'écart-type est la demi-différence entre plis.
 Biais connu : KhangDan18 et NepThomBacHai ont chacune un cube acquis dans un autre lot d'acquisition
   (mire 20 % plus sombre) ; sur comptes bruts, presque toutes les méthodes les confondent (rappel ~0).
+
+Comptes bruts, p = 16 (bandes moyennées par 16), avec d_F
+---------------------------------------------------------
+960 échantillons, 10 classes, 2 plis (groupés par lot de grains) ; test par pli : 480 +- 0 (min 480, max 480) ; entraînement par pli : 480 +- 0
+
+  Rappel par classe (moyenne +- écart-type sur les plis) :
+  classe          n total   n test/pli                d_0            delta_c         delta_perp  moy. seule, eucl. moy. seule, Mahal. cov. seule (d_SPD)   d_F, centres d_0   d_F (Fisher-Rao)
+  BC15                 96   48.0 +- 0.0     0.521 +- 0.042     0.635 +- 0.031     0.531 +- 0.031     0.073 +- 0.010     0.844 +- 0.094     0.292 +- 0.083     0.531 +- 0.052     0.510 +- 0.031
+  CT286                96   48.0 +- 0.0     0.771 +- 0.062     0.792 +- 0.083     0.760 +- 0.052     0.333 +- 0.062     0.865 +- 0.010     0.667 +- 0.104     0.771 +- 0.062     0.760 +- 0.073
+  CH12                 96   48.0 +- 0.0     0.385 +- 0.031     0.344 +- 0.052     0.406 +- 0.010     0.125 +- 0.021     0.583 +- 0.083     0.635 +- 0.010     0.375 +- 0.021     0.385 +- 0.031
+  NepCoTien            96   48.0 +- 0.0     0.750 +- 0.083     0.781 +- 0.094     0.781 +- 0.073     0.542 +- 0.083     0.865 +- 0.073     0.854 +- 0.083     0.750 +- 0.083     0.750 +- 0.083
+  NepThomBacHai        96   48.0 +- 0.0     0.021 +- 0.021     0.031 +- 0.031     0.021 +- 0.021     0.000 +- 0.000     0.000 +- 0.000     0.146 +- 0.104     0.010 +- 0.010     0.010 +- 0.010
+  AH1000               96   48.0 +- 0.0     0.521 +- 0.083     0.531 +- 0.052     0.479 +- 0.125     0.333 +- 0.062     0.635 +- 0.073     0.396 +- 0.000     0.521 +- 0.083     0.521 +- 0.083
+  HaPhat28             96   48.0 +- 0.0     0.323 +- 0.010     0.417 +- 0.042     0.344 +- 0.010     0.083 +- 0.021     0.510 +- 0.052     0.323 +- 0.010     0.333 +- 0.000     0.333 +- 0.000
+  KhangDan18           96   48.0 +- 0.0     0.000 +- 0.000     0.000 +- 0.000     0.000 +- 0.000     0.062 +- 0.062     0.000 +- 0.000     0.344 +- 0.344     0.000 +- 0.000     0.000 +- 0.000
+  LocTroi183           96   48.0 +- 0.0     0.594 +- 0.052     0.688 +- 0.000     0.625 +- 0.042     0.438 +- 0.167     0.979 +- 0.021     0.656 +- 0.052     0.594 +- 0.052     0.604 +- 0.042
+  LTH35                96   48.0 +- 0.0     0.323 +- 0.094     0.396 +- 0.167     0.333 +- 0.104     0.073 +- 0.052     0.708 +- 0.021     0.323 +- 0.198     0.323 +- 0.094     0.333 +- 0.083
+
+  méthode                      accuracy    balanced acc.         macro F1  acc. poolée
+  d_0                    0.421 +- 0.021   0.421 +- 0.021   0.410 +- 0.007        0.421
+  delta_c                0.461 +- 0.026   0.461 +- 0.026   0.453 +- 0.006        0.461
+  delta_perp             0.428 +- 0.026   0.428 +- 0.026   0.419 +- 0.011        0.428
+  moy. seule, eucl.      0.206 +- 0.012   0.206 +- 0.013   0.187 +- 0.011        0.206
+  moy. seule, Mahal.     0.599 +- 0.026   0.599 +- 0.026   0.573 +- 0.023        0.599
+  cov. seule (d_SPD)     0.464 +- 0.011   0.464 +- 0.011   0.440 +- 0.017        0.464
+  d_F, centres d_0       0.421 +- 0.023   0.421 +- 0.023   0.409 +- 0.008        0.421
+  d_F (Fisher-Rao)       0.421 +- 0.019   0.421 +- 0.019   0.410 +- 0.005        0.421
+
+  Accuracy par pli (1, 2) :
+    d_0                  0.400 0.442
+    delta_c              0.435 0.487
+    delta_perp           0.402 0.454
+    moy. seule, eucl.    0.219 0.194
+    moy. seule, Mahal.   0.625 0.573
+    cov. seule (d_SPD)   0.452 0.475
+    d_F, centres d_0     0.398 0.444
+    d_F (Fisher-Rao)     0.402 0.440
 
 Comptes bruts, p = 32 (bandes moyennées par 8)
 ----------------------------------------------
@@ -242,7 +261,7 @@ Données : une image hyperspectrale par feuille de blé (204 bandes, 48 x 352 pi
   Tâche : distinguer deux cultivars (ou quatre, run incomplet ci-dessous).
 Prétraitements : feuille = pixels non nuls (fond à 0 dans toutes les bandes) ; pixels saturés (65535
   dans au moins une bande) retirés (médiane 1 % de la feuille) ; 204 bandes moyennées par groupes de 4
-  (p = 51), 6 (p = 34) ou 12 (p = 17) ; feuilles avec moins de 2p pixels exclues (aucune à p <= 51).
+  (p = 51), 6 (p = 34), 12 (p = 17) ou 17 (p = 12) ; feuilles avec moins de 2p pixels exclues (aucune à p <= 51).
   Comptes bruts, pas de calibration.
 Gaussienne : moyenne et covariance empiriques en 1/n des pixels de la feuille (log10 du conditionnement
   : médiane 6.4 à p = 51).
@@ -333,6 +352,31 @@ Heerup / Rembrandt, p = 17 (bandes moyennées par 12), graine 0
     d_0                  0.565 0.577 0.655 0.631 0.542
     delta_c              0.607 0.613 0.637 0.673 0.554
     delta_perp           0.571 0.571 0.601 0.625 0.542
+
+Heerup / Rembrandt, p = 12 (bandes moyennées par 17), graine 0 : méthodes gaussiennes et baselines
+--------------------------------------------------------------------------------------------------
+840 échantillons, 2 classes, 5 plis (stratifiés, graine 0) ; test par pli : 168 +- 0 (min 168, max 168) ; entraînement par pli : 672 +- 0
+
+  Rappel par classe (moyenne +- écart-type sur les plis) :
+  classe          n total   n test/pli                d_0            delta_c         delta_perp  moy. seule, eucl. moy. seule, Mahal. cov. seule (d_SPD)
+  Heerup              410   82.0 +- 0.0     0.549 +- 0.069     0.595 +- 0.060     0.527 +- 0.053     0.498 +- 0.143     0.702 +- 0.055     0.583 +- 0.038
+  Rembrandt           430   86.0 +- 0.0     0.642 +- 0.014     0.642 +- 0.026     0.642 +- 0.014     0.563 +- 0.095     0.726 +- 0.044     0.616 +- 0.029
+
+  méthode                      accuracy    balanced acc.         macro F1  acc. poolée
+  d_0                    0.596 +- 0.036   0.595 +- 0.037   0.594 +- 0.038        0.596
+  delta_c                0.619 +- 0.030   0.618 +- 0.030   0.618 +- 0.030        0.619
+  delta_perp             0.586 +- 0.025   0.584 +- 0.025   0.583 +- 0.026        0.586
+  moy. seule, eucl.      0.531 +- 0.040   0.530 +- 0.042   0.524 +- 0.042        0.531
+  moy. seule, Mahal.     0.714 +- 0.022   0.714 +- 0.023   0.713 +- 0.023        0.714
+  cov. seule (d_SPD)     0.600 +- 0.025   0.600 +- 0.025   0.599 +- 0.025        0.600
+
+  Accuracy par pli (0, 1, 2, 3, 4) :
+    d_0                  0.577 0.583 0.661 0.607 0.554
+    delta_c              0.595 0.625 0.637 0.661 0.577
+    delta_perp           0.577 0.571 0.601 0.625 0.554
+    moy. seule, eucl.    0.524 0.583 0.464 0.560 0.524
+    moy. seule, Mahal.   0.744 0.738 0.696 0.702 0.690
+    cov. seule (d_SPD)   0.625 0.589 0.631 0.589 0.565
 
 Rembrandt / Sheriff, p = 51, graine 0 : méthodes gaussiennes et baselines
 -------------------------------------------------------------------------
@@ -468,6 +512,8 @@ contre 0.716 / 0.748 / 0.701 en moyenne sur 5 plis).
     d_0 0.627 (F1 0.626)  delta_c 0.733 (F1 0.733)  delta_perp 0.627 (F1 0.626)
   HyperLeaf 4 cultivars, p = 51 : Heerup 410, Kvium 350, Rembrandt 430, Sheriff 400 ; pli 0 seul, 318 en test
     d_0 0.381 (F1 0.359)  delta_c 0.450 (F1 0.444)  delta_perp 0.377 (F1 0.351)
+  HyperLeaf Heerup / Rembrandt, p = 12, d_F : Heerup 410, Rembrandt 430 ; pli 0 seul, 168 en test
+    d_F, centres d_0 0.577 (F1 0.576)
 
   Non repris ici : blé, d_0 avec centres convergés + règle Gamma (pli 0 : 0.643 et 0.522) ; riz, témoin
   brut à bandes 88-133 retirées (pli 0 seul) ; BreizhCrops : chargement et exploration faits, aucune

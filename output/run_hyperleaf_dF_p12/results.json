@@ -1,0 +1,74 @@
+{
+ "experiment": "HyperLeaf2024 cultivar classification, Fisher-Rao distance d_F, nearest center",
+ "data": {
+  "source": "data\\hyperleaf",
+  "cultivars": [
+   "Heerup",
+   "Rembrandt"
+  ],
+  "n_leaves": 840,
+  "class_counts": [
+   410,
+   430
+  ],
+  "excluded_short": [],
+  "reference_run": "output\\run_hyperleaf_p12",
+  "baselines_run": "output\\run_hyperleaf_p12_baselines"
+ },
+ "preprocessing": "as scripts.run_hyperleaf_classification --bin-width 17 (p = 12); descriptors identical to the reference (ids and labels checked)",
+ "split": "folds of the reference run (stratified, read from its predictions.npz)",
+ "methods": {
+  "dF_d0centers": "d_F^2 (dist2_dF, BFGS from K = 0, tol 1e-10) to the reference run's d_0 centers",
+  "dF": "d_F^2 to Karcher centers: geometric_mean_mvn(start arithmetic mean, step 1, backtracking, tol 1e-06, max_iter 300)"
+ },
+ "decision": "argmin_k d_F^2(center_k, P), center first",
+ "fisher_rao": {
+  "commit": "91a11ee3e935704d5c386f13428381fee57583f5",
+  "clean": false,
+  "diff_file": "output\\run_hyperleaf_dF_p12\\fisher_rao.diff",
+  "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "untracked": [
+   "fisher_rao.egg-info/PKG-INFO",
+   "fisher_rao.egg-info/SOURCES.txt",
+   "fisher_rao.egg-info/dependency_links.txt",
+   "fisher_rao.egg-info/requires.txt",
+   "fisher_rao.egg-info/top_level.txt"
+  ]
+ },
+ "environment": {
+  "python": "3.11.4",
+  "numpy": "2.3.1"
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "n_train": 672,
+   "n_test": 168,
+   "methods": {
+    "dF_d0centers": {
+     "metrics": {
+      "accuracy": 0.5773809523809523,
+      "recall": [
+       0.524390243902439,
+       0.627906976744186
+      ],
+      "macro_f1": 0.5755613279721026,
+      "confusion": [
+       [
+        43,
+        39
+       ],
+       [
+        32,
+        54
+       ]
+      ]
+     },
+     "centers": "reference run's d_0 centers (see its results.json)",
+     "predict_time": 8.212587699999858,
+     "time": 8.213002299999062
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+loaded 840 leaves, p = 12, in 16 s
+[fold 0 dF_d0centers] accuracy 0.577  macro F1 0.576  predict 8 s, total 8 s

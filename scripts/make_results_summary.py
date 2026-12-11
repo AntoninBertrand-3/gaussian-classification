@@ -25,6 +25,7 @@ OUT = Path("output/results_summary.txt")
 HAR = Path("../fisher-rao/output/har_classification.npz")
 HAR_DATA = Path("../fisher-rao/data/UCI HAR Dataset")
 NAMES = {"d0": "d_0", "c": "delta_c", "perp": "delta_perp", "dF": "d_F (Fisher-Rao)",
+         "dF_d0centers": "d_F, centres d_0",
          "mean_euclid": "moy. seule, eucl.", "mean_mahal": "moy. seule, Mahal.",
          "cov_only": "cov. seule (d_SPD)", "mean_only": "moy. seule, eucl."}
 WIDTH = 110
@@ -196,7 +197,8 @@ Principe commun
   Méthodes :
     d_0                 approximation de la distance de Fisher-Rao (ce n'est PAS d_F)
     delta_c, delta_perp divergences triangulaires dirigées de Collas et al. (ICASSP 2022), Cor. 1 et 2
-    d_F                 distance de Fisher-Rao (HAR seulement, trop coûteuse ailleurs)
+    d_F                 distance de Fisher-Rao, centres = moyenne de Karcher (HAR, riz p = 16 ;
+                        HyperLeaf p = 12 pli 0 seul) ; "d_F, centres d_0" = d_F aux centres de d_0
     moy. seule, eucl.   centre = moyenne des mu, distance euclidienne
     moy. seule, Mahal.  mêmes centres, Mahalanobis avec la covariance intra-classe poolée des mu
                         (entraînement, dénominateur N - K) : en pratique une LDA sur les mu
@@ -213,8 +215,6 @@ Lecture des tableaux
 
     # Wheat disease
     l, f, p = load_run("output/run_wheat_classification", "output/run_wheat_baselines")
-    l1, f1, p1 = load_run("output/run_wheat_classification_seed1/d0", "output/run_wheat_classification_seed1/c",
-                          "output/run_wheat_classification_seed1/perp")
     parts.append(section("BLÉ -- MALADIES (hyperspectral, compétition Kaggle ICPR 2026, tâche 1)", """
 Données : patchs hyperspectraux 32 x 32 pixels de parcelles de blé (Kaggle "beyond-visible-spectrum-
   ai-for-agriculture-2026", dossier train/HS), 3 classes : Health (sain), Other, Rust (rouille), 200
@@ -224,13 +224,15 @@ Prétraitements : 125 premières bandes, puis retrait des 8 premières et des 10
   spdnet-datasets) -> p = 107 ; observations = pixels non nuls ; exclus : 23 patchs entièrement nuls et
   2 patchs avec moins de 2p pixels -> 575 patchs. Comptes bruts uint16, pas de calibration.
 Gaussienne : moyenne et covariance empiriques en 1/n (log10 du conditionnement : médiane 7.2).
-Découpage : 5 plis stratifiés (graines 0 et 1), non groupé (pas d'identifiant de parcelle).
+Découpage : 5 plis stratifiés (graine 0), non groupé (pas d'identifiant de parcelle).
 Centres d_0 / delta_c / delta_perp plafonnés à 50 itérations (non convergés).
-""", [run_block("Graine 0 : méthodes gaussiennes et baselines", l, f, p, ["Health", "Other", "Rust"], "stratifiés, graine 0"),
-      run_block("Graine 1 : méthodes gaussiennes", l1, f1, p1, ["Health", "Other", "Rust"], "stratifiés, graine 1")]))
+""", [run_block("Graine 0 : méthodes gaussiennes et baselines", l, f, p, ["Health", "Other", "Rust"], "stratifiés, graine 0")]))
 
     # Rice
     rice_blocks = []
+    l, f, p = load_run("output/run_rice_p16", "output/run_rice_baselines_p16", "output/run_rice_dF_p16", fold_key="bundles")
+    rice_blocks.append(run_block("Comptes bruts, p = 16 (bandes moyennées par 16), avec d_F", l, f, p, RICE,
+                                 "groupés par lot de grains"))
     for p_, ref in ((32, "run_rice_p32"), (64, "run_rice_p64"), (128, "run_rice_classification")):
         l, f, p = load_run(f"output/{ref}", f"output/run_rice_baselines_p{p_}", fold_key="bundles")
         rice_blocks.append(run_block(f"Comptes bruts, p = {p_} (bandes moyennées par {256 // p_})", l, f, p, RICE,
@@ -251,7 +253,8 @@ Prétraitements : segmentation des grains (image moyenne, seuil d'Otsu, composan
   (mire saturée), 210 bandes moyennées par 2 -> p = 105.
 Gaussienne : moyenne et covariance empiriques en 1/n.
 Centres : max 50 itérations à p = 128 et 64 (plusieurs centres d_0 non convergés ; à p = 64, 300
-  itérations ne changent aucune prédiction), 300 à p = 32, cov. seule 300 (tous convergés).
+  itérations ne changent aucune prédiction), 300 à p = 32 et 16 (tous convergés à p = 16, |grad| <= 1e-6),
+  cov. seule 300 (tous convergés). d_F à p = 16 : centres de Karcher (geometric_mean_mvn, max 300 it.).
 Découpage : groupé par lot (pli 1 = teste le lot 1, entraîne sur le lot 2, et inversement) : train et test
   ne partagent jamais une image. 2 plis seulement : l'écart-type est la demi-différence entre plis.
 Biais connu : KhangDan18 et NepThomBacHai ont chacune un cube acquis dans un autre lot d'acquisition
@@ -269,6 +272,9 @@ Biais connu : KhangDan18 et NepThomBacHai ont chacune un cube acquis dans un aut
         l, f, p = load_run(f"output/run_hyperleaf_p{p_}")
         hl.append(run_block(f"Heerup / Rembrandt, p = {p_} (bandes moyennées par {204 // p_}), graine 0", l, f, p,
                             ["Heerup", "Rembrandt"], "stratifiés, graine 0"))
+    l, f, p = load_run("output/run_hyperleaf_p12", "output/run_hyperleaf_p12_baselines")
+    hl.append(run_block("Heerup / Rembrandt, p = 12 (bandes moyennées par 17), graine 0 : méthodes gaussiennes et baselines",
+                        l, f, p, ["Heerup", "Rembrandt"], "stratifiés, graine 0"))
     l, f, p = load_run("output/run_hyperleaf_rembrandt_sheriff_p51", "output/run_hyperleaf_rembrandt_sheriff_p51_baselines")
     hl.append(run_block("Rembrandt / Sheriff, p = 51, graine 0 : méthodes gaussiennes et baselines", l, f, p,
                         ["Rembrandt", "Sheriff"], "stratifiés, graine 0"))
@@ -278,7 +284,7 @@ Données : une image hyperspectrale par feuille de blé (204 bandes, 48 x 352 pi
   Tâche : distinguer deux cultivars (ou quatre, run incomplet ci-dessous).
 Prétraitements : feuille = pixels non nuls (fond à 0 dans toutes les bandes) ; pixels saturés (65535
   dans au moins une bande) retirés (médiane 1 % de la feuille) ; 204 bandes moyennées par groupes de 4
-  (p = 51), 6 (p = 34) ou 12 (p = 17) ; feuilles avec moins de 2p pixels exclues (aucune à p <= 51).
+  (p = 51), 6 (p = 34), 12 (p = 17) ou 17 (p = 12) ; feuilles avec moins de 2p pixels exclues (aucune à p <= 51).
   Comptes bruts, pas de calibration.
 Gaussienne : moyenne et covariance empiriques en 1/n des pixels de la feuille (log10 du conditionnement
   : médiane 6.4 à p = 51).
@@ -331,7 +337,8 @@ Centres : moyenne de Karcher pour d_F (avec backtracking), moyennes de Fréchet 
             ("HyperLeaf Heerup / Sheriff, p = 51", "run_hyperleaf_heerup_sheriff_p51_fold0", ["Heerup", "Sheriff"]),
             ("HyperLeaf Rembrandt / Kvium, p = 51", "run_hyperleaf_rembrandt_kvium_p51_fold0", ["Rembrandt", "Kvium"]),
             ("HyperLeaf Kvium / Sheriff, p = 51", "run_hyperleaf_kvium_sheriff_p51", ["Kvium", "Sheriff"]),
-            ("HyperLeaf 4 cultivars, p = 51", "run_hyperleaf_4cultivars_p51_fold0", ["Heerup", "Kvium", "Rembrandt", "Sheriff"])):
+            ("HyperLeaf 4 cultivars, p = 51", "run_hyperleaf_4cultivars_p51_fold0", ["Heerup", "Kvium", "Rembrandt", "Sheriff"]),
+            ("HyperLeaf Heerup / Rembrandt, p = 12, d_F", "run_hyperleaf_dF_p12", ["Heerup", "Rembrandt"])):
         r = json.loads((Path("output") / path / "results.json").read_text(encoding="utf-8"))
         fold = r["folds"][0]
         counts = r["data"]["class_counts"]
